@@ -26,8 +26,9 @@ lang: en
     "itemListElement": [
       { "@type": "ListItem", "position": 1, "name": "Modeling AI Agents in ArchiMate 4", "url": "https://mohammed-brueckner.com/enterprise-architecture/archimate-ai-agents/" },
       { "@type": "ListItem", "position": 2, "name": "TOGAF, COBIT, ITIL 4, and NIST CSF 2.0", "url": "https://mohammed-brueckner.com/enterprise-architecture/togaf-cobit-itil-nist/" },
-      { "@type": "ListItem", "position": 3, "name": "Architecture as Code", "url": "https://mohammed-brueckner.com/archimate/" },
-      { "@type": "ListItem", "position": 4, "name": "Archify", "url": "https://mohammed-brueckner.com/archify/" }
+      { "@type": "ListItem", "position": 3, "name": "AI Agents in TOGAF", "url": "https://mohammed-brueckner.com/enterprise-architecture/ai-agents-togaf/" },
+      { "@type": "ListItem", "position": 4, "name": "Architecture as Code", "url": "https://mohammed-brueckner.com/archimate/" },
+      { "@type": "ListItem", "position": 5, "name": "Archify", "url": "https://mohammed-brueckner.com/archify/" }
     ]
   }
 }
@@ -79,6 +80,8 @@ That is also why I test the tools. In my [Archify run](https://mohammed-brueckne
 ## AI and accountability
 
 **[Modeling AI Agents in ArchiMate 4](archimate-ai-agents/)** shows why an AI component performing a task is not the same thing as that component owning the outcome. The model needs both the assignment and the accountable human or organization.
+
+**[AI Agents in TOGAF](ai-agents-togaf/)** is the governed path from experiment to production: two-lens classification, EU AI Act and GDPR by design, six patterns behind a governance-first decision tree, and embedding in the ADM. One animated diagram per step.
 
 **[From Discovery to Deployment with AI](https://mohammed-brueckner.com/how-to-ai/)** looks at the adoption work around the model: discovery, delivery, organizational friction, and the gap between activity and value.
 

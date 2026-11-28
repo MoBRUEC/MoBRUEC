@@ -28,6 +28,7 @@ Architecture only earns its keep when it survives delivery. My EA guides connect
 - **[Enterprise Architecture](https://mohammed-brueckner.com/enterprise-architecture/)** — start here for the connected guides.
 - **[Modeling AI Agents in ArchiMate 4](https://mohammed-brueckner.com/enterprise-architecture/archimate-ai-agents/)** — separate task execution from human accountability.
 - **[TOGAF, COBIT, ITIL 4, and NIST CSF 2.0](https://mohammed-brueckner.com/enterprise-architecture/togaf-cobit-itil-nist/)** — a practical traceability method, not another framework beauty contest.
+- **[AI Agents in TOGAF](https://mohammed-brueckner.com/enterprise-architecture/ai-agents-togaf/)** — a governed path from AI experiment to production, in nine animated steps.
 
 ## Highlighted Publications
 
