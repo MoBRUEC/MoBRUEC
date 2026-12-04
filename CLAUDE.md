@@ -62,6 +62,29 @@ Neither file is published: `_config.yml` `exclude:` keeps both off the site.
     are not a verified conclusion.
 13. **Never invent metadata** — no dates, guests, ratings or attributions that cannot be checked.
 
+## Hosting chain: Cloudflare in front of GitHub Pages (verified 2026-12-04)
+
+The domain's DNS is on Cloudflare and the apex record is **proxied**: nameservers
+`candy.ns.cloudflare.com` / `nikon.ns.cloudflare.com`, A records in Cloudflare's 104.21/172.67
+ranges, not GitHub's 185.199.108-111.153. A request goes visitor → Cloudflare → GitHub Pages
+(Fastly) → the Jekyll build, so responses carry both `cf-ray` and `x-github-request-id`. GitHub
+Pages itself does not use Cloudflare. Which account holds the zone is recorded in the private
+platformeconomies repo, not here (this repo is public).
+
+The Cloudflare zone rewrites what Pages serves at the edge:
+
+- **Cloudflare Fonts:** Google Fonts stylesheets are rewritten to same-origin `/cf-fonts/...`,
+  so visitors never contact Google for fonts.
+- **Web Analytics:** `https://static.cloudflareinsights.com/beacon.min.js` is injected into
+  HTML and reports to `https://cloudflareinsights.com`.
+
+A local or pre-push test does not see either. A standalone page with a meta CSP must allow
+`font-src 'self'`, `script-src https://static.cloudflareinsights.com` and
+`connect-src https://cloudflareinsights.com`, or the live page logs CSP violations. Hit on
+`/microsoft-iq/`, which was fixed in `864cc1a`. Always validate CSP against the live URL. Edge
+response headers (`nosniff`, `X-Frame-Options`, `Referrer-Policy`) could be set in Cloudflare
+(Transform Rules), which Pages alone cannot do. That is not configured as of 2026-12-04.
+
 ## Design and voice
 
 The site runs on `jekyll-theme-architect` with its own established styling; keep to it. The
