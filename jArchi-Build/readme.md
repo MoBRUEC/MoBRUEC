@@ -41,8 +41,6 @@ The build yields four jArchi runtime bundles:
 
 The resulting archive installs through `Help > Manage Plug-ins > Install New...` in Archi. It must **not** be unpacked into `C:\Program Files\Archi` manually.
 
-> ⚠️ This is a **source build**, not the separately distributed Patreon binary. It will not have the same byte size, timestamp qualifier, or checksum as the publisher's packaged file — and that is expected (see [Verification](#verification)).
-
 ---
 
 ## Why Build from Source?
@@ -53,11 +51,6 @@ The [jArchi GitHub repository](https://github.com/archimatetool/archi-scripting-
 - ✅ No manual patching of an installed Archi instance
 - ✅ Repeatable: the same procedure works on any clean machine
 - ✅ Safe for managed environments (VDI, locked-down corporate installs)
-
-If you want to master not only your toolchain but IT Architecture overall, check out:
-["IT's not magic, it's architecture"](https://www.amazon.com/dp/B0CVZ1BWPN) *today*!
-
-For the full collection of architecture and MLOps resources, visit [mohammed-brueckner.com/publications](https://mohammed-brueckner.com/publications).
 
 ---
 
@@ -95,11 +88,11 @@ flowchart TD
     J12 -.->|"Never substitute into this build"| WARN["Build will fail with dependency errors"]
 ```
 
+> ⚠️ This is a **source build**, not the separately distributed Patreon binary. It will not have the same byte size, timestamp qualifier, or checksum as the publisher's packaged file — and that is expected (see [Verification](#verification)).
+
 ---
 
 ## The 8 Traps (Read First)
-
-> 🏛️ Tooling discipline is architecture discipline. [*IT's not magic, it's architecture*](https://www.amazon.com/dp/B0CVZ1BWPN) covers the principles and patterns that make procedures like this one boring — in the best possible way.
 
 ### 1. GitHub does not provide the compiled plugin
 
@@ -162,8 +155,6 @@ Use `"-P!tests"` in PowerShell. Leaving it unquoted can cause shell parsing prob
 ---
 
 ## Clean Build Procedure
-
-> 💡 Reproducible build pipelines like this one are the same mindset as production-grade ML delivery — see [*Machine Learning Operations (MLOps) with Databricks on Azure End-to-End*](https://www.amazon.com/dp/B0FTSY78DR).
 
 The full pipeline at a glance:
 
@@ -537,11 +528,11 @@ No — always install via `Help > Manage Plug-ins > Install New...`. Manual copy
 
 > ### 📖 Before you go
 >
-> You just built an enterprise architecture plugin from source — you clearly care about doing architecture *properly*. Take the next step:
+> My books on architecture and delivery:
 >
 > - 🏛️ [**IT's not magic, it's architecture**](https://www.amazon.com/dp/B0CVZ1BWPN) — IT leadership & enterprise architecture, from principles to practice.
-> - 🤖 [**Machine Learning Operations (MLOps) with Databricks on Azure End-to-End**](https://www.amazon.com/dp/B0FTSY78DR) — production-grade MLOps systems that survive contact with reality.
-> - 🚀 [**Platform Economies**](https://www.amazon.com/dp/B0H3VVNPZ3) — out now. Buy the Kindle or paperback edition ([US](https://www.amazon.com/dp/B0H3VVNPZ3) · [UK](https://www.amazon.co.uk/dp/B0H3VVNPZ3) · [DE](https://www.amazon.de/dp/B0H3VVNPZ3) · [JP](https://www.amazon.co.jp/dp/B0H3VVNPZ3) · [CA](https://www.amazon.ca/dp/B0H3VVNPZ3)) and visit the [Platform Economies Site](https://platformeconomies.com) for extended materials.
+> - 🤖 [**Machine Learning Operations (MLOps) with Databricks on Azure End-to-End**](https://www.amazon.com/dp/B0FTSY78DR) — building and operating ML pipelines on Azure Databricks.
+> - 🚀 [**Platform Economies**](https://platformeconomies.com) — what AI does to platforms, APIs and partnerships. Details and buying options: [platformeconomies.com](https://platformeconomies.com).
 >
 > **Full catalog:** [mohammed-brueckner.com/publications](https://mohammed-brueckner.com/publications)
 

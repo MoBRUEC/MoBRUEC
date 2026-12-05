@@ -1,7 +1,7 @@
 ---
 permalink: /threshold-test/
 title: "The Threshold Test: Five Questions That Separate AI Value from AI Activity"
-description: "88% of organisations use AI; barely 5-6% see material EBIT impact. Five questions, settled before the work starts, tell you which side you are on. Free one-page diagnostic sheet."
+description: "88% of organisations use AI; about 6% report both significant value and at least 5% of EBIT from it. Five questions, settled before the work starts, tell you which side you are on. Free one-page diagnostic sheet."
 ---
 
 <script type="application/ld+json">
@@ -9,7 +9,7 @@ description: "88% of organisations use AI; barely 5-6% see material EBIT impact.
   "@context": "https://schema.org",
   "@type": "TechArticle",
   "headline": "The Threshold Test: five questions that separate AI value from AI activity",
-  "description": "88% of organisations use AI; barely 5-6% see material EBIT impact. Five questions, settled before the work starts, tell you which side you are on.",
+  "description": "88% of organisations use AI; about 6% report both significant value and at least 5% of EBIT from it. Five questions, settled before the work starts, tell you which side you are on.",
   "url": "https://mohammed-brueckner.com/threshold-test/",
   "inLanguage": "en",
   "proficiencyLevel": "Intermediate",
@@ -34,9 +34,9 @@ description: "88% of organisations use AI; barely 5-6% see material EBIT impact.
 
 ## Five questions that separate AI value from AI activity
 
-**88% of organisations use AI in at least one function. 39% report any EBIT contribution at all — and most of those put it below five percent of EBIT.** Filter for material impact and McKinsey lands on 6% as high performers. BCG, measuring the same gap on its own scale, lands on 5%.
+In [McKinsey's State of AI 2025](https://www.mckinsey.com/capabilities/quantumblack/our-insights/the-state-of-ai-2025), **88%** of organisations use AI in at least one function and **39%** report any EBIT contribution, most of them below five percent of EBIT. About **6%** of respondents reported both significant value from AI and an EBIT impact of at least 5%. For your pilot, choose the measure and threshold before committing funds.
 
-Adoption is easy to count. Value needs a **threshold** — and the threshold has to be set **before** the work starts. That is the whole method. Five questions, answered in writing, dated, before the first pilot is funded.
+Adoption is easy to count. Value needs a **threshold** — and the threshold has to be set **before** the work starts. The method is five written, dated answers before the first pilot is funded.
 
 📄 **[Download the Threshold Test diagnostic sheet (PDF)](platform-economies-threshold-test.pdf)** — one page. Print it, fill it in, put it in front of the portfolio review.
 
@@ -48,7 +48,7 @@ This test is the opening diagnostic from my book **[Platform Economies](https://
 
 ### 01 — What is the threshold, in writing, before you start?
 
-McKinsey's own line for a high performer is **more than five percent of EBIT attributed to AI**. Pick your number. Write it down. Date it.
+McKinsey's 2025 high performers are respondents who report **both significant value from AI and at least five percent of EBIT attributed to it**. Choose your own measure and number. Write it down and date it.
 
 **Catches:** success declared against a bar invented after the results arrived.
 
@@ -80,7 +80,7 @@ Every system that reaches production inherits **a data boundary, an audit obliga
 
 ## Scoring
 
-- **Five in writing today** — you are measuring value.
+- **Five in writing today** — you have a measurement plan. Compare the result with your threshold after the pilot.
 - **Three or four** — you have a business case and no verdict.
 - **Two or fewer** — you are counting activity.
 
@@ -104,4 +104,4 @@ Related tool on this site: **[the Platform Compression Scorecard](https://mohamm
 
 ---
 
-*Figures: McKinsey, The State of AI, 2025. BCG, The Widening AI Value Gap, September 2025. Full citations on the diagnostic sheet.*
+*Figures: McKinsey, [The State of AI, 2025](https://www.mckinsey.com/capabilities/quantumblack/our-insights/the-state-of-ai-2025).*

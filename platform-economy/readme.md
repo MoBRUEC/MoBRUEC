@@ -42,7 +42,7 @@ flowchart TB
 
 **Platform compression is the collapse of that middle ground.** AI gives infrastructure owners the ability to move up the stack and absorb features directly. It gives platform owners the ability to replicate any feature that proves itself. And it gives feature owners no defensible ground to retreat to — because the feature was never the moat. The user relationship was. And the platform owns that.
 
-The middle ground did not erode slowly. It disappeared in a single investment cycle. Grammarly abandoned its own name. Microsoft cut nine thousand people and grew operating income twenty-four percent. Cloudflare turned free scraping into a paid marketplace. Three companies, one pressure, one story: when AI stops being a productivity tool and starts being a structural force, the question is no longer whether compression arrives. The question is whether you are the platform, the infrastructure beneath it, or the feature inside it.
+Microsoft shows the mechanism. Its operating income for fiscal 2024 rose 24 percent, to $109.4 billion ([FY24 Q4 results](https://www.microsoft.com/en-us/investor/earnings/fy-2024-q4/press-release-webcast)). A platform growing its profit at that rate can afford to build the features its partners used to sell. For a vendor whose product is one of those features, the question is whether it sits on the platform, in the infrastructure beneath it, or inside a feature the platform can absorb.
 
 ## Three Rule Shifts
 

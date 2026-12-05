@@ -1,33 +1,29 @@
 ---
 permalink: /databricks/cost-calculator/
-title: "Azure Data & ML Platform Cost Calculator"
+title: "Estimate the Monthly Cost of an Azure Data and ML Platform"
 description: "Quick ballpark cost estimates for Azure data and ML platforms: Databricks, storage, and compute — a no-fuss calculator for early architecture conversations."
 ---
 
-# The Azure Cost Calculator: Your Ballpark Buddy!
+# Estimate the monthly cost of an Azure data and ML platform
 
-Tired of Azure cost estimates that feel like they were pulled from a magic hat? We get it. The official calculators are powerful, but sometimes you just need a quick, no-fuss number to get the conversation started.
+Compare development, QA and production configurations. The estimate covers the services you select. Budget separately for API Management, delivery pipelines and additional monitoring.
 
-Say hello to the **Azure Data & ML Platform Cost Calculator**!
+## 🚀 [Launch the Calculator](azure-cost-calculator.html)
 
-## 🚀 [Launch the Calculator Now!](azure-cost-calculator.html)
+### What it covers
 
-### What's a "Ballpark" Calculator?
-
-Let's be crystal clear: this little app is your **ballpark buddy**. It's not designed to replace the official Azure pricing tools, which are for when you're ready to sign on the dotted line. This tool is for the early stages—for the architects, the product owners, and the engineers who need a **solid, defensible estimate** to plan their budget and get stakeholder buy-in.
-
-It gives you a great starting point by focusing on the complex, high-cost components of a modern data and machine learning platform, including:
+A ballpark figure for early architecture conversations, before you take a configuration to the official Azure pricing tools. It includes:
 *   **AKS** (Azure Kubernetes Service)
 *   **Databricks** (DBU and VM costs)
 *   **Storage** (ADLS Gen2)
 *   **Security** (Entra ID, Key Vault, Defender)
 *   **Networking** (Application Gateway, Data Transfer)
 
-It even lets you factor in multiple environments (Dev, QA, Prod) with different cost multipliers, so you can see the true TCO of your multi-stage deployment.
+Each environment (Dev, QA, Prod and so on) gets its own resource multiplier, so you can see how the stages add up. Regional differences are applied as a simple percentage assumption, not as actual Azure prices.
 
-### What's Missing? (The Fine Print)
+### What it leaves out
 
-To keep this a true "ballpark buddy," we had to focus on the core, high-cost drivers. This means we've intentionally omitted some other high-cost components that you'll need to budget for in a real-world deployment. For example, if you plan to expose your Databricks functionality as a secure API to external consumers, you'll need to budget for:
+The calculator focuses on the core, high-cost drivers and intentionally omits some other high-cost components that you'll need to budget for in a real-world deployment. For example, if you plan to expose your Databricks functionality as a secure API to external consumers, you'll need to budget for:
 
 *   **Azure API Management (APIM):** The dedicated tool for API governance, security, and publishing. A production-ready instance can add a significant fixed cost (hundreds to thousands of dollars per month) to your bill.
 *   **Azure DevOps/GitHub Actions:** The cost of your CI/CD pipelines for automated deployment.

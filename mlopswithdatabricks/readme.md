@@ -6,7 +6,7 @@ description: "Copy-paste Azure CLI, Databricks CLI and MLflow scripts for the fu
 
 # MLOps on Azure Databricks: Scripts and Field Notes for the Full Lifecycle
 
-Working code for running machine learning in production on Azure Databricks: the CLI commands to stand up the environments, the MLflow and Unity Catalog configuration, the compute and cost settings, and the deployment, monitoring and governance pieces that keep a platform honest. Every snippet is copy-paste ready, and every chapter carries the field notes I wish someone had handed me before the first production incident — the judgment calls around the code, not just the code.
+Working code for running machine learning in production on Azure Databricks: the CLI commands to stand up the environments, the MLflow and Unity Catalog configuration, the compute and cost settings, and the deployment, monitoring and governance pieces that keep a platform honest. Check your Databricks CLI version before starting, and substitute your workspace identifiers in the examples. Every chapter carries the field notes I wish someone had handed me before the first production incident — the judgment calls around the code, not just the code.
 
 The material grew out of my book [Machine Learning Operations (MLOps) with Databricks on Azure End-to-End](https://www.amazon.com/dp/B0FTSY78DR), but this page stands on its own: use it as a checklist, steal the scripts, argue with the defaults.
 
@@ -37,18 +37,16 @@ This section deploys a functional MLOps skeleton on Azure and Databricks with no
 
 ### Field Notes
 
-Two traps before you run anything. **First, the CLI generation.** The `pip install databricks-cli` below installs the legacy CLI, which is in maintenance mode. The current Databricks CLI — the one that understands `bundle deploy` — is a separate binary install. Check which one you have with `databricks version` before a tutorial sends you down the wrong path. **Second, authentication.** The account-console username and password in Step 4 still work in places, but the direction of travel is **service principals with OAuth** — especially once CI enters the picture, because a token tied to a person leaves with that person.
+**Authentication** first. The account-console username and password in Step 4 still work in places, but the direction of travel is **service principals with OAuth** — especially once CI enters the picture, because a token tied to a person leaves with that person.
 
-Two more from experience. Use **Azure Cloud Shell** for the Azure parts (pre-authenticated, nothing to install), and deploy every workspace into the **same region** as your metastore — Unity Catalog metastores are regional, and a workspace can only attach to a metastore in its own region. Finally, the **Premium SKU** is not optional here: Unity Catalog and the audit logs used later in this guide require it. Standard tier will get you a workspace and then stop cooperating.
+Deploy every workspace into the **same region** as your metastore — Unity Catalog metastores are regional, and a workspace can only attach to a metastore in its own region. Finally, the **Premium SKU** is not optional here: Unity Catalog and the audit logs used later in this guide require it. Standard tier will get you a workspace and then stop cooperating.
 
 ### Prerequisites
 
 Before you begin, ensure you have the following tools installed and configured:
 
-**Pro Tip:** A great way to get started with minimal setup is to use the Azure Cloud Shell. It's a browser-based shell environment that has the Azure CLI pre-installed and authenticated. You can launch it directly from the Azure Portal.
-
-- **Azure CLI**: If working locally, ensure it is installed and you are authenticated to your Azure subscription (`az login`). This is already handled if you use Azure Cloud Shell.
-- **Databricks CLI**: Install it with:
+- **Azure CLI**: Azure Cloud Shell has it pre-installed and authenticated. Locally, install it and run `az login`.
+- **Databricks CLI**: The command below installs the legacy CLI, which is in maintenance mode. The current Databricks CLI, which understands `bundle deploy`, is a separate binary install. Run `databricks version` to see which one you have. Install the legacy CLI with:
   ```bash
   pip install databricks-cli
   ```

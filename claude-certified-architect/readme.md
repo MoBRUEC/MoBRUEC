@@ -20,7 +20,7 @@ I went through the blueprint objective by objective and built a full scenario se
 - [Who it is actually for](#who-it-is-actually-for)
 - [The blueprint, and what the weights tell you](#the-blueprint-and-what-the-weights-tell-you)
 - [How to prepare](#how-to-prepare)
-- [The ten decisions the exam keeps asking](#the-ten-decisions-the-exam-keeps-asking)
+- [Ten architecture decisions to practise](#ten-architecture-decisions-to-practise)
 - [The three official sample questions](#the-three-official-sample-questions)
 - [Logistics: fee, retakes, validity](#logistics-fee-retakes-validity)
 - [Frequently asked questions](#frequently-asked-questions)
@@ -57,7 +57,7 @@ Two details in that table matter more than they look.
 
 Anthropic's recommended experience is **three or more years in systems architecture or platform engineering**, plus **six or more months of hands-on production work** with Claude or comparable LLM systems. None of it is mandatory; the credential is awarded on exam performance alone.
 
-Read that second requirement carefully. Six months *in production* is doing a lot of work in that sentence. A large share of the item bank turns on things you only learn by operating a system: how spend behaves when a multi-step agent re-sends its accumulated tool results on every turn, what a cache prefix invalidation actually costs you, why an agent that fails silently still closes its session looking healthy.
+The second requirement, six months *in production*, matters because many of the published objectives turn on things you only learn by operating a system: how spend behaves when a multi-step agent re-sends its accumulated tool results on every turn, what a cache prefix invalidation actually costs you, why an agent that fails silently still closes its session looking healthy.
 
 The guide is equally explicit about who it excludes: entry-level developers, casual users, and anyone whose role is prompt writing without broader system design responsibility. This is a **solution architect** exam. If your instinct on a hard question is to reach for a better prompt, you will lose points, because the wrong answers are frequently written as plausible prompt fixes to problems that prompts cannot fix.
 
@@ -118,9 +118,9 @@ Building the end-to-end system, if you do not have one, is the other route — a
 
 ---
 
-## The ten decisions the exam keeps asking
+## Ten architecture decisions to practise
 
-This is the part that is not in any guide. Working through the objectives at scenario depth, the same ten decisions surface again and again, in different costumes. Learn these and a large share of the item bank stops being surprising.
+I mapped the published objectives to ten architecture decisions and built practice scenarios for each.
 
 ### 1. Least privilege, and the confused deputy
 

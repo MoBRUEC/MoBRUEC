@@ -61,21 +61,21 @@ That is also why I test the tools. In my [Archify run](https://mohammed-brueckne
 
 ## Model and communicate
 
-**[Architecture as Code](https://mohammed-brueckner.com/archimate/)** makes the case for treating architecture diagrams as reviewable text rather than binary drawings. The win is not prettier output. It is a diff somebody can challenge before the wrong dependency becomes documentation.
+**[Architecture as Code](https://mohammed-brueckner.com/archimate/)** shows how to review a diagram change in Git before merging it.
 
 **[PlantUML with ArchiMate](https://mohammed-brueckner.com/plantuml-how-to/)** is the practical reference: setup, export, styling, business views, Archi integration, and the errors that otherwise consume an afternoon. Keep [the templates](https://mohammed-brueckner.com/plantuml-how-to/templates/) nearby when a blank page is the obstacle.
 
-**[Archify](https://mohammed-brueckner.com/archify/)** addresses the next failure mode. Text in Git is still only somebody's memory. Archify asks an agent to anchor diagram nodes to source files, then validates the result before rendering a portable artifact.
+**[Archify](https://mohammed-brueckner.com/archify/)** addresses the next failure mode. Text in Git is still only somebody's memory. Archify asks an agent to anchor diagram nodes to source files and validates the result before rendering.
 
 **[Building jArchi from source](https://mohammed-brueckner.com/jArchi-Build/)** is the narrow, verified procedure for getting the Archi scripting plugin built when the ready-made path is not available.
 
 ## Govern and operate
 
-**[TOGAF, COBIT, ITIL 4, and NIST CSF 2.0](togaf-cobit-itil-nist/)** is not an attempt to crown one framework or collapse four vocabularies into a spreadsheet. It is a traceability canvas for following one decision across architecture, governance, service management, and cybersecurity.
+**[TOGAF, COBIT, ITIL 4, and NIST CSF 2.0](togaf-cobit-itil-nist/)** is a traceability canvas for following one decision across architecture, governance, service management, and cybersecurity.
 
 **[APIOps as Code](https://mohammed-brueckner.com/apiops/)** applies the same discipline to APIs: versioned specifications, automated checks, publication, operation, and retirement. An API lifecycle that depends on somebody remembering the wiki page is not a lifecycle. It is a hope with endpoints.
 
-**[Integration in a Serverless World](https://mohammed-brueckner.com/integration/)** connects the enterprise view to event-driven and low-code integration choices. Architecture remains necessary when the implementation becomes easier. Especially then.
+**[Integration in a Serverless World](https://mohammed-brueckner.com/integration/)** is based on my Azure Summit talk and covers integration choices when teams use low-code and serverless tools.
 
 ## AI and accountability
 

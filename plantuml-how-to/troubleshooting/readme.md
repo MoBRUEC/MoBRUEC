@@ -6,7 +6,7 @@ description: "The PlantUML error catalog: include failures, size limits, linetyp
 
 # PlantUML Troubleshooting: Every Error I Have Hit (and Fixed)
 
-Years of PlantUML in real projects, condensed into a catalog. Organized by symptom, because that is how you actually search for these things. If your error is not here, the answer is almost always: update PlantUML first, then come back.
+Find the matching symptom below. If yours is missing, record the PlantUML version (`java -jar plantuml.jar -version`) and the Graphviz test result (`-testdot`), then reduce the diagram to the smallest case that still fails. Update PlantUML when the cause turns out to be a version mismatch.
 
 > 📚 Companion pages: [PlantUML with ArchiMate Guide](https://mohammed-brueckner.com/plantuml-how-to/) · [Templates](../templates/) · [PlantUML vs. Mermaid](../plantuml-vs-mermaid/)
 

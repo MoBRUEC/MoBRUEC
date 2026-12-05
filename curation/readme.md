@@ -23,55 +23,28 @@ Looking for more great reads than the ones below?
 ---
 
 ## 🏆 Cloud Analytics Platform Analysis
-### Comparative Evaluation Guide
+
+Choosing between Databricks, Snowflake and Fabric? Start with the comparison of Power BI integration and total cost.
+
 * **[Databricks vs. Snowflake vs. Microsoft Fabric: Enterprise Decision Framework](https://www.linkedin.com/posts/mbrueckner_%F0%9D%90%8B%F0%9D%90%9E%F0%9D%90%AD%F0%9D%90%AC-%F0%9D%90%9C%F0%9D%90%A8%F0%9D%90%A6%F0%9D%90%A9%F0%9D%90%9A%F0%9D%90%AB%F0%9D%90%9E-%F0%9D%90%AD%F0%9D%90%A1%F0%9D%90%AB%F0%9D%90%9E%F0%9D%90%9E-%F0%9D%90%80%F0%9D%90%A7%F0%9D%90%9A%F0%9D%90%A5%F0%9D%90%B2%F0%9D%90%AD%F0%9D%90%A2%F0%9D%90%9C%F0%9D%90%AC-activity-7252204160182366210-GMw3?utm_source=share&utm_medium=member_desktop&rcm=ACoAAACB198Bidmk931Kx8hpScL3yDAbdSuzrL0)**  
-  Comparative analysis matrix covering:  
-  - AI/ML Pipeline Performance  
-  - SQL Optimization Benchmarks  
-  - Power BI Integration Depth  
-  - Total Cost of Ownership Models
 
 ---
 
 ## 🏗️ Modern Enterprise Architecture
 ### Team Topologies & Governance
 * **[Cloud-Native Team Structures: The IT Architectural Assemble](https://medium.com/micromusings/the-it-architectural-assemble-d72a490287e3)**  
-  Implementation guide for:  
-  - Microservices Governance Frameworks  
-  - DevOps Pipeline Optimization  
-  - Cross-Functional Product Team Design
+  How should architects fit into cross-functional product teams?
 
 ### Strategic Alignment Patterns
 * **[Architect's Balance: Technology Strategy vs Business Value](https://www.linkedin.com/pulse/architects-juggling-act-technology-business-strategy-brueckner-nvorf/)**  
-  Risk mitigation framework addressing:  
-  - Cloud Migration Roadblocks  
-  - Legacy System Modernization  
-  - Digital Transformation KPIs
+  How do you weigh a technology choice against the business case when the two pull apart?
 
 ---
 
 ## 🚀 Production AI Implementation
 ### Enterprise-Grade LLM Development
 * **[Beyond Prompting: LLM Software Engineering Patterns](https://www.linkedin.com/pulse/prompting-enough-software-generation-llms-lessons-learnt-brueckner-wmate/)**  
-  Technical playbook covering:  
-  - RAG Architecture Best Practices  
-  - Code Validation Pipelines  
-  - LLM Observability Stack Design
-
----
-
-## 🔍 Decision-Making Frameworks
-**How these insights translate into action:**  
-The articles above provide actionable insights that feed into these core decision-making frameworks:
-
-**1. Analytics Platform Selection Matrix**  
-- Performance Requirements • Integration Complexity • Team Skill Mapping  
-
-**2. Architecture Governance Checklist**  
-- Value Stream Analysis • Technology Radar Maintenance • Risk Assessment Protocols  
-
-**3. LLM Implementation Guardrails**  
-- Hallucination Mitigation • Data Privacy Controls • Model Retraining Workflows  
+  What does it take, beyond the prompt, to get working software out of an LLM?
 
 ---
 

@@ -5,12 +5,12 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Internal Developer Platforms: From Tools to Products in 2026 | Mohammed Brueckner</title>
 
-    <meta name="description" content="Why 80% of Internal Developer Platforms fail in 2026 and how to succeed by treating your platform as a product.">
+    <meta name="description" content="When developers still file a ticket to provision a resource, the platform team has inherited the queue. How to run an internal developer platform as a product.">
     <meta name="author" content="Mohammed Brueckner">
     <meta name="robots" content="index, follow">
     <link rel="icon" href="https://mohammed-brueckner.com/mohammed-brueckner-fav.ico" type="image/x-icon">
     <meta property="og:title" content="Internal Developer Platforms: From Tools to Products in 2026">
-    <meta property="og:description" content="Why 80% of Internal Developer Platforms fail and how to succeed by treating your platform as a product.">
+    <meta property="og:description" content="When developers still file a ticket to provision a resource, the platform team has inherited the queue. How to run an internal developer platform as a product.">
     <meta property="og:url" content="https://mohammed-brueckner.com/developer-platforms/">
     <meta property="og:type" content="website">
     <meta property="og:image" content="https://mohammed-brueckner.com/platform-economies/platform-economies-cover-lowres.jpg">
@@ -263,15 +263,14 @@
         <ul>
             <li><a href="#executive-summary">Executive Summary</a></li>
             <li><a href="#the-imperative">1. The 2026 Imperative</a></li>
-            <li><a href="#failure-data">2. The Failure Data</a></li>
-            <li><a href="#failure-modes">3. Five Fatal Failure Modes</a></li>
-            <li><a href="#product-mindset">4. The Product Mindset</a></li>
-            <li><a href="#metrics">5. Measuring What Matters</a></li>
-            <li><a href="#outcomes">6. Real-World Outcomes</a></li>
-            <li><a href="#cto-perspective">7. The CTO Perspective</a></li>
-            <li><a href="#roadmap">8. Implementation Roadmap</a></li>
-            <li><a href="#azure-cloud">9. Azure & Cloud-Native</a></li>
-            <li><a href="#decision">10. The 2026 Decision</a></li>
+            <li><a href="#failure-modes">2. Five Fatal Failure Modes</a></li>
+            <li><a href="#product-mindset">3. The Product Mindset</a></li>
+            <li><a href="#metrics">4. Measuring What Matters</a></li>
+            <li><a href="#outcomes">5. Real-World Outcomes</a></li>
+            <li><a href="#cto-perspective">6. The CTO Perspective</a></li>
+            <li><a href="#roadmap">7. Implementation Roadmap</a></li>
+            <li><a href="#azure-cloud">8. Azure & Cloud-Native</a></li>
+            <li><a href="#decision">9. The 2026 Decision</a></li>
         </ul>
     </nav>
 
@@ -285,37 +284,18 @@
                         <span class="badge badge-amber mb-4">2026 Strategic Imperative</span>
                         <h1 style="margin-bottom: 20px;">
                             <em style="color: #6B7A5A;">From Tools to Products:</em><br>
-                            Why Internal Developer Platforms Fail in 2026
+                            Running an Internal Developer Platform as a Product
                         </h1>
                         <p class="text-slate" style="font-size: 1.1rem; margin-bottom: 15px;">
-                            Platform engineering has become mandatory, yet 80% of IDPs fail. The difference between success and failure isn't technical—it's treating your platform as a product, not a tool.
+                            When developers still have to file a ticket to provision a resource, the platform team has inherited the queue. Start by measuring how long that request takes.
                         </p>
                         <p style="margin-bottom: 25px;">
                             By <a href="https://mohammed-brueckner.com/publications">Mohammed Brueckner</a>
                         </p>
-                        <div class="flex flex-wrap gap-3">
-                            <span class="badge badge-amber">📈 80% Failure Rate</span>
-                            <span class="badge badge-amber">👥 90% Adoption</span>
-                            <span class="badge badge-amber">🚀 8% Throughput Gain</span>
-                        </div>
                     </div>
-                    <div class="grid grid-2 gap-3">
-                        <div class="stat-box">
-                            <div class="stat-number text-red"><strong>80%</strong></div>
-                            <div class="stat-label">Platform Teams Fail</div>
-                        </div>
-                        <div class="stat-box">
-                            <div class="stat-number text-sage"><strong>70%</strong></div>
-                            <div class="stat-label">Disbanded in 18mo</div>
-                        </div>
-                        <div class="stat-box">
-                            <div class="stat-number text-dark">$2-3M</div>
-                            <div class="stat-label">Avg. Investment</div>
-                        </div>
-                        <div class="stat-box">
-                            <div class="stat-number text-amber"><strong>8%</strong></div>
-                            <div class="stat-label">Throughput Gain</div>
-                        </div>
+                    <div class="stat-box">
+                        <div class="stat-number text-dark">Day 1</div>
+                        <div class="stat-label">Measure how long a resource request takes today</div>
                     </div>
                 </div>
             </div>
@@ -326,7 +306,7 @@
             <div class="container">
                 <h2>Executive Summary</h2>
                 <p style="font-size: 1.1rem; margin-bottom: 25px;">
-                    Platform engineering has become mandatory in 2026, with 80% of large organizations now having platform teams. Yet 80% of Internal Developer Platforms fail—not from technical shortcomings, but because organizations treat them as infrastructure tools rather than products.
+                    An internal developer platform is supposed to remove the queue between a developer and the resources they need. When it is run as an infrastructure project, the queue usually survives with a portal in front of it. This guide covers the common failure modes, how to run the platform as a product, what to measure, and a roadmap.
                 </p>
 
                 <div class="highlight-box">
@@ -334,22 +314,7 @@
                     <p>Product-managed platforms with dedicated roadmaps, explicit ownership, and enablement metrics achieve measurable developer velocity gains. Tool-mindset platforms become "fancy portals that slow everyone down."</p>
                 </div>
 
-                <div class="grid grid-3 mb-8">
-                    <div class="card text-center">
-                        <div class="stat-number text-amber">90%</div>
-                        <div class="stat-label">Organizations have an IDP</div>
-                    </div>
-                    <div class="card text-center">
-                        <div class="stat-number text-red">80%</div>
-                        <div class="stat-label">IDPs are failing</div>
-                    </div>
-                    <div class="card text-center">
-                        <div class="stat-number text-sage">8%</div>
-                        <div class="stat-label">Throughput gain potential</div>
-                    </div>
-                </div>
-
-                <p>This whitepaper provides the data, failure modes, and implementation roadmap for CTOs and platform leaders to transform their IDPs from cost centers into strategic capabilities.</p>
+                
             </div>
         </section>
 
@@ -370,142 +335,13 @@
                 </div>
 
                 <div class="card mb-8">
-                    <h3>Gartner's 2026 Prediction Validated</h3>
-                    <div class="grid grid-2">
-                        <div>
-                            <p>Gartner predicted that by 2026, 80% of large software engineering organizations would establish dedicated platform engineering teams, representing nearly a doubling from 45% in 2022.</p>
-                            <p>This prediction has been validated: industry metrics confirm that roughly 80% of large organizations now have dedicated platform teams in some form.</p>
-                        </div>
-                        <div class="alert-box">
-                            <h4 style="color: #991B1B; margin-bottom: 10px;">The Hidden Crisis</h4>
-                            <p style="color: #B91C1C; margin: 0;">However, up to 70% of those platform teams fail to deliver meaningful impact, with almost half disbanded or restructured within 18 months.</p>
-                        </div>
-                    </div>
+                    <h3>Gartner's forecast</h3>
+                    <p>Gartner forecast that by 2026, 80% of large software engineering organizations would establish platform engineering teams (<a href="https://www.gartner.com/en/newsroom/press-releases/2023-11-28-gartner-hype-cycle-shows-ai-practices-and-platform-engineering-will-reach-mainstream-adoption-in-software-engineering-in-two-to-five-years" target="_blank" rel="noopener noreferrer">Gartner press release</a>). That is a forecast about teams being set up. It says nothing about how many of them succeed.</p>
                 </div>
 
                 <div class="card">
-                    <h3>Cultural Barriers Dominate Technical Challenges</h3>
-                    <div class="grid grid-3 mb-4">
-                        <div class="text-center p-4 bg-amber-light rounded">
-                            <div class="stat-number text-amber">45%</div>
-                            <div class="stat-label">Driving developer adoption as top challenge</div>
-                        </div>
-                        <div class="text-center p-4 bg-amber-light rounded">
-                            <div class="stat-number text-amber">44%</div>
-                            <div class="stat-label">Lack shared vision or product mindset</div>
-                        </div>
-                        <div class="text-center p-4 bg-amber-light rounded">
-                            <div class="stat-number text-amber">32%</div>
-                            <div class="stat-label">Lack product management approach</div>
-                        </div>
-                    </div>
-                    <p>These are not technical problems—they are organizational and disciplinary failures that stem from treating platform engineering as an infrastructure project rather than a product discipline.</p>
-                </div>
-            </div>
-        </section>
-
-        <!-- Section 2: Failure Data -->
-        <section id="failure-data" class="py-16 bg-white">
-            <div class="container">
-                <h2>The Failure Data: Quantifying the IDP Crisis</h2>
-
-                <div class="alert-box mb-8">
-                    <h3 style="color: #991B1B;">The 80% Failure Rate: Audited Enterprise Evidence</h3>
-                    <p style="color: #B91C1C; margin: 0;">Multiple independent sources converge on failure rates in the 70-80% range, with detailed auditing revealing consistent patterns. The research is explicit: the 80% failure rate for internal developer platforms is attributed primarily to "treating the platform as a tool rather than a product."</p>
-                </div>
-
-                <div class="table-wrap mb-8">
-                    <table>
-                        <thead>
-                            <tr>
-                                <th>Failure Pattern</th>
-                                <th>Prevalence</th>
-                                <th>Impact</th>
-                            </tr>
-                        </thead>
-                        <tbody>
-                            <tr>
-                                <td>Budget under $1M for broad organizational impact</td>
-                                <td><span style="color: #DC2626;">47.4%</span></td>
-                                <td>Resource constraint creates bottlenecks and backlogs</td>
-                            </tr>
-                            <tr>
-                                <td>No success measurement at all</td>
-                                <td><span style="color: #DC2626;">29.6%</span></td>
-                                <td>Failure invisible until organizational crisis</td>
-                            </tr>
-                            <tr>
-                                <td>Cannot determine if metrics improved</td>
-                                <td><span style="color: #DC2626;">24.2%</span></td>
-                                <td>No basis for course correction or improvement</td>
-                            </tr>
-                            <tr>
-                                <td>Lack shared vision or product mindset</td>
-                                <td><span style="color: #DC2626;">44.3%</span></td>
-                                <td>Organizational misalignment and priority conflicts</td>
-                            </tr>
-                            <tr>
-                                <td>Lack product management approach</td>
-                                <td><span style="color: #DC2626;">32.6%</span></td>
-                                <td>Reactive development without user-centered prioritization</td>
-                            </tr>
-                        </tbody>
-                    </table>
-                </div>
-
-                <div class="card mb-8">
-                    <h3>The 18-Month Restructuring Cycle</h3>
-                    <p>Nearly half of platform teams are disbanded or reorganized within 18 months, representing approximately two planning cycles—enough for initial implementation and early outcome assessment.</p>
-                    <div class="grid grid-2 mt-4">
-                        <div class="p-4 bg-red-light rounded">
-                            <h4>Direct Costs</h4>
-                            <ul style="list-style: none;">
-                                <li><span class="icon">$</span> $3-5M investment over 18 months</li>
-                                <li><span class="icon">⚙️</span> Disrupted engineering workflows</li>
-                                <li><span class="icon">🧠</span> Lost organizational learning</li>
-                            </ul>
-                        </div>
-                        <div class="p-4 bg-red-light rounded">
-                            <h4>Long-term Impact</h4>
-                            <ul style="list-style: none;">
-                                <li><span class="icon">⚠️</span> Damaged credibility for platform engineering</li>
-                                <li><span class="icon">☁️</span> Shadow infrastructure proliferation</li>
-                                <li><span class="icon">↓</span> Organizations left worse off than before</li>
-                            </ul>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="card">
-                    <h3>Comparative Failure Context</h3>
-                    <div class="grid grid-2">
-                        <div>
-                            <h4>General Software Projects vs. IDPs</h4>
-                            <div class="p-3 bg-slate-light rounded mb-2">
-                                <div class="flex justify-between">
-                                    <span>General software projects</span>
-                                    <span style="color: #D97706;">~65% failure rate</span>
-                                </div>
-                            </div>
-                            <div class="p-3 bg-red-light rounded" style="border-left: 4px solid #EF4444;">
-                                <div class="flex justify-between">
-                                    <span>Internal Developer Platforms</span>
-                                    <span style="color: #DC2626;">80% failure rate</span>
-                                </div>
-                            </div>
-                            <p class="text-slate" style="margin-top: 15px;">IDPs face unique challenges: cross-cutting scope, sophisticated users with alternatives, and complex organizational dynamics.</p>
-                        </div>
-                        <div>
-                            <h4>Vulnerability Factors</h4>
-                            <ul style="list-style: none;">
-                                <li><span class="icon" style="color: #8B9A7A;">👥</span> Sophisticated users with legitimate alternatives</li>
-                                <li><span class="icon" style="color: #8B9A7A;">🧩</span> Extraordinary use case diversity</li>
-                                <li><span class="icon" style="color: #8B9A7A;">📊</span> Complex organizational dynamics</li>
-                                <li><span class="icon" style="color: #8B9A7A;">⏰</span> Extended value timeline</li>
-                                <li><span class="icon" style="color: #8B9A7A;">📊</span> Measurement difficulty</li>
-                            </ul>
-                        </div>
-                    </div>
+                    <h3>The harder problems are organizational</h3>
+                    <p>Getting developers to adopt the platform voluntarily, and running it with a product manager and a roadmap, are harder than choosing the tooling.</p>
                 </div>
             </div>
         </section>
@@ -561,32 +397,32 @@
                         <div style="width: 50px; height: 50px; background: #FEFCE8; border-radius: 50%; display: flex; align-items: center; justify-content: center; margin-right: 15px; font-weight: bold; color: #B45309;">3</div>
                         <div>
                             <h3 style="margin: 0;">Underestimating Complexity and Maintenance</h3>
-                            <p class="text-slate" style="margin: 0;">The six-month portal trap: $200K for a button that provisions S3 buckets</p>
+                            <p class="text-slate" style="margin: 0;">The six-month portal trap: a funded project to build a button that provisions S3 buckets</p>
                         </div>
                     </div>
                     <p>Organizations invest months of engineering effort and substantial financial resources to create capabilities trivially simple through direct access.</p>
                     <div class="grid grid-2 mt-4">
                         <div>
-                            <h4>Platform Team Time Allocation</h4>
+                            <h4>Where a tool-mindset platform team's time goes</h4>
                             <div class="p-3 bg-slate-light rounded mb-2 flex justify-between">
-                                <span>Maintaining CI/CD glue</span>35%
+                                <span>Maintaining CI/CD glue</span>
                             </div>
                             <div class="p-3 bg-slate-light rounded mb-2 flex justify-between">
-                                <span>Fixing broken environments</span>25%
+                                <span>Fixing broken environments</span>
                             </div>
                             <div class="p-3 bg-slate-light rounded mb-2 flex justify-between">
-                                <span>Upgrading components</span>15%
+                                <span>Upgrading components</span>
                             </div>
                             <div class="p-3 bg-slate-light rounded mb-2 flex justify-between">
-                                <span>Answering tickets</span>15%
+                                <span>Answering tickets</span>
                             </div>
                             <div class="p-3 bg-green-light rounded flex justify-between" style="border-left: 4px solid #10B981;">
-                                <span>Building new features</span><span style="color: #059669;">10%</span>
+                                <span>Building new features</span>
                             </div>
                         </div>
                         <div class="p-4 bg-yellow-light rounded">
                             <h4 style="color: #92400E;">The Reality</h4>
-                            <p style="margin: 0;">With only 10% capacity for new features, platform evolution is effectively stalled. Maintenance consumes all innovation capacity.</p>
+                            <p style="margin: 0;">When glue, broken environments and tickets fill the week, building new features comes last and the platform stops evolving.</p>
                         </div>
                     </div>
                 </div>
@@ -787,14 +623,12 @@
                     <h3 style="color: #991B1B;">The Measurement Gap in Failed IDPs</h3>
                     <div class="grid grid-2 mt-4">
                         <div class="text-center">
-                            <div class="stat-number text-red">29%</div>
-                            <p style="color: #B91C1C;">Don't measure success at all</p>
+                            <p style="color: #B91C1C;">Teams that do not measure success at all</p>
                             <p class="text-slate" style="font-size: 0.85rem;">These teams cannot demonstrate value, identify problems, or justify continued investment.</p>
                         </div>
                         <div class="text-center">
-                            <div class="stat-number text-red">24%</div>
-                            <p style="color: #B91C1C;">Cannot determine if metrics improved</p>
-                            <p class="text-slate" style="font-size: 0.85rem;">Measurement without baselines, targets, or analytical capability. Total measurement failure rate: 53.8%.</p>
+                            <p style="color: #B91C1C;">Teams that cannot tell whether their metrics improved</p>
+                            <p class="text-slate" style="font-size: 0.85rem;">Measurement without baselines, targets, or analytical capability.</p>
                         </div>
                     </div>
                     <div class="p-4 bg-red-100 rounded mt-4">
@@ -810,43 +644,6 @@
         <section id="outcomes" class="py-16 bg-white">
             <div class="container">
                 <h2>Real-World Outcomes: Product Mindset in Practice</h2>
-
-                <div class="card mb-8">
-                    <h3>Velocity and Throughput Gains</h3>
-                    <div class="grid grid-2 mb-6">
-                        <div>
-                            <h4>Documented Improvements</h4>
-                            <div class="p-4 bg-white rounded shadow-sm mb-3">
-                                <div class="flex justify-between mb-1">
-                                    <span>Deployment Frequency</span>
-                                    <span style="color: #059669;">6x improvement</span>
-                                </div>
-                                <p class="text-slate" style="font-size: 0.85rem; margin: 0;">Mid-size fintech: 2/day → 12/day</p>
-                            </div>
-                            <div class="p-4 bg-white rounded shadow-sm mb-3">
-                                <div class="flex justify-between mb-1">
-                                    <span>Lead Time for Changes</span>
-                                    <span style="color: #059669;">90% reduction</span>
-                                </div>
-                                <p class="text-slate" style="font-size: 0.85rem; margin: 0;">6 hours → 35 minutes</p>
-                            </div>
-                            <div class="p-4 bg-white rounded shadow-sm">
-                                <div class="flex justify-between mb-1">
-                                    <span>Environment Provisioning</span>
-                                    <span style="color: #059669;">99% reduction</span>
-                                </div>
-                                <p class="text-slate" style="font-size: 0.85rem; margin: 0;">2 weeks → 15 minutes</p>
-                            </div>
-                        </div>
-                        <div style="display: flex; align-items: center; justify-content: center; background: linear-gradient(135deg, #8B9A7A, #374151); border-radius: 8px; min-height: 200px;">
-                            <span style="font-size: 5rem; opacity: 0.3; color: white;">🚀</span>
-                        </div>
-                    </div>
-                    <div class="p-4 bg-slate-light rounded">
-                        <h4>The 8% Throughput Improvement</h4>
-                        <p class="text-slate" style="margin: 0; font-size: 0.9rem;">Research and community reporting document meaningful velocity improvements from well-executed platform engineering. The specific figure of 8% throughput improvement appears in practitioner accounts as a conservative, achievable target for initial platform investment.</p>
-                    </div>
-                </div>
 
                 <div class="card mb-8">
                     <h3>Developer Experience Transformation</h3>
@@ -882,49 +679,6 @@
                     </div>
                 </div>
 
-                <div class="card">
-                    <h3>Business Value Realization</h3>
-                    <div class="grid grid-3">
-                        <div>
-                            <h4>Faster Time-to-Market</h4>
-                            <div class="flex justify-between p-2 bg-slate-light rounded mb-1">
-                                <span style="font-size: 0.9rem;">Competitive feature</span>
-                                <span style="color: #059669;">2 weeks faster</span>
-                            </div>
-                            <div class="flex justify-between p-2 bg-slate-light rounded mb-1">
-                                <span style="font-size: 0.9rem;">Customer deadline</span>
-                                <span style="color: #059669;">Risk avoided</span>
-                            </div>
-                            <div class="flex justify-between p-2 bg-slate-light rounded">
-                                <span style="font-size: 0.9rem;">Regulatory compliance</span>
-                                <span style="color: #059669;">Automated</span>
-                            </div>
-                        </div>
-                        <div>
-                            <h4>Talent Retention</h4>
-                            <ul style="list-style: none; font-size: 0.9rem;">
-                                <li>• Improved developer experience reduces attrition</li>
-                                <li>• Strong platform reputation attracts candidates</li>
-                                <li>• Better offer acceptance rates</li>
-                            </ul>
-                        </div>
-                        <div>
-                            <h4>Cost Optimization</h4>
-                            <div class="flex justify-between p-2 bg-slate-light rounded mb-1">
-                                <span style="font-size: 0.9rem;">Right-sizing</span>
-                                <span style="color: #059669;">20-30%</span>
-                            </div>
-                            <div class="flex justify-between p-2 bg-slate-light rounded mb-1">
-                                <span style="font-size: 0.9rem;">Spot instances</span>
-                                <span style="color: #059669;">40-60%</span>
-                            </div>
-                            <div class="flex justify-between p-2 bg-slate-light rounded">
-                                <span style="font-size: 0.9rem;">Waste elimination</span>
-                                <span style="color: #059669;">10-15%</span>
-                            </div>
-                        </div>
-                    </div>
-                </div>
             </div>
         </section>
 
@@ -1003,11 +757,11 @@
                         <h3>ROI Framework</h3>
                         <div class="p-3 mb-2 bg-sage-light rounded">
                             <h4 style="font-size: 0.95rem; margin-bottom: 5px;">Developer Productivity</h4>
-                            <p style="font-size: 0.85rem; margin: 0; color: #64748B;">15% more capacity for features, 23% increase in feature velocity</p>
+                            <p style="font-size: 0.85rem; margin: 0; color: #64748B;">More engineering time for features instead of setup and tickets</p>
                         </div>
                         <div class="p-3 mb-2 bg-amber-light rounded">
                             <h4 style="font-size: 0.95rem; margin-bottom: 5px;">Infrastructure Efficiency</h4>
-                            <p style="font-size: 0.85rem; margin: 0; color: #64748B;">20-40% cost reduction, 30-50% operational efficiency</p>
+                            <p style="font-size: 0.85rem; margin: 0; color: #64748B;">Fewer idle environments and less duplicated tooling</p>
                         </div>
                         <div class="p-3 bg-slate-light rounded">
                             <h4 style="font-size: 0.95rem; margin-bottom: 5px;">Risk Reduction</h4>
@@ -1016,35 +770,6 @@
                     </div>
                 </div>
 
-                <div class="card">
-                    <h3>The Cost of Failure vs. Cost of Proper Investment</h3>
-                    <div class="grid grid-2">
-                        <div class="p-6 bg-red-light rounded">
-                            <h4 style="color: #991B1B;">Tool-Mindset Investment</h4>
-                            <div class="text-center my-4">
-                                <div style="font-size: 2.5rem; font-weight: 700; color: #DC2626;">$2-3M</div>
-                                <p style="color: #B91C1C; margin: 0;">Over 18 months</p>
-                            </div>
-                            <div class="text-center my-4">
-                                <div style="font-size: 2rem; font-weight: 700; color: #DC2626;">80%</div>
-                                <p style="color: #B91C1C; margin: 0;">Failure Probability</p>
-                            </div>
-                            <p style="color: #B91C1C; font-size: 0.9rem; margin: 0;">Negative expected value: wasted investment plus opportunity cost</p>
-                        </div>
-                        <div class="p-6 bg-green-light rounded">
-                            <h4 style="color: #065F46;">Product-Mindset Investment</h4>
-                            <div class="text-center my-4">
-                                <div style="font-size: 2.5rem; font-weight: 700; color: #059669;">$3-5M</div>
-                                <p style="color: #047857; margin: 0;">Annually ongoing</p>
-                            </div>
-                            <div class="text-center my-4">
-                                <div style="font-size: 2rem; font-weight: 700; color: #059669;">70%</div>
-                                <p style="color: #047857; margin: 0;">Success Probability</p>
-                            </div>
-                            <p style="color: #047857; font-size: 0.9rem; margin: 0;">Strongly positive: compounding velocity gains and sustainable advantage</p>
-                        </div>
-                    </div>
-                </div>
             </div>
         </section>
 
@@ -1225,10 +950,6 @@
                     </div>
                     <div class="card">
                         <h3>Kubernetes as Product Foundation</h3>
-                        <div class="text-center mb-4">
-                            <div class="stat-number text-blue">71%</div>
-                            <p class="text-slate">Platform teams using or planning to use Kubernetes</p>
-                        </div>
                         <ul style="list-style: none; font-size: 0.9rem;">
                             <li><span style="color: #3B82F6;">⇄</span> Workload portability across multi-cloud and hybrid environments</li>
                             <li><span style="color: #3B82F6;">🔌</span> Extensibility through custom resources and operators</li>
@@ -1271,7 +992,7 @@
 
                 <div class="alert-box mb-8">
                     <h3 style="color: #991B1B;">The Convergence of Forces</h3>
-                    <p style="color: #B91C1C;">The 2026 landscape presents a critical challenge: platform engineering is operationally necessary (80% adoption, institutional validation) but execution is failing (80% failure rate, 70% without measurable impact).</p>
+                    <p style="color: #B91C1C;">Most large engineering organizations now run some form of platform team. Whether it shortens the queue depends on how the platform is run.</p>
                     <div class="grid grid-2 mt-4">
                         <div class="p-4 bg-white rounded shadow-sm">
                             <h4 style="color: #991B1B;">The Imperative</h4>
@@ -1303,15 +1024,11 @@
                 <div class="grid grid-2 mb-8">
                     <div class="p-6 bg-red-light rounded">
                         <h3 style="color: #991B1B;">Continue Treating IDPs as Tools</h3>
-                        <div class="text-center my-4">
-                            <div style="font-size: 3rem; font-weight: 700; color: #DC2626;">80%</div>
-                            <p style="color: #B91C1C;">Probability of Failure</p>
-                        </div>
                         <ul style="list-style: none; font-size: 0.9rem;">
                             <li><span style="color: #EF4444;">✗</span> Infrastructure project funding and management</li>
                             <li><span style="color: #EF4444;">✗</span> No dedicated product management</li>
                             <li><span style="color: #EF4444;">✗</span> Activity-based success metrics</li>
-                            <li><span style="color: #EF4444;">✗</span> Organizational pressure at 18 months</li>
+                            <li><span style="color: #EF4444;">✗</span> Success judged by tickets closed and tools installed</li>
                         </ul>
                         <div class="p-3 bg-red-100 rounded mt-4">
                             <p style="color: #991B1B; font-weight: 600; margin: 0;">Outcome: Wasted investment, organizational cynicism, capability gap</p>
@@ -1319,10 +1036,6 @@
                     </div>
                     <div class="p-6 bg-green-light rounded">
                         <h3 style="color: #065F46;">Invest in Platform-as-Product</h3>
-                        <div class="text-center my-4">
-                            <div style="font-size: 3rem; font-weight: 700; color: #059669;">70%</div>
-                            <p style="color: #047857;">Probability of Success</p>
-                        </div>
                         <ul style="list-style: none; font-size: 0.9rem;">
                             <li><span style="color: #10B981;">✓</span> Ongoing product investment with dedicated PM</li>
                             <li><span style="color: #10B981;">✓</span> Developer-centered design approach</li>
@@ -1341,11 +1054,9 @@
                     <div class="grid grid-2">
                         <div class="p-4 rounded" style="background: rgba(255,255,255,0.1);">
                             <p style="color: white; margin-bottom: 5px;">"Cost center—infrastructure to be minimized"</p>
-                            <p style="color: #F87171; font-weight: 700; margin: 0;">~20% Success Probability</p>
                         </div>
                         <div class="p-4 rounded" style="background: rgba(255,255,255,0.1);">
                             <p style="color: white; margin-bottom: 5px;">"Product—investment for developer and business outcomes"</p>
-                            <p style="color: #34D399; font-weight: 700; margin: 0;">~70% Success Probability</p>
                         </div>
                     </div>
                 </div>

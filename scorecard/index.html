@@ -67,7 +67,7 @@ permalink: /scorecard/
     <div class="container">
         <span class="badge">Interactive Tool</span>
         <h1>The Platform Compression Scorecard</h1>
-        <p style="font-size: 1.1rem; max-width: 720px;">Seventy percent of organizations track API volume. Less than ten percent track API business value. In that gap is where compression happens. Score your organization on the five signals that actually predict it — from the book <a href="https://mohammed-brueckner.com/platform-economies/"><strong>Platform Economies</strong></a>. New to the topic? Start with <a href="https://mohammed-brueckner.com/platform-economy/">What Is a Platform Economy?</a></p>
+        <p style="font-size: 1.1rem; max-width: 720px;">Rate your organization on the five platform compression signals from the book <a href="https://mohammed-brueckner.com/platform-economies/"><strong>Platform Economies</strong></a>. New to the topic? Start with <a href="https://mohammed-brueckner.com/platform-economy/">What Is a Platform Economy?</a></p>
     </div>
 </header>
 
@@ -75,7 +75,7 @@ permalink: /scorecard/
 
     <div class="card">
         <h2>How it works</h2>
-        <p>Score each signal category from 1 to 5. One means critical vulnerability. Five means resilient strength. Then look at the <em>shape</em>: a symmetrical shape with nothing below 3 means you are reading the signals. A spiky shape with a score at 1 marks your blind spot — and the blind spot is where the attack will come.</p>
+        <p>Rate each category from 1 to 5. Start with your lowest score. What evidence led you to give it that rating, and what would change your assessment? Note the scores if you want to compare them at your next review.</p>
         <p class="note">Trajectory beats position: low scores that are improving are healthier than high scores that are declining.</p>
     </div>
 
@@ -303,7 +303,7 @@ document.getElementById("scoreBtn").addEventListener("click", function () {
     var strong2 = document.createElement("strong");
     strong2.textContent = "A spiky shape. ";
     p2.appendChild(strong2);
-    p2.appendChild(document.createTextNode("Anything at 1 or 2 is a blind spot, and the blind spot is where the attack will come. Read the category readings below — then read the chapter behind them."));
+    p2.appendChild(document.createTextNode("Anything at 1 or 2 is an area you consider exposed. Start with the lowest: what evidence led to that rating? Read the category readings below, then the chapter behind them."));
     overall.appendChild(p2);
   }
   verdicts.appendChild(overall);

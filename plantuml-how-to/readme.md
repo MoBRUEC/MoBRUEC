@@ -63,7 +63,7 @@ alternates:
 
 # PlantUML with ArchiMate: Complete Guide
 
-A comprehensive guide for using PlantUML with ArchiMate extensions for enterprise architecture modeling.
+To draw the AWS example, start with [Quick Start Examples](#quick-start-examples). For a local installation, open the [Local Setup Guide](#local-setup-guide). If an include fails, go to [Troubleshooting](#troubleshooting).
 
 I also wrote a book about what happens one level up, when the API becomes the product: [Platform Economies](https://platformeconomies.com).
 
@@ -71,7 +71,6 @@ I also wrote a book about what happens one level up, when the API becomes the pr
 
 ## Table of Contents
 
-- [Introduction](#introduction)
 - [Quick Start Examples](#quick-start-examples)
 - [Local Setup Guide](#local-setup-guide)
 - [Usage and Export](#usage-and-export)
@@ -85,12 +84,6 @@ I also wrote a book about what happens one level up, when the API becomes the pr
 - [A Real-World Enterprise Case](#a-real-world-enterprise-case)
 - [Working with PlantUML in 2026](#working-with-plantuml-in-2026)
 - [Templates and Further Reading](#templates-and-further-reading)
-
----
-
-## Introduction
-
-PlantUML is a powerful tool for creating diagrams from plain text descriptions. When combined with ArchiMate extensions, it becomes an effective solution for enterprise architecture modeling. This guide covers both local and online usage scenarios.
 
 ---
 
@@ -997,7 +990,7 @@ The single most common source of broken ArchiMate diagrams is the wrong relation
 
 ## Troubleshooting
 
-The full catalog lives at [PlantUML Troubleshooting: Every Error I Have Hit](troubleshooting/). The five that cause 90% of pain:
+The full catalog lives at [PlantUML Troubleshooting: Every Error I Have Hit](troubleshooting/). The five I run into most often:
 
 **1. "Your diagram is too large" on the public online server.**
 The hosted PlantUML server caps image size. Fix: render locally, use [Kroki.io](https://kroki.io/) (higher limits), or split the diagram into views. A view per stakeholder question beats one mega-diagram anyway.

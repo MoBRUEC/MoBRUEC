@@ -8,7 +8,7 @@
     <meta property="og:image" content="https://mohammed-brueckner.com/platform-economies/platform-economies-cover-lowres.jpg">
     <link rel="icon" href="https://mohammed-brueckner.com/mohammed-brueckner-fav.ico" type="image/x-icon">
     
-    <meta name="description" content="Free Azure Data & ML Platform cost calculator. Get accurate ballpark estimates for multi-environment Azure deployments including AKS, Databricks, Storage, Security, and Networking.">
+    <meta name="description" content="Free Azure Data & ML Platform cost calculator. Get ballpark estimates for multi-environment Azure deployments including AKS, Databricks, Storage, Security, and Networking.">
     <meta name="keywords" content="Azure cost calculator, cloud cost estimation, data platform cost, ML platform cost, Azure pricing, AKS cost, Databricks cost, Azure storage cost, cloud budgeting, multi-environment cost calculator, Mohammed Brueckner">
     <meta name="author" content="Mohammed Brueckner">
     
@@ -290,7 +290,8 @@
                                     </select>
                                 </div>
                                 <div class="col-md-6">
-                                    <label class="form-label">Azure Region</label>
+                                    <label class="form-label">Regional adjustment assumption</label>
+                                    <p class="pricing-note">This calculator's own assumption: US prices as the baseline, adjusted by the percentage shown. Not a price quote; check the Azure pricing page for your region.</p>
                                     <div class="form-check">
                                         <input class="form-check-input" type="radio" name="location" id="location-us" value="us">
                                         <label class="form-check-label" for="location-us">US (Baseline)</label>
@@ -1258,7 +1259,7 @@
                 md += `- **[MLOps with Databricks on Azure End-to-End](https://www.amazon.com/dp/B0FTSY78DR)** - Building production-grade MLOps systems\n\n`;
                 md += `---\n\n`;
                 md += `**Calculator:** [https://mohammed-brueckner.com/databricks/cost-calculator/](https://mohammed-brueckner.com/databricks/cost-calculator/)\n\n`;
-                md += `*Disclaimer: Ballpark estimate for ${results.location.toUpperCase()} region. Actual costs may vary.*\n`;
+                md += `*Disclaimer: Ballpark estimate. Regional adjustment assumed by this calculator for ${results.location.toUpperCase()}: US baseline, Europe -5%, Asia +10%, Australia +20%. Not a price quote. Actual costs may vary.*\n`;
                 md += `*© 2025 Mohammed Brueckner / mohammed-brueckner.com. All rights reserved.*\n`;
 
                 markdownOutput.value = md;

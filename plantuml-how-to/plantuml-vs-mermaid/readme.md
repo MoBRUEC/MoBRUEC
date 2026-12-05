@@ -42,7 +42,7 @@ I use both. That is the answer nobody wants, but the honest one: they overlap in
 
 **Scale.** Landscape views with forty elements, migration views with three plateaus, technology layers with nested groupings — PlantUML's local rendering handles these without breaking a sweat. Mermaid's in-browser layout starts to wobble far earlier, and when it wobbles you have few knobs to turn.
 
-**Layout control.** `skinparam linetype ortho`, direction hints, hidden ranking constraints — PlantUML gives you a steering wheel. Mermaid gives you a seat. For a diagram going into a steering-committee deck, the steering wheel is not optional.
+**Layout control.** PlantUML lets me set the line style (`skinparam linetype ortho`), add direction hints and hidden layout constraints. I use those controls when the placement of a dependency matters to the reader. Mermaid offers few of them.
 
 **Everything is text in a real toolchain.** Local jar, `-pipe` in CI, Kroki as an HTTP renderer, Graphviz or Smetana underneath. PlantUML slots into a documentation-as-code pipeline like a grown-up tool.
 

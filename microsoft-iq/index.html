@@ -161,6 +161,26 @@
         color: #525d6a;
         margin: 0;
       }
+      .iq-splash-text {
+        margin-top: 14px;
+        text-align: left;
+        font-size: 13px;
+        color: #2e3540;
+      }
+      .iq-splash-text summary {
+        cursor: pointer;
+        text-align: center;
+        color: #1d4ed8;
+        font-weight: 600;
+      }
+      .iq-splash-text ul {
+        max-height: 40vh;
+        overflow-y: auto;
+        margin: 10px 0 0;
+        padding-left: 18px;
+        line-height: 1.45;
+      }
+      .iq-splash-text li { margin-bottom: 6px; }
       .iq-win {
         animation: iq-glow 1.8s ease-in-out infinite;
       }
@@ -64554,7 +64574,19 @@ function App() {
         <div class="iq-splash-track" aria-hidden="true">
           <div class="iq-splash-bar"></div>
         </div>
-        <p class="iq-splash-status">Preparing the sunlit 3D pavilion…</p>
+        <p class="iq-splash-status">Loading the 3D guide…</p>
+        <details class="iq-splash-text">
+          <summary>Read the guide as text</summary>
+          <ul>
+            <li><strong>IQ Overview</strong>: Your people, your agents, and the connected intelligence layer above your data.</li>
+            <li><strong>Work IQ</strong>: Maps how people actually collaborate across teams, workflows, emails, and meetings.</li>
+            <li><strong>Fabric IQ</strong>: Translates raw enterprise data into shared business semantics, ontologies, and live state.</li>
+            <li><strong>Foundry IQ</strong>: Permission-aware agentic retrieval over documents, manuals, SOPs, and vector embeddings.</li>
+            <li><strong>Web IQ</strong>: Fresh, low-latency grounding from the open web, licensed sources, and structured facts.</li>
+            <li><strong>Security</strong>: Identity, data governance, threat protection, SIEM analytics, and device posture around every agent.</li>
+            <li><strong>Agent 365</strong>: A central control plane to observe, govern, and secure Microsoft and third-party agents at scale.</li>
+          </ul>
+        </details>
       </div>
     </div>
     <div id="root"></div>

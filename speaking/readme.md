@@ -47,7 +47,7 @@ I am based in **Munich** and work in **English and German**.
 - **Practical enterprise AI** — from pilots to value: why AI projects die, and what the ones that survive do differently.
 - **Architecture as code** — PlantUML, ArchiMate, and why diagrams deserve better than desktop drawing tools. The material behind the most-read pages on this site.
 - **Data and AI platforms on Azure** — Databricks, Microsoft Fabric, MLOps: the architecture behind governed, scalable AI.
-- **Change management** — why 70% of transformation projects fail, and the Double Trinity Pyramid model for doing better.
+- **Change management** — diagnosing stalled change with the Double Trinity Pyramid.
 
 ---
 
@@ -65,13 +65,14 @@ I am based in **Munich** and work in **English and German**.
 
 ## Workshops
 
-Talks inform. Workshops change what people do on Monday morning. The formats I run:
+At Microsoft, I ran an AI and sustainability envisioning workshop for a global consumer goods group. The teams ranked the proposed use cases and took that list into delivery.
+
+The formats I run:
 
 - **AI Design Sprints** — rapid, structured innovation workshops that move a concept to a testable prototype in days, not quarters.
 - **AI opportunity mapping** — finding the use cases in your organization where AI pays back, and killing the ones that will not.
 - **Envisioning and design thinking workshops** — Billboard Design Thinking and envisioning formats for leadership and product teams.
 
-One example, anonymized: an **AI and sustainability envisioning workshop for a global consumer goods group**, run during my time at Microsoft. The goal: discover AI use cases that serve ambitious sustainability targets. Automation and sustainability turned out to reinforce each other — the sessions produced a concrete, ranked list of use cases the teams took into delivery.
 
 ![Mohammed Brückner presenting the NASA cost curve and the requirements illusion at a Munich workshop](speaking-requirements-illusion.jpg)
 

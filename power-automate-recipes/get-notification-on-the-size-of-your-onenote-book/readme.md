@@ -7,23 +7,15 @@ permalink: /power-automate-recipes/get-notification-on-the-size-of-your-onenote-
 ## Get yourself a note about the size of your OneNote book. 
 
 ![Checking your OneNote book size](../images/01.png)
-The formula for the file size conversion:
+The expression converts the file size from bytes to MiB (dividing by 1024 twice):
 
-*div(div(outputs('Get_file_metadata_using_path')?['body/Size'],1024),1024)*
+```
+div(div(outputs('Get_file_metadata_using_path')?['body/Size'],1024),1024)
+```
 
-In this simple flow, a notification via Teams will be sent in regular intervals. If the OneNote book queried grows beyond 2 GB in size you should consider splitting it up into multiple OneNote books, for performance and efficiency reasons. (Depends on your client hardware, however. Assuming you are using OneNote maybe via the fat client for your OS, be it Windows or MacOS.)
+In this simple flow, a notification via Teams is sent at regular intervals. I take 2 GB (about 2048 MiB) as my cue to review the notebook's performance and consider splitting it; where that point lies depends on your client and hardware, for example the OneNote desktop app on Windows or macOS.
 
-Want to learn more? Check out my many other articles:
-
-[Advanced Automation using Azure & serverless services](https://medium.com/serverless-and-lowocode-pioneers/using-logic-apps-to-orchestrate-a-complex-video-processing-process-flow-a0ef20237511)
-
-And even more:
-
-**LinkedIn** > [LinkedIn Articles about Business & Tech](https://www.linkedin.com/today/author/mbrueckner)
-
-**Medium** > [Articles about detailed topics around Cloud Computing and more](https://medium.com/@mohammedbrueckner)
-
-**DevTo** > [Even more detailed articles on topics like using AI Services](https://dev.to/mrbrue)
+Teams now tells you the notebook size at the interval you set. Related recipe: [turn newsletters into OneNote entries](../turn-newsletters-into-onenote-entries/).
 
 Cheers!
 [Mo](https://platformeconomies.com)

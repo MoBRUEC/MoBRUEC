@@ -1,20 +1,14 @@
 ---
 permalink: /archimate/
 title: "Architecture as Code: Why Your Diagrams Deserve Better"
-description: "Stop drawing architecture diagrams like it is 1995. PlantUML and ArchiMate bring version control and automation to enterprise architecture documentation."
+description: "Architecture diagrams as code: with PlantUML and ArchiMate, a changed dependency shows up as a reviewable diff in the pull request."
 ---
 
 # Architecture as Code: Why Your Diagrams Deserve Better
 
-Enterprise architecture has reached an absurd contradiction. We treat infrastructure as code. We version control API specifications. We automate deployment pipelines. We demand reproducibility, traceability, and automation at every layer of our technology stack.
+When a service dependency changes, I want the pull request to show the change in the diagram too. A PlantUML file gives the reviewer a text diff: the line that adds or removes the dependency sits next to the code that introduced it. Drawing tools that save binary files cannot do that.
 
-I examine the market consequences of that shift in [Platform Economies](https://platformeconomies.com); this guide stays with the architecture workflow.
-
----
-
-Yet when it comes to documenting the architecture itself, we fire up desktop drawing tools like it's 1995.
-
-This isn't just inefficient. It's architecturally inconsistent with everything modern engineering represents.
+I examine the market consequences of treating everything as code in [Platform Economies](https://platformeconomies.com); this guide stays with the architecture workflow.
 
 ## Understanding ArchiMate: Enterprise Architecture's Standard Language
 
@@ -26,15 +20,9 @@ Where did this come from? Dutch research institutes and major enterprises collab
 
 ## The Diagram Dilemma: Manual Tools in an Automated World
 
-Here's where things get ridiculous.
+Infrastructure lives in Terraform, APIs in OpenAPI specs and pipelines in declarative YAML. Architecture diagrams often still live in proprietary binary files on personal drives, updated by hand when someone remembers.
 
-You maintain your infrastructure in Terraform. Your APIs live in OpenAPI specs. Your deployment pipelines are declarative YAML. Everything is versioned, reviewed, and automatically deployed.
-
-But your architecture diagrams? Those live in proprietary binary formats. Scattered across personal drives. Impossible to diff. Completely disconnected from your actual systems. Updated manually, if anyone remembers to update them at all.
-
-The cognitive dissonance is stunning. We preach infrastructure as code while treating architectural documentation like artisanal crafts. We demand CI/CD pipelines for application code but accept that architecture diagrams rot the moment they're exported to PNG.
-
-This approach fails on multiple fronts:
+Binary diagram files fail on multiple fronts:
 
 **Version Control Becomes Meaningless** - Binary diagram files in Git are useless. You can't review changes. You can't merge branches. You can't understand what actually changed between versions.
 

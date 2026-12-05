@@ -14,7 +14,7 @@ These resources explore leading IT innovation through AI, platform economics, an
 
 * **[Platform Economies — How AI Is Rewriting the Rules of Platforms, APIs, and Partnerships](https://www.amazon.com/dp/B0H3VVNPZ3)** — **out now in Kindle and paperback**
 
-The middle ground didn't erode slowly. It disappeared overnight. A strategic-operational guide for leaders building or surviving in platform economies, built around three irreversible rule shifts: efficiency over headcount, value over volume, and platforms over features. Kindle and paperback editions are out now. Full details: [Platform Economies book page](https://mohammed-brueckner.com/platform-economies/).
+Kindle and paperback, published September 2026, ISBN 979-8-1954-5157-8. Full details: [Platform Economies book page](https://mohammed-brueckner.com/platform-economies/).
 
 * **[IT's not magic, it's architecture](https://www.amazon.com/dp/B0CVZ1BWPN)**
 

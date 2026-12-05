@@ -76,17 +76,17 @@ This book is the forensic autopsy of what I got wrong, what I got right, and wha
 
 Six parts. Twenty-three chapters. Two hundred and forty-one pages of no gradualism, no journeys, and no consultant language.
 
-**Foundations.** What I believed in 2018. Why the optimism was not wrong. Why it was early. And why early, in platform economics, is the same as wrong.
+**Foundations.** I return to the platform argument I made in 2018 and ask where I was early enough to be wrong.
 
-**The New Rules.** Microsoft cut nine thousand people and grew operating income twenty-four percent. Cloudflare turned free scraping into a paid marketplace. Grammarly abandoned its own name. Three companies. One pressure. One story.
+**The New Rules.** How Microsoft cut thousands of jobs while its operating income grew, how Cloudflare turned free scraping into a paid marketplace, and why Grammarly gave up its own name.
 
-**Strategic Choice.** Three models for responding to compression. The Platform Pivot. The Hybrid AI Play. The Status Quo Trap. And the hard question of whether a fourth option exists.
+**Strategic Choice.** Three ways to respond to compression (the Platform Pivot, the Hybrid AI Play and the Status Quo Trap), and whether a fourth exists.
 
-**The Operating Engine.** From CI/CD to APIOps. Maturity and measurement. And where agentic AI fits into the cycle that now governs every software pipeline.
+**The Operating Engine.** Part Four follows an API from its delivery pipeline through operation and measurement, and shows where agentic AI enters that cycle.
 
-**The Hyperscaler Lens.** Microsoft. Cloudflare. Grammarly. Spotify. SAP. What their decisions reveal about the rules that now govern every industry that touches software. Which means every industry.
+**The Hyperscaler Lens.** Case studies of Microsoft, Cloudflare, Grammarly, Spotify and SAP, and what their decisions show about the new rules.
 
-**Building Your Platform Economy.** Reading the signals. The Platform Compression Scorecard. The workforce signals, the pricing signals, the feature absorption signals. And what to do when you see them.
+**Building Your Platform Economy.** How to read the workforce, pricing and feature-absorption signals with the Platform Compression Scorecard, and what to do when they appear.
 
 ---
 
@@ -117,7 +117,7 @@ M. Brückner is a Senior Enterprise Architect and Digital Transformation Strateg
 
 The ideas in the book connect to work already published here:
 
-- **[Internal Developer Platforms: From Tools to Products in 2026](https://mohammed-brueckner.com/developer-platforms/)** — why 80% of IDPs fail, and the product mindset that separates survivors from statistics.
+- **[Internal Developer Platforms: From Tools to Products in 2026](https://mohammed-brueckner.com/developer-platforms/)** — what happens when developers still file tickets for resources, and how to run the platform as a product.
 - **[From Discovery to Deployment with AI, a reality check as of 2026](https://mohammed-brueckner.com/how-to-ai/)** — the capex numbers, the adoption gap, and the model overhang problem behind the headlines.
 - **[Change Management never really changes... Now wait.](https://mohammed-brueckner.com/changemanagement/)** — platform compression is a change program; the Double Trinity Pyramid explains why most fail.
 - **[Architecture as Code: Why Your Diagrams Deserve Better](https://mohammed-brueckner.com/archimate/)** and the **[PlantUML with ArchiMate guide](https://mohammed-brueckner.com/plantuml-how-to/)** — the APIOps and documentation-as-code discipline from Part Four, applied.

@@ -218,14 +218,9 @@ For how to model the owner, the role and the software separately, see [Modeling 
 <figcaption markdown="0"><em>Two gears, one friction point.</em></figcaption>
 </figure>
 
-I validated the framework in expert interviews with experienced enterprise architects. Four findings stood out:
+The experienced enterprise architects I interviewed found the full framework difficult to use in day-to-day operations, and pointed out that AI development moves faster than traditional EA cycles. I changed the design in response: **streamlined tools** and **tailored adoption paths**, so a team can start with less.
 
-- **Structure confirmed.** The overall framework and its practical relevance held up.
-- **Strongest praise:** separating regulatory compliance from technical architecture.
-- **Complexity.** The full framework is hard to apply in day-to-day operations.
-- **Speed mismatch.** AI development moves faster than traditional EA cycles.
-
-The last two are the honest ones, and they changed the design: **streamlined tools** and **tailored adoption paths**. Lighter entry, same rigor.
+They also accepted the overall structure as relevant to their work, and singled out one choice as the most useful: separating regulatory compliance from technical architecture.
 
 ---
 

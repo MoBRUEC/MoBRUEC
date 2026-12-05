@@ -1,10 +1,12 @@
 # Technology Strategy and Digital Innovation
 
-Welcome to my digital workspace. I'm Mohammed Brueckner (or Mohammed BRÜCKNER as it were in German), an expert focused on **enterprise architecture**, **digital transformation**, and **technology solutions** that consistently drive **business value** and **organizational growth**.
+I'm Mohammed Brückner, an enterprise architect in Munich. I write about the diagrams teams maintain, the platforms they depend on and the decisions behind AI investment.
+
+Two ways in: if you draw architecture diagrams, start with the [PlantUML guide](https://mohammed-brueckner.com/plantuml-how-to/). If you fund AI pilots, run them through [the Threshold Test](https://mohammed-brueckner.com/threshold-test/).
 
 ## Out Now
 
-**Platform Economies** — out now. The middle ground didn't erode slowly. It disappeared overnight. A strategic-operational guide for leaders building or surviving in platform economies, covering three rule shifts that reshape business: efficiency over headcount, value over volume, and platforms over features.
+**Platform Economies** is out. My latest book examines what happens to software companies when their platform provider adds the feature they sell. It covers three rule shifts: efficiency over headcount, value over volume, and platforms over features.
 
 [**Buy on Amazon**](https://www.amazon.com/dp/B0H3VVNPZ3) — Kindle and paperback. Also available in [🇬🇧 UK](https://www.amazon.co.uk/dp/B0H3VVNPZ3), [🇩🇪 DE](https://www.amazon.de/dp/B0H3VVNPZ3), [🇯🇵 JP](https://www.amazon.co.jp/dp/B0H3VVNPZ3), and [🇨🇦 CA](https://www.amazon.ca/dp/B0H3VVNPZ3). Full details, ISBN, and what is inside: [Platform Economies book page](https://mohammed-brueckner.com/platform-economies/). New here? Start with [What Is a Platform Economy?](https://mohammed-brueckner.com/platform-economy/) or try the interactive [Platform Compression Scorecard](https://mohammed-brueckner.com/scorecard/).
 
@@ -19,7 +21,7 @@ The pages below draw the most readers on this site. If you work with architectur
 - **[Building jArchi 1.11.0 for Archi 5.6 from Source](https://mohammed-brueckner.com/jArchi-Build/)** — a verified, repeatable build procedure with all eight traps documented.
 - **[Databricks Architecture Overview](https://mohammed-brueckner.com/databricks/)** — the lakehouse building blocks, visually explained (with a cost calculator).
 - **[Databricks Free Edition Tutorial](https://mohammed-brueckner.com/databricks/free-edition-tutorial/)** — twenty hands-on labs with the Palmer Penguins: raw CSV to pipelines, dashboards, a Genie agent you can test, and a live app. Free tier, no credit card.
-- **[Change Management never really changes... Now wait.](https://mohammed-brueckner.com/changemanagement/)** — the Double Trinity Pyramid model for why 70% of projects fail.
+- **[Change Management never really changes... Now wait.](https://mohammed-brueckner.com/changemanagement/)** — the Double Trinity Pyramid, for working out where adoption of a change is getting stuck.
 
 ## Enterprise Architecture That Survives Contact with Delivery
 
@@ -71,29 +73,17 @@ Explore my full collection of publications at [mohammed-brueckner.com/publicatio
 
 ## Professional Achievements and Development
 
-My career shows a strong commitment to **innovation**, **strategic guidance**, and achieving clear **business value**, including:
+-   I have worked in **IT strategy**, **customer advisory** and **enterprise architecture** for large international organizations.
 
--   With many years of extensive work in **IT strategy**, **customer advice**, and **enterprise architecture** across complex global organizations, I bring a wealth of practical understanding.
+-   I've led and managed **technology teams** across Europe.
 
--   My past work consistently demonstrates a talent for improving **key performance indicators** and notably **reducing operational costs**—everyone likes a good return on investment and lower expenses.
+-   I design cloud architecture on **Azure** and **AWS**, including hybrid setups, data platforms, analytics and security.
 
--   I've led and managed diverse **technology teams** across Europe, showing that distance is just a figure (and sometimes a timezone concern).
+-   I run **design thinking workshops** and **AI opportunity mapping sessions**; the [speaking page](https://mohammed-brueckner.com/speaking/) describes the formats.
 
--   I possess a deep understanding of **cloud architecture** with Azure and AWS. This includes **hybrid setups**, **data handling**, **advanced analytics**, **strong security**, and **sustainability actions**—I understand cloud technology well.
+-   I won the Microsoft internal "AI Pitch Perfect" contest.
 
--   My work includes leading impactful **design thinking workshops** and **AI opportunity mapping sessions**, skillfully turning questions into possibilities with clear strategic direction.
-
--   I've put **change management frameworks** to use in complex **digital transformation scenarios**, knowing that change is constant... and often the main strategic challenge.
-
--   My strong communication and ability to organize interdisciplinary teams leads to smooth collaboration (mostly) and successful project results.
-
--   I won the Microsoft internal "AI Pitch Perfect" Contest, showing I can make AI sound compelling even to newcomers.
-
--   My career includes strategic technology roles with top companies— I've seen both sides of the tech coin, and I'm happy to say it holds value.
-
--   I have a proven ability to explain architectural differences and create cost savings, making complex tech understandable (and budget-friendly).
-
--   I keep learning and developing, particularly in new tech platforms and **AI innovation**, which my [Credly profile](https://www.credly.com/users/mohammed-bruckner/badges) displays.
+-   My [Credly profile](https://www.credly.com/users/mohammed-bruckner/badges) lists current certifications and badges.
 
 For the contest entries and related milestones, see [Achievements and Development](https://mohammed-brueckner.com/won-contests-mohammed-brueckner/).
 
@@ -117,7 +107,7 @@ Watch my discussion on modern **enterprise architecture** with OPITZ CONSULTING,
 
 -   [AI implementation roadmaps](https://mohammed-brueckner.com/how-to-ai/): Start with structured plans for good AI adoption and deployment within your business.
 
--   [Claude Certified Architect (CCAR-P) exam guide](https://mohammed-brueckner.com/claude-certified-architect/): The verified blueprint for Anthropic's architect certification, and the ten architectural decisions the exam keeps asking.
+-   [Claude Certified Architect (CCAR-P) exam guide](https://mohammed-brueckner.com/claude-certified-architect/): The published exam objectives for Anthropic's architect certification, and ten architecture decisions to practise.
 
 -   [Power Automate recipes](https://mohammed-brueckner.com/power-automate-recipes/): Practical automation guides for To Do, OneNote, newsletters, and invoice attachments.
 

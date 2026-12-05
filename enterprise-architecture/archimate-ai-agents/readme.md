@@ -116,7 +116,7 @@ A repository entry or architecture decision record should now answer the questio
 
 ArchiMate can describe structure, behavior, responsibility, and relationships. It is not your complete governance system.
 
-Do not ask a Role named “Accountable AI Owner” to settle legal liability. Do not infer a control owner from an Assignment. Do not let “human in the loop” stand in for a designed exception path. Those are governance claims, and they need owners, rules, and operational evidence.
+In the onboarding example, the diagram shows who reviews an exception. Record who can change the review threshold in the decision record, together with the rules and the operational evidence.
 
 Keep the following alongside the model:
 

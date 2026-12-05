@@ -221,6 +221,23 @@
             }
         }
         
+        #slide-caption {
+            position: absolute;
+            bottom: 52px;
+            left: 50%;
+            transform: translateX(-50%);
+            max-width: min(90vw, 900px);
+            margin: 0;
+            padding: 6px 12px;
+            background: rgba(0, 0, 0, 0.6);
+            color: white;
+            font-size: 14px;
+            line-height: 1.4;
+            text-align: center;
+            border-radius: 8px;
+            z-index: 10;
+        }
+        #slide-caption:empty { display: none; }
         #no-images {
             color: #333;
             font-size: 18px;
@@ -259,8 +276,21 @@
 
         <!-- The script loads image slides here -->
         <div id="no-images">
-            No images found. <br><br>
-            Please adjust the <code>imageFiles</code> array in the HTML code.
+            <strong>Misalignment at Speed</strong>: AI in Product IT Community Workshop, Munich, 5 May 2026.<br><br>
+            The slides could not be loaded. The talk in outline:
+            <ol style="text-align:left; display:inline-block; margin-top:10px;">
+                <li>The Diagnosis: the failure is rarely the model, but data readiness, workflow integration and an outcome nobody defined</li>
+                <li>The Blind Spot: how aligned executives believe the organization is, against what is measured</li>
+                <li>The Mechanics: four layers of drift, from mission and business model down to execution</li>
+                <li>The Silo Trap: organizational and architectural silos, and AI landing zones that end up unused</li>
+                <li>Governance Is Not a Slide Deck: governance built into the architecture instead of added as approval chains</li>
+                <li>The Federated Operating Model: what central IT, data engineering and the business units each own</li>
+                <li>The Traceability Trap: requirements, and why a change costs more the later it arrives</li>
+                <li>The End of the Blank Check: AI spend under pressure to prove its return</li>
+                <li>In Summary: the eight failure patterns side by side</li>
+                <li>What Helps: a convergent architecture stack, from business architecture to the human interface</li>
+                <li>The Prescription: five practices for minimum viable clarity</li>
+            </ol>
         </div>
     </div>
 
@@ -271,6 +301,8 @@
     <button id="mobile-nav-right" class="mobile-nav-btn" title="Next Slide">
         <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m9 18 6-6-6-6"/></svg>
     </button>
+
+    <p id="slide-caption" aria-live="polite"></p>
 
     <!-- Desktop Bottom Navigation -->
     <div id="bottom-nav" style="display:none;">
@@ -288,19 +320,19 @@
         // Enter the filenames of your images that are located in the same folder.
         // Example: "Slide1.jpg", "Slide2.jpg", "Slide3.jpg"
         const imageFiles = [
-            "Slide1.jpg",
-            "Slide2.jpg",
-            "Slide3.jpg",
-            "Slide4.jpg",
-            "Slide5.jpg",
-            "Slide6.jpg",
-            "Slide7.jpg",
-            "Slide8.jpg",
-            "Slide9.jpg",
-            "Slide10.jpg",
-            "Slide11.jpg",
-            "Slide12.jpg",
-            "Slide13.jpg"
+            { src: "Slide1.jpg", caption: "Misalignment at Speed: why enterprise AI is getting faster at being inconsistent, and what aligned architecture looks like" },
+            { src: "Slide2.jpg", caption: "The Diagnosis: the failure is rarely the model, but data readiness, workflow integration and an outcome nobody defined" },
+            { src: "Slide3.jpg", caption: "The Blind Spot: how aligned executives believe the organization is, against what is measured" },
+            { src: "Slide4.jpg", caption: "The Mechanics: four layers of drift, from mission and business model down to execution" },
+            { src: "Slide5.jpg", caption: "The Silo Trap: organizational and architectural silos, and AI landing zones that end up unused" },
+            { src: "Slide6.jpg", caption: "Governance Is Not a Slide Deck: governance built into the architecture instead of added as approval chains" },
+            { src: "Slide7.jpg", caption: "The Federated Operating Model: what central IT, data engineering and the business units each own" },
+            { src: "Slide8.jpg", caption: "The Traceability Trap: requirements, and why a change costs more the later it arrives" },
+            { src: "Slide9.jpg", caption: "The End of the Blank Check: AI spend under pressure to prove its return" },
+            { src: "Slide10.jpg", caption: "In Summary: the eight failure patterns side by side" },
+            { src: "Slide11.jpg", caption: "What Helps: a convergent architecture stack, from business architecture to the human interface" },
+            { src: "Slide12.jpg", caption: "The Prescription: five practices for minimum viable clarity" },
+            { src: "Slide13.jpg", caption: "Get in Touch: mohammed-brueckner.com and my books" }
         ];
         // ================================= //
 
@@ -309,6 +341,7 @@
         const container = document.getElementById('slide-container');
         const bottomNav = document.getElementById('bottom-nav');
         const counter = document.getElementById('counter');
+        const captionEl = document.getElementById('slide-caption');
         const noImagesMsg = document.getElementById('no-images');
 
         // Navigation elements
@@ -326,9 +359,12 @@
             noImagesMsg.style.display = 'block';
         } else {
             bottomNav.style.display = 'flex';
-            imageFiles.forEach((src) => {
+            imageFiles.forEach((item) => {
                 const img = document.createElement('img');
-                img.src = src;
+                img.src = item.src;
+                img.alt = item.caption;
+                img.dataset.caption = item.caption;
+                img.addEventListener('error', () => { noImagesMsg.style.display = 'block'; });
                 img.className = 'slide';
                 container.appendChild(img);
                 slides.push(img);
@@ -353,6 +389,7 @@
                 }
             });
             counter.innerText = `${currentIndex + 1} / ${slides.length}`;
+            captionEl.textContent = slides[currentIndex].dataset.caption || '';
             wakeUpNav();
         }
 

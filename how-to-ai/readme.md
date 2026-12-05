@@ -4,7 +4,7 @@ redirect_from:
   - /excel/
   - /excel/excel-magic.html
 title: "From Discovery to Deployment with AI: A 2026 Reality Check"
-description: "Nadella vs. Vogels, 405 billion dollars of AI capex, and why only 6% of Copilot rollouts finish — a practitioner reality check on enterprise AI adoption in 2026."
+description: "Nadella vs. Vogels, 405 billion dollars of AI capex, and why so few AI pilots become enterprise-wide deployments — a practitioner reality check on enterprise AI adoption in 2026."
 ---
 
 # From Discovery to Deployment with AI, a reality check as of 2026
@@ -21,17 +21,15 @@ If the answer is no, the skills question follows immediately. Anthropic now cert
 
 ## The Two-Speed AI World
 
-A "two-speed AI world" is now undeniable. On one track, labs and tech companies race ahead: new models with ten-million token windows, humanoid robots in factories, AI agents orchestrating complex workflows. On the other track, mainstream enterprises struggle. While 71% of companies are using or piloting AI, only 30% are ready to scale. While 94% of IT leaders report measurable Copilot benefits, only 6% have completed global rollouts. While 87% report their AI initiatives met ROI expectations, only 12% of AI projects reached full enterprise-wide deployment.
-
-![AI Adoption Gap](ai-adoption-gap.png)
+Labs and mainstream enterprises are moving at different speeds. The labs ship new models and agent tooling every few months; mainstream enterprises run pilots that rarely become enterprise-wide deployments.
 
 The gap reveals three core barriers: talent scarcity, cost unpredictability, and data readiness.
 
-**Talent scarcity is the binding constraint.** Forty-four percent of enterprises cite lack of AI expertise as the primary obstacle to scaling. Microsoft pledged to upskill 20 million people in India by 2030. AWS is making quantum and AI education core strategy. Neither Nadella nor Vogels believes large language models alone will solve the problems ahead. Both believe human expertise — combined with AI — is non-negotiable. The renaissance developer is not a metaphor; it is a job description. A developer who can prompt a model to generate boilerplate code is table stakes. A developer who understands when to trust the model, when to override it, when to escalate to human review, and how to integrate AI-generated components into a production system with proper observability, error handling, and rollback mechanisms — that is the scarce resource.
+**Talent scarcity is the binding constraint.** The scarce developer is the one who understands when to trust the model, when to override it, when to escalate to human review, and how to integrate AI-generated components into a production system with proper observability, error handling, and rollback mechanisms.
 
-**Cost unpredictability is the second barrier.** Forty-two percent of enterprises struggle with LLM cost variability as workloads scale. Inference costs for large models can spiral unpredictably as usage grows. A Copilot deployment that costs $10,000 per month in pilot can balloon to $500,000 per month at full scale if prompt engineering, caching, and model selection are not optimized. Enterprises need tooling to monitor token usage, optimize prompts, cache frequent queries, and dynamically route requests to smaller models when appropriate. These are not AI problems; they are cost management problems. The tooling exists. The discipline does not.
+**Cost unpredictability is the second barrier.** Inference costs grow with usage, so a pilot's monthly bill says little about the bill at full scale. Prompt length, caching and model choice decide how steeply it rises. Enterprises need tooling to monitor token usage, optimize prompts, cache frequent queries, and dynamically route requests to smaller models when appropriate.
 
-**Data readiness is the third barrier.** Forty-three percent of AI initiatives fell short due to poor data quality, compliance risk, and weak systems integration. An AI model trained on high-quality public data performs brilliantly in demos. Deployed in an enterprise with messy, siloed, inconsistent data, it hallucinates, produces incorrect outputs, or fails silently. The problem is not the model; it is the data infrastructure. Enterprises need data governance frameworks, data quality pipelines, and integration layers that prepare data for AI consumption. This is unglamorous work. It involves cleaning decades-old databases, normalizing schemas, enforcing access controls, and building APIs that expose enterprise data safely to AI systems. It is also the prerequisite for any AI deployment beyond demos.
+**Data readiness is the third barrier.** Poor data quality, compliance risk and weak systems integration stop initiatives that worked in a demo. An AI model trained on high-quality public data performs brilliantly in demos. Deployed in an enterprise with messy, siloed, inconsistent data, it hallucinates, produces incorrect outputs, or fails silently. Enterprises need data governance frameworks, data quality pipelines, and integration layers that prepare data for AI consumption. It involves cleaning decades-old databases, normalizing schemas, enforcing access controls, and building APIs that expose enterprise data safely to AI systems. It is also the prerequisite for any AI deployment beyond demos.
 
 ## What Actually Works: Current Evidence
 
@@ -39,7 +37,7 @@ The productivity gains where AI has been deployed with discipline are substantia
 
 Coding has become AI's first true killer use case, capturing 55% of departmental AI spend at $4.0 billion in 2025, with 50% of developers now using AI coding tools daily. Healthcare captured nearly half of all vertical AI spend — approximately $1.5 billion — more than tripling from the prior year. Companies spent $37 billion on generative AI in 2025, up from $11.5 billion in 2024 — a 3.2x year-over-year increase.
 
-Organizations that attributed EBIT impact of 5% or more to AI use — representing about 6% of respondents — pushed for transformative innovation via AI, redesigned workflows, scaled faster, and invested more. The scaling problem is tractable. It requires execution, integration, change management, and talent development.
+Respondents who reported both significant value from AI and an EBIT impact of 5% or more (about 6% of [McKinsey's 2025 survey](https://www.mckinsey.com/capabilities/quantumblack/our-insights/the-state-of-ai-2025)) pushed for transformative innovation via AI, redesigned workflows, scaled faster, and invested more.
 
 ## The Model Overhang Problem
 

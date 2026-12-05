@@ -14,7 +14,7 @@ alternates:
 
 # PlantUML mit ArchiMate: Die kompakte deutsche Anleitung
 
-Architekturdiagramme gehören ins Git-Repository, nicht in Zeichentools. Diese Anleitung fasst auf Deutsch zusammen, wie Sie mit PlantUML und der ArchiMate-Erweiterung Unternehmensarchitektur als Code erstellen. Die ausführlichen englischen Original-Guides sind unten verlinkt.
+Eine PlantUML-Datei lässt sich zusammen mit dem Code in Git versionieren. Im Pull Request sieht das Team, welche Komponente oder Beziehung sich geändert hat. Diese Anleitung fasst auf Deutsch zusammen, wie Sie mit PlantUML und der ArchiMate-Erweiterung Unternehmensarchitektur als Code erstellen. Die ausführlichen englischen Original-Guides sind unten verlinkt.
 
 ---
 
@@ -31,7 +31,7 @@ Architekturdiagramme gehören ins Git-Repository, nicht in Zeichentools. Diese A
 
 ## Warum Diagramme als Code?
 
-Wir versionieren Infrastruktur in Terraform und APIs in OpenAPI — aber Architekturdiagramme liegen als Binärdateien auf persönlichen Laufwerken. Nicht diffbar, nicht reviewbar, nach dem Export sofort veraltet. PlantUML löst das: Diagramme entstehen aus Text, leben im Git, und Änderungen werden als Pull Request reviewt. Mit der ArchiMate-Erweiterung entstehen daraus standardkonforme Unternehmensarchitektur-Diagramme.
+Infrastruktur steht oft schon in Terraform, APIs in OpenAPI. Architekturdiagramme liegen dagegen häufig als Binärdateien auf persönlichen Laufwerken, und eine Änderung lässt sich darin nicht nachvollziehen. Mit PlantUML entsteht das Diagramm aus Text, liegt neben dem Code im Git, und eine geänderte Beziehung erscheint im Pull Request als Zeilenänderung. Mit der ArchiMate-Erweiterung entstehen daraus standardkonforme Unternehmensarchitektur-Diagramme.
 
 ## Installation und Schnellstart
 

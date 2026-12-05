@@ -1,45 +1,30 @@
 ---
 permalink: /podcast/
 title: "The Platform Economist Podcast"
-description: "Podcast episodes on platform economics, cloud transformation, AI in enterprise architecture, and digital transformation — practical takes, no fluff."
+description: "The Platform Economist podcast: episodes on architecture audits, Java in the enterprise, Microsoft licensing costs and platform economics, with direct links to each."
 ---
 
 # 🎧 The Platform Economist
 
 ![The Platform Economist](https://s3-us-west-2.amazonaws.com/anchor-generated-image-bank/staging/podcast_uploaded_nologo/42335916/42335916-1730223882481-fd60742f62b52.jpg)
 
-## 🎙️ About The Podcast
+Pick an episode on architecture audits, Java's place in enterprise software, or Microsoft licensing costs. Each title below opens that episode on Apple Podcasts; the rest of the catalogue is under "Where to listen".
 
-<div align="center">
-<h3>📈 <em>Where Technology Leadership Meets Business Value</em> 📈</h3>
-</div>
+### [Architecture Audits: Beyond the Blueprint](https://podcasts.apple.com/us/podcast/architecture-audits-beyond-the-blueprint-a-deep-dive/id1782747924?i=1000698873251)
 
-**The Platform Economist** is the premier podcast for technology leaders driving tangible business outcomes through strategic technology decisions. We challenge conventional wisdom, debate the future of Java, dissect architecture audits, and provide actionable insights you can implement today.
+*12 March 2025.* Whether your architecture reviews catch the problems that sink a project, or only check that the diagrams line up with the strategy. The episode goes past the diagrams into the code.
 
-<table>
-  <tr>
-    <td>
-      <h4>Our show is crafted for:</h4>
-      <ul>
-        <li>🏢 Chief Information Officers (CIOs)</li>
-        <li>💻 Chief Technology Officers (CTOs)</li>
-        <li>🏗️ Enterprise Architects</li>
-        <li>👨‍💻 Software Developers</li>
-        <li>💼 Technology Investment Decision-Makers</li>
-      </ul>
-    </td>
-    <td>
-      <h4>What sets us apart:</h4>
-      <ul>
-        <li>🔍 Deep technical insights</li>
-        <li>💡 Practical implementations</li>
-        <li>🚀 Forward-thinking perspectives</li>
-        <li>💰 Focus on business impact</li>
-        <li>🌐 Global technology trends</li>
-      </ul>
-    </td>
-  </tr>
-</table>
+### [Java Turns Thirty: Still Biting After All These Years?](https://podcasts.apple.com/us/podcast/java-turns-thirty-still-biting-after-all-these-years/id1782747924?i=1000699365240)
+
+*16 March 2025.* A look back at thirty years of Java, built on my Medium piece and my conversation with Adam Bien, who has worked with the language since its early days.
+
+### [Microsoft Agreements: Navigating the Murky Waters of Licensing in 2025](https://podcasts.apple.com/us/podcast/microsoft-agreements-navigating-the-murky-waters/id1782747924?i=1000697434874)
+
+*3 March 2025.* Microsoft is moving some customers away from Cloud Enterprise Agreements toward CSP and MCA-E. What that means for yearly payments, program discounts and the Server and Cloud Enrollment.
+
+### [Software Survival in the Agentic Economy](https://podcasts.apple.com/us/podcast/software-survival-in-the-agentic-economy-platform/id1782747924?i=1000770458633)
+
+*5 May 2026.* The episode that goes with my book *Platform Economies*: what happens to a software company when your API is already an agent-to-agent interface.
 
 <div align="center">
 
@@ -79,65 +64,4 @@ description: "Podcast episodes on platform economics, cloud transformation, AI i
 </table>
 
 <h3>🌐 <a href="https://platformeconomies.com">Official Website</a> 🌐</h3>
-</div>
-
-## 🎯 What We Cover
-
-Our episodes explore cutting-edge topics in technology leadership that deliver tangible business value:
-
-- 🚀 **IT Strategy & Digital Transformation**
-- 🏗️ **Enterprise Architecture Best Practices**
-- ☁️ **Cloud Computing Optimization**
-- 💼 **Microsoft Licensing Insights**
-- 👨‍💻 **Modern Software Development Approaches**
-- 🔄 **Agile & DevOps Implementation**
-- 🔍 **Architecture Audit Methodologies**
-- ☕ **Java Ecosystem Evolution**
-- 🧠 **Large Language Models (LLMs) Applications**
-- 📊 **Customer Data Platforms (CDPs)**
-- 💰 **Technology Cost Optimization**
-- 💡 **Innovation & Strategic Alignment**
-
-> "The Platform Economist bridges the gap between technology implementation and business outcomes, providing actionable insights for technology leaders." — *Industry Expert*
-
-## 🚀 A selection of Episodes
-
-<div class="episodes-container">
-
-<!-- Episode list starts -->
-<div class="episode-card">
-  <h3><a href="https://open.spotify.com/show/0LUvemwzThUrQR8f5UmFRW">Episode 42: The Hidden Costs of Cloud Migration</a></h3>
-  
-  We unpack the unexpected expenses that can derail your cloud strategy and how to mitigate them effectively. This episode provides a comprehensive framework for calculating true TCO of cloud initiatives.
-  
-  **Key Topics:** Cloud Economics, TCO Analysis, Migration Strategy, Cost Optimization
-</div>
-
-<div class="episode-card">
-  <h3><a href="https://open.spotify.com/show/0LUvemwzThUrQR8f5UmFRW">Episode 41: Architecture Audits That Actually Deliver Value</a></h3>
-  
-  Learn our proven framework for conducting architecture assessments that lead to actionable improvements, not just shelf reports. Includes real-world case studies and downloadable templates.
-  
-  **Key Topics:** Architecture Assessment, Technical Debt, Value Stream Mapping, Implementation Planning
-</div>
-
-<div class="episode-card">
-  <h3><a href="https://open.spotify.com/show/0LUvemwzThUrQR8f5UmFRW">Episode 40: Java in 2025 - Dead or Evolving?</a></h3>
-  
-  Industry experts debate whether Java remains relevant in today's technology landscape, exploring its enterprise footprint, performance improvements, and adaptation to cloud-native paradigms.
-  
-  **Key Topics:** Java Ecosystem, Language Evolution, Enterprise Adoption, Developer Productivity
-</div>
-<!-- Episode list ends -->
-
-</div>
-
-<div align="center">
-  <a href="https://open.spotify.com/show/0LUvemwzThUrQR8f5UmFRW">View All Episodes</a>
-</div>
-
-## 📊 Listener Demographics
-
-<div align="center">
-Our audience consists primarily of senior technology leaders and decision-makers at mid to large enterprises across North America and Europe.
 </div>

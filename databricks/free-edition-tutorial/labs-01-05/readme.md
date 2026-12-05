@@ -27,7 +27,7 @@ SHOW VOLUMES IN workspace.palmer_lab;
 
 #### If the objects already exist
 
-Your Genie transcript reports that it created workspace.palmer_lab and landing. If the volume list includes landing, you have completed setup. Continue to [Manual lab 02](#manual-lab-02).
+If the `palmer_lab` schema already exists, the `SHOW VOLUMES IN workspace.palmer_lab` result above tells you where you stand. If it lists `landing`, continue to [Manual lab 02](#manual-lab-02). Otherwise, create the volume below.
 
 #### For a fresh run
 

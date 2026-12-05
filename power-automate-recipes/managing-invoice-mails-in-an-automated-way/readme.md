@@ -4,12 +4,12 @@ description: "Save invoice attachments from email to cloud storage automatically
 permalink: /power-automate-recipes/managing-invoice-mails-in-an-automated-way/
 ---
 
-## Clean out tasks marked done
+## Save taxi receipts from email to OneDrive
 
-Power Automate is just great for managing inbound messages and events - be it lists or, like in this case, mails.
+When a taxi receipt arrives by email, my flow saves the attachment to OneDrive and creates a To Do task linking to it. I use that link when I file the expense.
 ![inbound invoice e-mails](../images/7.png)
 
-In my case I am checking for taxi receipts coming in via e-mail attachments. Make sure "Include attachments" is turned on.
+In the trigger, make sure "Include attachments" is turned on.
 
 Beyond some boiler plate details like initiating variables I am checking here for the type of ride service and do add some prefix/suffix based on that, together with the time of the day (using Convert To TimeZone).
 ![switch clause in Power Automate](../images/8.png)
@@ -26,19 +26,7 @@ Why? Simply that will make using it later on for uploading a receipt to the Expe
 And some tweaking and creating the Todo:
 ![switch clause in Power Automate](../images/11.png)
 
-And that's it. Now I can safely delete the mail, the attachment is stored and linked to. I could in addition [create a OneNote entry, if I wanted](../turn-newsletters-into-onenote-entries/).
-
-Want to learn more? Check out my many other articles:
-
-[Advanced Automation using Azure & serverless services](https://medium.com/serverless-and-lowocode-pioneers/using-logic-apps-to-orchestrate-a-complex-video-processing-process-flow-a0ef20237511)
-
-And even more:
-
-**LinkedIn** > [LinkedIn Articles about Business & Tech](https://www.linkedin.com/today/author/mbrueckner)
-
-**Medium** > [Articles about detailed topics around Cloud Computing and more](https://medium.com/@mohammedbrueckner)
-
-**DevTo** > [Even more detailed articles on topics like using AI Services](https://dev.to/mrbrue)
+Each receipt now sits in the OneDrive folder under a unique name, with a To Do task that links to it, so the mail itself can go. Next step if you want it: [save the receipt to OneNote as well](../turn-newsletters-into-onenote-entries/).
 
 Cheers!
 [Mo](https://platformeconomies.com)

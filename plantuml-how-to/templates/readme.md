@@ -243,13 +243,13 @@ Rel_Flow(container, database, "SQL")
 
 ## Usage Notes
 
-**Start ugly, refine later.** Replace my element names with yours and render. A wrong diagram on screen beats a perfect diagram in your head.
+**Render after replacing the names.** Replace my element names with yours and render straight away, before you refine anything.
 
-**One view, one question.** If a template starts answering two questions at once, split it. Five small views age better than one cathedral.
+**One view, one question.** If a view must show both who uses an application and where it runs, start with the application and technology templates separately.
 
 **Keep the header block identical everywhere.** The `!theme plain` + `$ARCH_SPECIAL_SHAPES` + `linetype ortho` combination is the baseline that survives PlantUML updates. Style per-view below it, never inside the includes.
 
-**Direction variants are your layout steering wheel.** Every relationship macro accepts `_Up`, `_Down`, `_Left`, `_Right` suffixes (e.g. `Rel_Flow_Right(a, b, "label")`). Use them when the automatic layout crosses lines — but if you need more than three or four, the diagram wants to be two diagrams.
+**Direction variants fix crossed lines.** Every relationship macro accepts `_Up`, `_Down`, `_Left`, `_Right` suffixes (e.g. `Rel_Flow_Right(a, b, "label")`). Use them when the automatic layout crosses lines — but if you need more than three or four, the diagram wants to be two diagrams.
 
 ---
 

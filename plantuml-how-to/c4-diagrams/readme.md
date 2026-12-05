@@ -28,7 +28,7 @@ The C4 model is the other notation that dominates architecture-as-code work — 
 
 C4 is developer-first: systems, containers, components, code. Four zoom levels, minimal ceremony, readable by any engineer in five minutes. ArchiMate is enterprise-first: business capabilities, application services, motivation layers, governance semantics. Readable by your enterprise architecture board — and by few others without training.
 
-The rule I use: **if the reader writes code, use C4. If the reader approves budgets, use ArchiMate.** Many organizations run both — C4 inside engineering documentation, ArchiMate in the architecture repository — and that is a division of labor, not indecision.
+For a view of services and their dependencies, I start with **C4**. When I need to connect an application to the business capability it supports, I use **ArchiMate**. Many organizations run both — C4 inside engineering documentation, ArchiMate in the architecture repository — and that is a division of labor, not indecision.
 
 One honest asymmetry: C4 has no business layer. The moment someone asks "which capability does this system support?", you are in ArchiMate territory.
 

@@ -1,14 +1,14 @@
 ---
 permalink: /changemanagement/
 title: "Change Management Never Really Changes... Now Wait."
-description: "Why more than 70% of projects still fail, and the Double Trinity Pyramid model that explains it: people, processes, technology meets motivated people."
+description: "The Double Trinity Pyramid: a model for diagnosing where adoption of a change is stuck, across people, processes and technology."
 ---
 
 # Change Management never really changes... Now wait.
 
-Yes of course, even the academia behind Change Management is evolving. It is true though some underlying principles do not go away. Even **ChatGPT** was eventually kind enough to [admit that the change management efforts required for a "Tech" project is comparable to any other change management project to the greatest extent](https://www.linkedin.com/posts/mbrueckner_chatgpt-on-change-management-and-why-do-not-activity-7028610804652371968-3gok).
+A team can want a change and still lack the authority to carry it out. I use the Double Trinity Pyramid to work out where adoption is getting stuck: [**explore the interactive model**](https://mohammed-brueckner.com/changemanagement/double-trinity-change-model/).
 
-The amazing fact that more than 70% of all "projects" fail still stands - [**explore my interactive Double Trinity Pyramid model to understand why that is and what we need to take into consideration to change that!**](https://mohammed-brueckner.com/changemanagement/double-trinity-change-model/)
+Yes of course, even the academia behind Change Management is evolving. It is true though some underlying principles do not go away. 
 
 You see, change is a recurring theme here, all along.
 
@@ -90,4 +90,4 @@ Explore these resources to deepen your understanding of effective change managem
 
 ---
 
-📌 **Dive deeper into why 70% of transformation projects struggle—and what it really takes to shift that statistic—in my LinkedIn article:** [**The Transformation Compass: How to Tell You're Nailing Change**](https://www.linkedin.com/pulse/transformation-compass-how-tell-youre-nailing-mohammed-brueckner)
+📌 **How to tell whether a change is taking hold, in my LinkedIn article:** [**The Transformation Compass: How to Tell You're Nailing Change**](https://www.linkedin.com/pulse/transformation-compass-how-tell-youre-nailing-mohammed-brueckner)

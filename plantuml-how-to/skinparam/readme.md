@@ -34,9 +34,9 @@ description: "skinparam linetype ortho, polyline and default compared, why ortho
 
 # PlantUML skinparam: linetype, rectangle, dpi
 
-**The short answer, because it is the reason most people arrive here: `skinparam linetype ortho` does nothing unless Graphviz is installed.** It does not warn you. It does not error. It renders your diagram with curved edges exactly as if you had never written the line, and you conclude the directive is broken. It is not broken. Your PlantUML is running on the bundled Smetana layout engine, which ignores `linetype` entirely.
+In my three-class test, **PlantUML 1.2026.8** rendered curved lines under the bundled Smetana layout engine and right angles with **Graphviz 2.43.0**, with no warning either way. If your class diagram ignores `skinparam linetype ortho`, check which layout engine ran: Smetana ignores `linetype` entirely. [Which diagram types linetype actually affects](#which-diagram-types-linetype-actually-affects) tells you whether the setting applies to yours.
 
-Everything below was rendered and checked against **PlantUML 1.2026.8** with and without **Graphviz 2.43.0**.
+Everything below was rendered and checked against those two versions.
 
 ---
 

@@ -75,16 +75,9 @@ This architecture supports multiple data and AI workloads:
 
 ---
 
-## Platform Benefits
+## Reading the diagram
 
-The lakehouse architecture combines the best aspects of data warehouses and data lakes:
-
-- **Unified Platform**: Single platform for all data workloads, eliminating data silos
-- **ACID Compliance**: Reliable transactions through Delta Lake's storage format
-- **Performance**: Accelerated queries via the Photon engine and optimized data layouts
-- **Governance**: Centralized security and compliance through Unity Catalog
-- **Scalability**: Cloud-native architecture that scales compute and storage independently
-- **Open Standards**: Built on open-source technologies like Apache Spark and Delta Lake
+For a dashboard workload, start with Databricks SQL. To see who can read the underlying data, follow the Unity Catalog layer. The layer descriptions above let you look up a component by name.
 
 ---
 

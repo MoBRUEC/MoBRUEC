@@ -28,7 +28,7 @@ The APIOps cycle also drives Part Four of my book [Platform Economies](https://p
 
 CI/CD answered: how do we get code from laptop to production safely? APIOps answers a harder question: how do we get an API from idea to a managed, versioned, monetizable product — repeatedly, at scale, without a committee?
 
-The gap is real. Many organizations have pipelines for code and process theater for APIs. Design happens in documents. Review happens in meetings. Publication happens when someone remembers. Deprecation happens never. The result is activity without evidence of value: teams count calls and releases while avoiding the harder question of which APIs deserve to exist.
+The gap is real. Many organizations have pipelines for code and process theater for APIs. An API can pass review and reach the catalogue without anyone agreeing when to retire it. Put the retirement policy beside the versioned specification. Without it, the result is activity without evidence of value: teams count calls and releases while avoiding the harder question of which APIs deserve to exist.
 
 APIOps treats the API lifecycle like a pipeline: versioned specifications, automated linting and breaking-change detection, contract tests, catalog publication, and retirement policies — all as code, all in Git, all reviewable.
 

@@ -214,7 +214,7 @@ Both ways of getting the CSV give you the same 344 rows and eight columns. The n
 
 #### Edition note
 
-Rebuilt 15 November 2026 for catalog workspace. Source checks for the platform guide were performed on 14 November. Your transcript confirms the project volume. Your screenshot also shows Bronze rows after Genie repaired its Python file. For counts and later steps, use the checks in your own workspace.
+Rebuilt 15 November 2026 for catalog workspace. Source checks for the platform guide were performed on 14 November. For counts and later steps, use the checks in your own workspace.
 
 #### Following up on an agent answer
 
