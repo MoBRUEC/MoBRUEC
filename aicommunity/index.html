@@ -238,6 +238,8 @@
             z-index: 10;
         }
         #slide-caption:empty { display: none; }
+        #slide-caption { transition: opacity 0.5s ease-in-out; }
+        #slide-caption.fade-out { opacity: 0; }
         #no-images {
             color: #333;
             font-size: 18px;
@@ -349,7 +351,7 @@
         const navDesktopNext = document.getElementById('nav-desktop-next');
         const mobileNavLeft = document.getElementById('mobile-nav-left');
         const mobileNavRight = document.getElementById('mobile-nav-right');
-        const navElements = [bottomNav, mobileNavLeft, mobileNavRight];
+        const navElements = [bottomNav, mobileNavLeft, mobileNavRight, document.getElementById('slide-caption')];
         
         // Collect existing HTML slides (like the title slide)
         const slides = Array.from(document.querySelectorAll('.slide'));
