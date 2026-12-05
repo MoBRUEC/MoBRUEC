@@ -8,8 +8,8 @@ description: "Why low-code and serverless belong in your integration strategy â€
 
 I presented this material at the **Azure Summit in March 2023**. The accompanying article, [Advanced Automation using Azure & serverless services](https://medium.com/serverless-and-lowocode-pioneers/using-logic-apps-to-orchestrate-a-complex-video-processing-process-flow-a0ef20237511), shows how I approached automation with Azure and serverless services.
 
-Are you a pro-coder and want to get some backup like low-code devs get with their fancy drag & drop tools? Don't fret, AI could be that booster you need:
-[M365 Graph API and integration with Azure thanks to ChatGTP](https://mohammedbrueckner.medium.com/integrating-m365-graph-api-using-chatgpt-b22a15dc6ff)
+If you write code and want the head start that low-code tools give their users, I used ChatGPT to build an M365 Graph API integration with Azure:
+[M365 Graph API and integration with Azure thanks to ChatGPT](https://mohammedbrueckner.medium.com/integrating-m365-graph-api-using-chatgpt-b22a15dc6ff)
 
 Running APIs at scale? See [APIOps as Code](https://mohammed-brueckner.com/apiops/) â€” the API lifecycle from CI/CD to APIOps, documented as code.
 

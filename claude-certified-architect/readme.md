@@ -30,7 +30,7 @@ I went through the blueprint objective by objective and built a full scenario se
 
 ## The exam at a glance
 
-Every figure here comes from the **Claude Certified Architect – Professional Exam Guide, version 1.0, effective July 2026**, published by Anthropic. Third-party summaries of this exam are circulating with invented numbers. These are the real ones.
+Every figure here comes from the **Claude Certified Architect – Professional Exam Guide, version 1.0, effective July 2026**, which Anthropic distributes through its Partner Academy. Anthropic's public description of the credential is its [overview of the four role-based Claude certifications](https://claude.com/resources/articles/four-role-based-claude-certifications). Third-party summaries of this exam circulate with invented numbers; the table below uses only the guide.
 
 | Item | Value |
 |---|---|
