@@ -1013,7 +1013,7 @@ Some themes fight the ArchiMate sprite definitions. Use `!theme plain` combined 
 
 A scenario I see repeatedly: a company acquires another, and leadership asks the architecture team one question — *"What do we actually own now, and what breaks if we touch it?"*
 
-The winning move is not a single giant model. It is a small set of ArchiMate views, each answering one question, all generated from text files in a Git repo:
+What works is a small set of ArchiMate views rather than one giant model, each answering one question, all generated from text files in a Git repo:
 
 1. **Business capability view** — Business Capability and Business Process elements, one diagram per affected domain. This is the slide leadership reads.
 2. **Application landscape view** — Application Components, Application Services, and Serving relationships. This is where the duplicated CRM systems show up.

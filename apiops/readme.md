@@ -84,7 +84,7 @@ Four stages, and most organizations sit at stage two believing they are at stage
 3. **Automated.** Specs are linted in CI, breaking changes fail builds, the catalog publishes itself.
 4. **Product-managed.** APIs have owners, roadmaps, and success metrics tied to business value.
 
-What each stage looks like from the inside, how to tell where you actually are (as opposed to where the slide deck says you are), and what the jump from 3 to 4 costs — that is the measurement chapter of the book. One thing worth knowing now: the jump is not technical. It is the moment the organization starts treating APIs as products with customers instead of plumbing with consumers. That jump is a business-model decision, which is why it is a chapter in a book about platform economics and not a chapter in a Jenkins manual.
+What each stage looks like from the inside, how to tell where you actually are (as opposed to where the slide deck says you are), and what the jump from 3 to 4 costs — that is the measurement chapter of the book. The jump from 3 to 4 happens when the organization starts treating APIs as products with customers instead of plumbing with consumers. That is a business-model decision, which is why it is a chapter in a book about platform economics and not a chapter in a Jenkins manual.
 
 ## Documenting the Pipeline as Code
 

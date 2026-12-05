@@ -50,9 +50,9 @@ lang: en
 
 # TOGAF, COBIT, ITIL 4, and NIST CSF 2.0: A Practical Traceability Method
 
-**TOGAF structures architecture work. COBIT assigns governance and management accountability. ITIL 4 connects the result to service operation. NIST CSF 2.0 supplies cybersecurity outcomes.** Use them together by tracing one decision through their different responsibilities, not by forcing their vocabularies into a one-to-one mapping.
+TOGAF structures architecture work, COBIT assigns governance and management accountability, ITIL 4 connects the result to service operation, and NIST CSF 2.0 supplies cybersecurity outcomes. Use them together by tracing one decision through their different responsibilities rather than forcing their vocabularies into a one-to-one mapping.
 
-That distinction saves you from the familiar framework spreadsheet: four columns of loosely related terms, no decision owner, and no evidence that anything changed after the workshop.
+Tracing a decision avoids the familiar framework spreadsheet: four columns of loosely related terms, no decision owner, and no evidence that anything changed after the workshop.
 
 The method below is my synthesis, not an official crosswalk from The Open Group, ISACA, PeopleCert, or NIST. It starts with a business objective and ends with operating evidence. The frameworks help along the way; none of them owns the whole chain.
 

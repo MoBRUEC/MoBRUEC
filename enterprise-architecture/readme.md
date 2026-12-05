@@ -47,11 +47,11 @@ lang: en
 
 # Enterprise Architecture That Survives Contact with Delivery
 
-Enterprise architecture is useful when a team can use it to make a decision, ship that decision, and show what changed. Everything else is decoration.
+Enterprise architecture is useful when a team can use it to make a decision, ship that decision, and show what changed.
 
 I write about architecture that meets that test: models people can review, governance that ends with an owner and evidence, and AI systems whose accountability does not disappear behind an agent-shaped box.
 
-That is also why I test the tools. In my [Archify run](https://mohammed-brueckner.com/archify/), the agent had to attach repository evidence to every node in an architecture diagram. The first 4,241-byte candidate passed all nine validation checks. The interesting part was not the polished HTML. It was the evidence trail, including the four things that broke on the way.
+That is also why I test the tools. In my [Archify run](https://mohammed-brueckner.com/archify/), the agent had to attach repository evidence to every node in an architecture diagram. The first 4,241-byte candidate passed all nine validation checks. The evidence trail turned out more useful than the polished HTML, including the four things that broke on the way.
 
 ## Start with the problem in front of you
 
@@ -73,7 +73,7 @@ That is also why I test the tools. In my [Archify run](https://mohammed-brueckne
 
 **[TOGAF, COBIT, ITIL 4, and NIST CSF 2.0](togaf-cobit-itil-nist/)** is a traceability canvas for following one decision across architecture, governance, service management, and cybersecurity.
 
-**[APIOps as Code](https://mohammed-brueckner.com/apiops/)** applies the same discipline to APIs: versioned specifications, automated checks, publication, operation, and retirement. An API lifecycle that depends on somebody remembering the wiki page is not a lifecycle. It is a hope with endpoints.
+**[APIOps as Code](https://mohammed-brueckner.com/apiops/)** applies the same discipline to APIs: versioned specifications, automated checks, publication, operation, and retirement. An API lifecycle that depends on somebody remembering the wiki page is a hope with endpoints.
 
 **[Integration in a Serverless World](https://mohammed-brueckner.com/integration/)** is based on my Azure Summit talk and covers integration choices when teams use low-code and serverless tools.
 

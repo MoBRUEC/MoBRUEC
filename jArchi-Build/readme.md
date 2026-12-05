@@ -68,7 +68,7 @@ The [jArchi GitHub repository](https://github.com/archimatetool/archi-scripting-
 
 ## Compatibility: Which jArchi for Which Archi?
 
-This matters more than anything else on this page — picking the wrong combination is the #1 cause of failed builds.
+Check this table before anything else: a wrong combination of versions is the most common reason the build fails.
 
 | jArchi version | Minimum Archi version | Works with Archi 5.6? |
 |---|---|---|
@@ -96,7 +96,7 @@ flowchart TD
 
 ### 1. GitHub does not provide the compiled plugin
 
-The repository contains source tags but no release assets. Downloading the tag ZIP only gives you source code; **renaming that ZIP to `.archiplugin` does not create an installable plugin.**
+The repository contains source tags but no release assets. Downloading the tag ZIP only gives you source code; renaming that ZIP to `.archiplugin` **does not create an installable plugin**.
 
 ### 2. Use the exact source tags
 

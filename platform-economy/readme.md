@@ -8,7 +8,7 @@ redirect_from:
 
 # What Is a Platform Economy?
 
-**A platform economy is a market where value is created and captured through platforms — digital foundations that others build on — rather than through standalone products.** Amazon Web Services is a platform. So is Stripe, Shopify, the iPhone. The defining trait: the platform owner earns from other people's business models, not just from its own.
+A **platform economy** is a market where value is created and captured through platforms, the digital foundations others build on, rather than through standalone products. Amazon Web Services, Stripe, Shopify and the iPhone are platforms. The defining trait: the platform owner earns from other people's business models, not just from its own.
 
 That is the definition you will find anywhere. The more useful question for 2026 is what AI is doing to it.
 
@@ -18,9 +18,9 @@ That is the definition you will find anywhere. The more useful question for 2026
 
 Every digital business sits in one of three layers:
 
-- **Infrastructure owners** provide the compute, the models, the rails. Microsoft, Amazon, the hyperscalers. Capital-intensive, winner-take-most.
+- **Infrastructure owners** provide the compute, the models, the rails. Microsoft, Amazon and the other hyperscalers; capital-intensive and winner-take-most.
 - **Platform owners** provide the foundation others build on. They take a cut of ecosystems rather than selling only their own output.
-- **Feature owners** build products that live inside someone else's platform. A grammar checker. A calendar scheduler. A password manager.
+- **Feature owners** build products that live inside someone else's platform. Examples are a grammar checker, a calendar scheduler or a password manager.
 
 For two decades there was a comfortable middle ground between these layers: companies that were not quite platforms but more than features. Niche SaaS, integration vendors, tooling companies. That middle ground is where most of the software industry lived.
 
@@ -40,7 +40,7 @@ flowchart TB
 
 ## What Is Platform Compression?
 
-**Platform compression is the collapse of that middle ground.** AI gives infrastructure owners the ability to move up the stack and absorb features directly. It gives platform owners the ability to replicate any feature that proves itself. And it gives feature owners no defensible ground to retreat to — because the feature was never the moat. The user relationship was. And the platform owns that.
+**Platform compression** is the collapse of that middle ground. AI gives infrastructure owners the ability to move up the stack and absorb features directly. It gives platform owners the ability to replicate any feature that proves itself. And it gives feature owners no defensible ground to retreat to — because their moat was the user relationship, and the platform owns it.
 
 Microsoft shows the mechanism. Its operating income for fiscal 2024 rose 24 percent, to $109.4 billion ([FY24 Q4 results](https://www.microsoft.com/en-us/investor/earnings/fy-2024-q4/press-release-webcast)). A platform growing its profit at that rate can afford to build the features its partners used to sell. For a vendor whose product is one of those features, the question is whether it sits on the platform, in the infrastructure beneath it, or inside a feature the platform can absorb.
 
@@ -83,7 +83,7 @@ No. It arrives first where software is the product, but the mechanism — infras
 
 ---
 
-*This page is the short answer. The long answer is 241 pages, out now.*
+*The full argument is in the 241-page book, [Platform Economies](https://platformeconomies.com).*
 
 <script type="application/ld+json">
 {

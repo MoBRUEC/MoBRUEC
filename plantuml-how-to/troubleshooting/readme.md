@@ -50,7 +50,7 @@ Find the matching symptom below. If yours is missing, record the PlantUML versio
 
 **Symptom:** rendering takes forever or the Java process runs out of memory.
 
-- Large diagrams need heap: `java -Xmx2048m -jar plantuml.jar diagram.puml`. If 2 GB is not enough, see Fix C above. Seriously.
+- Large diagrams need heap: `java -Xmx2048m -jar plantuml.jar diagram.puml`. If 2 GB is not enough, split the diagram as in Fix C above.
 
 ---
 

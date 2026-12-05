@@ -45,7 +45,7 @@ image: /enterprise-architecture/ai-agents-togaf/00-framework-overview.jpg
 
 # Integrating AI Agents into Enterprise Architecture: A Governed Path Through TOGAF
 
-**AI agents are not a side project. They change processes, applications, data flows, and accountability at the same time, which makes them an enterprise architecture problem whether or not anyone invites the architects.** This guide walks through the framework I built for that problem, one animated diagram per step: classify the agent, design compliance in, map the impact, pick a pattern through a governance-first decision tree, embed it all in the TOGAF ADM, and give every agent an owner.
+AI agents change processes, applications, data flows and accountability at the same time, which makes them an **enterprise architecture problem** whether or not anyone invites the architects. This guide walks through the framework I built for that problem, one animated diagram per step: classify the agent, design compliance in, map the impact, pick a pattern through a governance-first decision tree, embed it all in the TOGAF ADM, and give every agent an owner.
 
 The market-level version of this argument, how platforms and agents compress the middle ground, is in my book [Platform Economies](https://platformeconomies.com).
 
@@ -71,11 +71,11 @@ None of the nine is exotic on its own. The value is in the order. Governance com
 <figcaption markdown="0"><em>Baseline, transition, target state. The usual EAM loop, now with agents in it.</em></figcaption>
 </figure>
 
-Three things are true at once:
+Three conditions hold at the same time:
 
-- **AI is becoming a central driver of process and application change.** The chatbot proof of concept and the agent prototype are already in your transition architecture, whether they appear on a diagram or not.
+- **AI drives process and application change.** The chatbot proof of concept and the agent prototype are already in your transition architecture, whether they appear on a diagram or not.
 - **Traditional EA frameworks offer little guidance for AI agents.** TOGAF tells you how to manage change. It does not tell you what an autonomous component that calls APIs on its own does to your risk model.
-- **Autonomous agents act on their own.** That is the point of them, and it is exactly why they need explicit governance.
+- **Autonomous agents act on their own**, which is why they need explicit governance.
 
 The sandbox on the side feels safe. It is where shadow IT goes to grow up unsupervised.
 
@@ -95,7 +95,7 @@ I classify every agent with **two lenses that move independently**:
 - **The architectural lens:** how far the agent reaches. Reactive, deliberative, hybrid, or **cross-system**.
 - **The cognitive-behavioral lens:** how much the agent decides for itself, on an autonomy ladder from reactive to **self-learning**.
 
-The position on the grid sets the **required controls**: human oversight, integration depth, and control mechanisms. A reactive, single-system agent gets a light touch. A self-learning, cross-system agent gets the full set. Proportionate governance is not a soft option. It is how you keep the heavy controls credible.
+The position on the grid sets the **required controls**: human oversight, integration depth, and control mechanisms. A reactive, single-system agent gets a light touch. A self-learning, cross-system agent gets the full set. Proportionate governance keeps the heavy controls credible.
 
 ---
 
@@ -135,7 +135,7 @@ An agent is never "just an application change". Each TOGAF domain has to adapt b
 | **Application** | An integration layer, API decoupling, core logic left intact |
 | **Technology** | Scalable infrastructure, drift monitoring, runtime safety |
 
-**Rigid legacy systems in all four domains are the primary obstacle.** Note the application row: the goal is to keep core logic intact and put agents behind a decoupled integration layer. Agents that reach directly into the core turn every model update into a regression test of your ERP.
+Rigid legacy systems are the main obstacle in all four domains. In the application row, the goal is to keep core logic intact and put agents behind a decoupled integration layer. Agents that reach directly into the core turn every model update into a regression test of your ERP.
 
 ---
 
@@ -171,9 +171,15 @@ The tree has two gates before any pattern question:
 1. **Risk classification.** Every new use case gets a risk tier first, from steps 1 and 2.
 2. **Accountable owner.** Is an owner registered in the RACI? If not: **pilot only, no production.** No exceptions for enthusiasm.
 
-Only then come the pattern questions, simplest first. Single, well-bounded task? Single agent. Linear, deterministic hand-offs? Sequential. Independent sub-tasks? Parallel. Central goal decomposition needed? Hierarchical supervisor. Otherwise peer-to-peer.
+Only then come the pattern questions, simplest first:
 
-Finally: **high risk adds a human-in-the-loop overlay**, whatever pattern was chosen. The ordering matters. Teams that start with "we want a multi-agent system" tend to arrive at a multi-agent system. Teams that start with risk and ownership tend to arrive at something they can run.
+- a single, well-bounded task: **single agent**
+- linear, deterministic hand-offs: **sequential**
+- independent sub-tasks: **parallel**
+- central goal decomposition: **hierarchical supervisor**
+- anything else: **peer-to-peer**
+
+Finally: **high risk adds a human-in-the-loop overlay**, whatever pattern was chosen. The order matters: teams that start with "we want a multi-agent system" tend to arrive at a multi-agent system. Teams that start with risk and ownership tend to arrive at something they can run.
 
 ---
 
@@ -190,7 +196,7 @@ None of this needs a parallel process. The mechanisms plug into the ADM you alre
 - **Risk and owners at design**, in Business, Data/Application and Technology Architecture (B to D): the two-lens classification, compliance requirements, the pattern decision.
 - **Logs and drift in operation**, in Implementation Governance (G) and Architecture Change Management (H): event logging, drift monitoring, re-classification when an agent changes.
 
-**Opportunities and Solutions (E) and Migration Planning (F) need no AI-specific additions.** Standard ADM does the job there. Saying so out loud is part of the design; a framework that touches everything gets adopted nowhere.
+Opportunities and Solutions (E) and Migration Planning (F) need no AI-specific additions; standard ADM covers them. Leaving them alone keeps the framework light enough to adopt.
 
 ---
 
@@ -240,9 +246,9 @@ Grow maturity step by step:
 3. **Workflows:** sequential and parallel.
 4. **Multi-agent:** supervisor and peer-to-peer.
 
-Smaller or less mature organizations do not have to adopt all of it. The **modular entry points** are a risk check, an agent registry, and a pattern catalog. Start with any one. And plan for **continuous updates**, because agents and regulation will both keep moving.
+Smaller or less mature organizations do not have to adopt all of it. The **modular entry points** are a risk check, an agent registry, and a pattern catalog. Start with any one, and plan for **continuous updates**, because agents and regulation both keep changing.
 
-> 💡 Look at the patterns again. Peer-to-peer agents negotiating with each other, supervisors routing work to whoever does it best, a registry deciding who may participate: that is not just a system architecture. It is a small market with rules. That is the argument of my book [Platform Economies](https://platformeconomies.com). When platforms compress the distance between a request and its fulfilment, the value shifts to whoever sets and enforces the rules of participation. Inside the enterprise, that is the architecture function, if it shows up. The book is about what happens when it does not.
+> 💡 Look at the patterns again. Peer-to-peer agents negotiating with each other, supervisors routing work to whoever does it best, a registry deciding who may participate: together they form a small market with rules, which is the subject of my book [Platform Economies](https://platformeconomies.com). When platforms compress the distance between a request and its fulfilment, the value shifts to whoever sets and enforces the rules of participation. Inside the enterprise, that is the architecture function, if it shows up. The book is about what happens when it does not.
 
 ---
 

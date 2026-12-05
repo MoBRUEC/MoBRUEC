@@ -47,11 +47,11 @@ lang: en
 
 # Modeling AI Agents in ArchiMate 4: Roles Without Fake Accountability
 
-**Model the AI software as an Application Component. Model the responsibility it performs as a Role, and use Assignment relationships to connect performers, roles, and behavior as appropriate. Then record the accountable human or organization separately.** An assignment can show that software performs work. It cannot make that software legally or organizationally accountable.
+Model the AI software as an **Application Component**, the responsibility it performs as a **Role**, and connect performers, roles and behavior with Assignment relationships. Record the accountable human or organization separately. An assignment can show that software performs work. It cannot make that software legally or organizationally accountable.
 
-That distinction matters because an agent-shaped box has a strange effect on otherwise sensible design reviews. Once the box says “loan agent” or “onboarding agent,” people start attributing judgment, authority, and ownership to it. The diagram has answered questions the notation never asked.
+That distinction matters because an agent-shaped box has a strange effect on otherwise sensible design reviews. Once the box says “loan agent” or “onboarding agent,” people start attributing judgment, authority, and ownership to it. The diagram then seems to answer questions the notation never asked.
 
-ArchiMate 4 makes mixed human and machine work easier to represent. It does not repeal accountability.
+ArchiMate 4 makes mixed human and machine work easier to represent; accountability still has to be recorded outside the diagram.
 
 ## What ArchiMate 4 changes for this work
 

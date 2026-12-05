@@ -282,9 +282,9 @@ MLflow on Databricks is not a tool you install but the backbone the platform is 
 
 The single most consequential line in the config below is `registry_uri`. Point it at **Unity Catalog** (`databricks-uc://...`) and your models become governed assets with lineage and access control. Leave it at the default and you get the **workspace registry**, the legacy path that does not travel across workspaces.
 
-Here is the gotcha that bites everyone once: **UC-registered models do not support stages.** The `transition_stage` endpoint in the REST config below belongs to the workspace-registry world. In Unity Catalog you promote with **aliases** (`model@champion`, `model@challenger`) or by copying a version into the next environment's catalog. Code that calls `transition_stage` against a UC model fails loudly, at least. Small mercies.
+**UC-registered models do not support stages**, which catches most teams once. The `transition_stage` endpoint in the REST config below belongs to the workspace-registry world. In Unity Catalog you promote with **aliases** (`model@champion`, `model@challenger`) or by copying a version into the next environment's catalog. Code that calls `transition_stage` against a UC model at least fails loudly.
 
-Also note the artifact locations. **DBFS root for MLflow artifacts is legacy**, and newer workspaces increasingly restrict it. Use a Unity Catalog **volume** or the `abfss://` path to your own storage account. And remember that experiments stay per-workspace even when the registry is shared — your DEV experiment history does not follow the model to PROD. Only the model does.
+Also note the artifact locations. **DBFS root for MLflow artifacts is legacy**, and newer workspaces increasingly restrict it. Use a Unity Catalog **volume** or the `abfss://` path to your own storage account. And remember that experiments stay per-workspace even when the registry is shared — your DEV experiment history stays behind when the model moves to PROD.
 
 ### MLflow Configuration Class
 
@@ -613,7 +613,7 @@ Databricks bills in DBUs, Azure bills for the underlying VMs, and once a month t
 
 ### Field Notes
 
-The DBU rates in the config below are **placeholders, not gospel**. Actual rates vary by workload type, tier and region, and they change — pull current numbers from the Databricks and Azure pricing pages before building a forecast on them. What *is* stable is the shape: **jobs compute is dramatically cheaper than all-purpose compute**, and serverless serving bills per use. The single biggest cost lever in most MLOps estates is moving scheduled work off interactive clusters onto job clusters. No re-architecture required.
+The DBU rates in the config below are **placeholders, not gospel**. Actual rates vary by workload type, tier and region, and they change — pull current numbers from the Databricks and Azure pricing pages before building a forecast on them. What *is* stable is the shape: **jobs compute is dramatically cheaper than all-purpose compute**, and serverless serving bills per use. In most MLOps estates the biggest cost lever is moving scheduled work off interactive clusters onto job clusters, which needs no change to the architecture.
 
 The `system.billing.usage` table the monitor class queries is the real source of truth, but it is an **account-level system table** — someone has to enable system tables on the metastore before the query returns anything. (The symptom will not say that. It will just be empty.)
 
@@ -730,7 +730,7 @@ Security is foundational, not a phase. On Azure Databricks the perimeter is buil
 
 ### Field Notes
 
-The classic private-endpoint failure mode is not a denied connection; it is a **forgotten DNS zone link**. You create the endpoint, everything tests fine from the wrong place, and then traffic either resolves to the public endpoint (silent — you find out in an audit) or fails with an opaque timeout (loud — you find out at 2 a.m.). Every endpoint in the config below needs its `privatelink` zone, the zone linked to the VNet, and the workspace's own `privatelink.azuredatabricks.net` records. Check name resolution from **inside** the VNet, not from your laptop.
+The classic private-endpoint failure is a **forgotten DNS zone link**, rather than a denied connection. You create the endpoint, everything tests fine from the wrong place, and then traffic either resolves to the public endpoint (silent — you find out in an audit) or fails with an opaque timeout (loud — you find out at 2 a.m.). Every endpoint in the config below needs its `privatelink` zone, the zone linked to the VNet, and the workspace's own `privatelink.azuredatabricks.net` records. Check name resolution from **inside** the VNet, not from your laptop.
 
 Also note the dedicated **private-endpoint subnet** with network policies disabled — that is required, not a style choice, because private endpoints cannot live in subnets delegated to Databricks.
 
@@ -917,7 +917,7 @@ Getting a model from DEV to PROD should be a pipeline, not a ceremony. This chap
 
 ### Field Notes
 
-There is an old argument here: **deploy the model, or deploy the code that produces the model?** With the shared Unity Catalog metastore from Chapter 2, the answer gets easier — the registry is already shared, so promotion is an **alias move** or a cross-catalog copy, not an export-import ritual. What travels between workspaces via CI is the *code and configuration*: the bundle. What travels through the registry is the *artifact*. Keep those two flows separate and the audits write themselves.
+Teams have long argued over whether to deploy the model or the code that produces it. With the shared Unity Catalog metastore from Chapter 2, the answer gets easier — the registry is already shared, so promotion is an **alias move** or a cross-catalog copy, not an export-import ritual. What travels between workspaces via CI is the *code and configuration*: the bundle. What travels through the registry is the *artifact*. Keeping the two flows separate gives the audit a clear trail for each.
 
 A correction the code below needs in practice: `client.models.transition_stage` is the **legacy workspace-registry API** and will fail against Unity Catalog models (see the Chapter 3 field notes). In UC-land, set an alias on the version instead.
 
@@ -1004,7 +1004,7 @@ A model in production is a hypothesis about the world, and the world keeps editi
 
 ### Field Notes
 
-**Drift scores are leading indicators; accuracy is the lagging one.** The reason is unglamorous: ground-truth labels arrive late, sometimes weeks late. So you monitor what you have now — feature distributions, prediction distributions — and treat a drift alarm as "go look", not "retrain immediately". Automatic retraining on drift alone is how teams spend a weekend rolling back a model that was fine.
+Drift scores are leading indicators and accuracy the lagging one, because ground-truth labels arrive late, sometimes weeks late. So you monitor what you have now — feature distributions, prediction distributions — and treat a drift alarm as "go look", not "retrain immediately". Automatic retraining on drift alone is how teams spend a weekend rolling back a model that was fine.
 
 The Evidently-to-MLflow pattern below is good for inspection, but note what it is: an HTML report logged as an artifact. **Alerts belong on metrics, not on documents** — nobody has ever been paged by an HTML file. Log the drift score as a metric (the function does) and threshold on that.
 
@@ -1145,7 +1145,7 @@ Systems fail. The professional difference is whether recovery is a procedure or 
 
 ### Field Notes
 
-**Delta time travel has a horizon, and the default is shorter than people assume.** `RESTORE` and `VERSION AS OF` only work while the underlying files still exist, and the default retention before `VACUUM` may delete them is **seven days**. If your recovery plan involves going back a month, that is a retention configuration decision you make *before* the incident, not during it. Note also that vacuuming and time travel are in tension: aggressive `VACUUM` saves storage and quietly shortens your recovery window.
+Delta time travel has a horizon, and the default is shorter than many teams assume: `RESTORE` and `VERSION AS OF` only work while the underlying files still exist, and the default retention before `VACUUM` may delete them is **seven days**. If your recovery plan involves going back a month, that is a retention configuration decision you make *before* the incident, not during it. Note also that vacuuming and time travel are in tension: aggressive `VACUUM` saves storage and quietly shortens your recovery window.
 
 The restore function below handles the easy case — bringing back a soft-deleted model version. The hard case is regional. **A Unity Catalog metastore is a regional construct**, so true cross-region disaster recovery means recreating catalogs, grants and registered models elsewhere, from definitions you hopefully keep in Git. This is the strongest argument for the Asset Bundles discipline from Chapter 9: if your jobs, pipelines and configuration live in version control, rebuilding a workspace is an afternoon. If they live in the UI, it is an archaeological expedition with a deadline.
 

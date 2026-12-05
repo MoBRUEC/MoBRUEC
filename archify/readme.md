@@ -119,7 +119,7 @@ One more Archify detail I appreciate: the candidate JSON is small and readable (
 
 ## The short version
 
-Archify is the first diagramming tool I have used where **"the agent said so" is not the last line of evidence**. It gates the drawing, anchors every box to a source file, and ships output you can open offline and hand around. It has rough edges — the TTY installer, the subdirectory evidence gate, the headless-Chrome race — but every rough edge except the last one is the security feature working as designed. Recommended, with receipts.
+Archify is the first diagramming tool I have used where **"the agent said so" is not the last line of evidence**. It gates the drawing, anchors every box to a source file, and ships output you can open offline and hand around. It has rough edges — the TTY installer, the subdirectory evidence gate, the headless-Chrome race — and all but the last are the security features working as designed, and I recommend it.
 
 ---
 

@@ -60,7 +60,7 @@ McKinsey's 2025 high performers are respondents who report **both significant va
 
 ### 03 — What does the money replace?
 
-**Headcount not hired. Contracts not renewed. Cycle time taken out of a process someone owns.** If nothing gets smaller, nothing was saved.
+Name what gets smaller: headcount not hired, contracts not renewed, or cycle time taken out of a process someone owns. If nothing gets smaller, nothing was saved.
 
 **Catches:** productivity gains with no line item that moves.
 
@@ -88,9 +88,9 @@ Every system that reaches production inherits **a data boundary, an audit obliga
 
 ## Why a threshold, and not a business case
 
-A business case argues forward. A threshold judges backward. The 88/39/6 pattern exists because organisations happily do the first and never build the second — adoption gets announced, value gets asserted, and nobody is ever on record having said what number would count.
+A business case argues forward; a threshold judges backward. The 88/39/6 pattern exists because organisations happily do the first and never build the second — adoption gets announced, value gets asserted, and nobody is ever on record having said what number would count.
 
-Five questions, one page, ten minutes per pilot. The expensive part is not answering them. It is discovering, a year in, that nobody did.
+Five questions, one page, ten minutes per pilot. Skipping them is the expensive option, because the gap shows up a year later.
 
 > 📚 **Where this comes from.** The Threshold Test is diagnostic sheet PE-01 from *Platform Economies: Survival in the Era of Platform Compression* — the book on what AI does to business models when it stops being a feature and starts being a rule shift. If the score above made you uncomfortable, that is the book working: [platformeconomies.com](https://platformeconomies.com).
 

@@ -50,25 +50,19 @@ image: /platform-economies/platform-economies-cover-lowres.jpg
 
 ### Out Now — September 2026
 
-A book seven years in the making. Four LinkedIn articles. Two thousand readers. Every prediction came true. Every prediction was insufficient.
+The book was seven years in the making. It started from four LinkedIn articles that reached two thousand readers; their predictions came true and did not go far enough.
 
-**Platform Economies** tracks what happens when AI stops being a productivity tool and starts being a structural force. The middle ground between infrastructure owners, platform owners, and feature owners is vanishing. The question is no longer whether compression will arrive. The question is whether you are the platform, the infrastructure beneath it, or the feature inside it.
+**Platform Economies** tracks what happens when AI stops being a productivity tool and starts being a structural force. The middle ground between infrastructure owners, platform owners and feature owners is shrinking, and every software company has to work out which of the three it is.
 
-Most executives believe they are building a platform. They are not. They are building a product with an API. The difference is structural. And the difference determines who survives the next five years.
+Many executives who believe they are building a platform are building a product with an API, and the book explains why that distinction decides who survives the next five years.
 
-This book is the forensic autopsy of what I got wrong, what I got right, and what I now know about the rules that platforms make. And break.
+It goes back over what I got wrong, what I got right, and the rules platforms set and break.
 
 ---
 
 ### Where to Buy
 
-**Amazon Marketplaces**
-
-- **[US](https://www.amazon.com/dp/B0H3VVNPZ3)** — https://www.amazon.com/dp/B0H3VVNPZ3  
-- **[Germany](https://www.amazon.de/dp/B0H3VVNPZ3)** — https://www.amazon.de/dp/B0H3VVNPZ3  
-- **[UK](https://www.amazon.co.uk/dp/B0H3VVNPZ3)** — https://www.amazon.co.uk/dp/B0H3VVNPZ3  
-- **[Japan](https://www.amazon.co.jp/dp/B0H3VVNPZ3)** — https://www.amazon.co.jp/dp/B0H3VVNPZ3  
-- **[Canada](https://www.amazon.ca/dp/B0H3VVNPZ3)** — https://www.amazon.ca/dp/B0H3VVNPZ3 
+Kindle and paperback, with links to every Amazon marketplace: [platformeconomies.com](https://platformeconomies.com).
 
 ---
 

@@ -1,7 +1,7 @@
 ---
 permalink: /plantuml-how-to/plantuml-vs-mermaid/
 title: "PlantUML vs Mermaid: Which Should You Use? (2026)"
-description: "The short answer: Mermaid for READMEs and inline docs, PlantUML for the architecture repository. The full comparison: notation depth, ArchiMate support, layout control, scale and CI — and the three questions that decide it."
+description: "Mermaid for READMEs and inline docs, PlantUML for the architecture repository. The comparison: notation depth, ArchiMate support, layout control, scale and CI — and the three questions that decide it."
 ---
 
 # PlantUML vs. Mermaid: An Honest Comparison for Architecture Work
@@ -40,7 +40,7 @@ I use both. That is the answer nobody wants, but the honest one: they overlap in
 
 **Serious architecture notation.** ArchiMate, C4, full UML — if your organization runs on a modeling standard, Mermaid simply does not speak it. PlantUML's ArchiMate library ships with the jar; the [complete guide](../) covers it end to end.
 
-**Scale.** Landscape views with forty elements, migration views with three plateaus, technology layers with nested groupings — PlantUML's local rendering handles these without breaking a sweat. Mermaid's in-browser layout starts to wobble far earlier, and when it wobbles you have few knobs to turn.
+**Scale.** Landscape views with forty elements, migration views with three plateaus, technology layers with nested groupings — PlantUML's local rendering handles these. Mermaid's in-browser layout degrades much earlier, and offers few settings to correct it.
 
 **Layout control.** PlantUML lets me set the line style (`skinparam linetype ortho`), add direction hints and hidden layout constraints. I use those controls when the placement of a dependency matters to the reader. Mermaid offers few of them.
 
@@ -52,9 +52,9 @@ Ask three questions:
 
 1. **Does the diagram follow a standard?** ArchiMate/C4/UML → PlantUML. No standard, just boxes and arrows → either, lean Mermaid.
 2. **Where does it live?** Inside GitHub markdown that non-specialists edit → Mermaid. In a docs-as-code repo with a build pipeline → PlantUML.
-3. **How big will it get?** Ten nodes → Mermaid is fine. Fifty → PlantUML, and do not look back.
+3. **How big will it get?** Ten nodes → Mermaid is fine. Fifty → PlantUML.
 
-The pragmatic pattern I see in mature teams: **Mermaid for READMEs and inline docs, PlantUML for the architecture repository.** Not a compromise — a division of labor.
+Mature teams I work with split the work: **Mermaid for READMEs and inline docs, PlantUML for the architecture repository**.
 
 ## What About the AI Angle?
 

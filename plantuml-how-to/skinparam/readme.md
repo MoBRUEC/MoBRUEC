@@ -178,7 +178,7 @@ O --> P
 Three things trip people up in the block form:
 
 1. **Drop the prefix inside the braces.** It is `BackgroundColor`, not `rectangleBackgroundColor`. Writing the full name inside the block silently does nothing.
-2. **No colons, no commas.** Parameter, space, value, newline. That is the whole syntax.
+2. **No colons, no commas.** Each line is parameter, space, value.
 3. **`Shadowing false` is per-element-type.** `skinparam shadowing false` turns shadows off globally and is usually what you actually want.
 
 The same block form works for `class`, `component`, `node`, `database`, `queue`, `actor`, `usecase`, `state`, `activity`, `sequence` and the rest. `skinparam sequence { ... }` is the one worth knowing after `rectangle`.
@@ -240,7 +240,7 @@ A --> B
 @enduml
 ```
 
-Two caveats worth knowing before you migrate a large template. `linetype` has no style-block equivalent — it stays a `skinparam`. And mixing the two in one file works, but when both set the same property the resolution order is not obvious. Pick one per file.
+Two caveats before you migrate a large template: `linetype` has no style-block equivalent — it stays a `skinparam`. And mixing the two in one file works, but when both set the same property the resolution order is not obvious. Pick one per file.
 
 ## Layout debugging checklist
 

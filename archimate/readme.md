@@ -24,19 +24,17 @@ Infrastructure lives in Terraform, APIs in OpenAPI specs and pipelines in declar
 
 Binary diagram files fail on multiple fronts:
 
-**Version Control Becomes Meaningless** - Binary diagram files in Git are useless. You can't review changes. You can't merge branches. You can't understand what actually changed between versions.
+**Version control** - Git stores a binary diagram file, but a reviewer cannot see what changed between versions, and two branches cannot be merged.
 
-**Automation Stops at Diagram Boundaries** - Your pipeline can validate Terraform syntax and test API contracts. Your architecture diagrams remain unchecked, potentially contradicting the actual implementation.
+**Automation** - The pipeline validates Terraform syntax and tests API contracts, while the architecture diagram goes unchecked and can contradict the implementation.
 
-**Knowledge Stays Siloed** - Desktop tools trap architectural knowledge in formats only specific applications can read. Team members need licenses. Onboarding requires software installation. Remote collaboration becomes painful.
+**Access** - Desktop tools keep the model in a format only that application can read, so team members need a licence and an installation, and remote collaboration suffers.
 
-**Diagrams Diverge from Reality** - Manual updates lag behind implementation. Nobody wants to launch the diagram tool, hunt for the right shape, and manually redraw connections every time a service changes.
+**Drift** - Nobody wants to open the diagram tool, find the right shape and redraw connections every time a service changes, so the diagram falls behind the implementation.
 
 ## PlantUML and ArchiMate: The Solution Hiding in Plain Sight
 
-PlantUML extended its capabilities to support ArchiMate notation. This changes everything.
-
-Suddenly, your enterprise architecture lives as readable text files. You describe your architecture using simple, intuitive syntax. Version control works exactly as expected. Code reviews can assess architectural changes alongside implementation. Diagrams generate automatically from source.
+PlantUML supports ArchiMate notation, so the enterprise architecture can live in plain text files next to the code. A reviewer sees an architectural change in the same pull request as the implementation, and the diagram is rendered from that source rather than redrawn.
 
 The transformation from manual diagramming to architecture as code isn't optional anymore. It's the logical extension of everything we've learned about treating infrastructure, configuration, and specifications as code.
 
@@ -48,15 +46,11 @@ A text diagram gives you a diff. It does not prove that the boxes exist. In my [
 
 Use the two approaches together: PlantUML for reviewable source, Archify when the diagram itself needs an evidence trail. The [Enterprise Architecture hub](https://mohammed-brueckner.com/enterprise-architecture/) connects those tools to governance and operations, including [how to model AI agents without inventing accountability](https://mohammed-brueckner.com/enterprise-architecture/archimate-ai-agents/).
 
-## Why This Matters Now
+## Starting today
 
-Modern architecture demands programmatic approaches. Cloud-native systems are too complex, too dynamic, and too critical for manual documentation methods.
+Once the diagram is text, CI can render it on every commit and fail the build when the syntax breaks, a change to the architecture arrives as a pull request, and the model becomes searchable and diffable like the rest of the repository.
 
-Architecture as code enables the same benefits we've realized everywhere else:
-
-Automated validation ensures diagrams remain syntactically correct. Continuous integration can check that architectural documentation stays synchronized with implementation. Teams can propose architectural changes through standard pull requests. Diagrams become searchable, diffable, and mergeable.
-
-The tools already exist. PlantUML supports ArchiMate notation today. You can start describing enterprise architecture in plain text files immediately. No licenses. No desktop software. No proprietary formats.
+No licences or desktop software are needed.
 
 The question isn't whether to make this shift. The question is why we've tolerated manual diagramming for so long when every other aspect of our technical practice has evolved.
 
