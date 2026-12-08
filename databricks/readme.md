@@ -8,7 +8,7 @@ description: "Understand Databricks lakehouse architecture at a glance: workspac
 
 # Databricks Architecture Overview
 
-A visual guide to understanding the core building blocks of the Databricks platform and how they interconnect to form a unified data lakehouse architecture. Prefer learning the platform by doing? Start with the **[Databricks Free Edition tutorial](./free-edition-tutorial/)** — twenty hands-on labs from a raw CSV to a live app, no credit card required.
+A visual guide to understanding the core building blocks of the Databricks platform and how they interconnect to form a unified data lakehouse architecture. Prefer learning the platform by doing? Start with the **[Databricks Free Edition tutorial](./free-edition-tutorial/)**, which previews twenty labs from a raw CSV to a live app. The full labs are in [*From CSV to Data Product with Databricks*](https://leanpub.com/from-csv-to-data-product-with-databricks) on LeanPub.
 
 Need a ballpark cost estimate? Try the [Azure Data & ML Platform Cost Calculator](./cost-calculator/azure-cost-calculator.html).
 
@@ -81,7 +81,7 @@ For a dashboard workload, start with Databricks SQL. To see who can read the und
 
 ---
 
-**Going to production?** [*MLOps with Databricks on Azure End-to-End*](https://www.amazon.com/dp/B0FTSY78DR) is the hands-on book version of this platform — scalable pipelines, Delta Lake, reproducible models, deployment. Its free [code companion](https://mohammed-brueckner.com/mlopswithdatabricks/) lives on this site, and the [Free Edition tutorial](./free-edition-tutorial/) is the from-zero on-ramp.
+**Going to production?** [*MLOps with Databricks on Azure End-to-End*](https://www.amazon.com/dp/B0FTSY78DR) is the hands-on book version of this platform — scalable pipelines, Delta Lake, reproducible models, deployment. Its free [code companion](https://mohammed-brueckner.com/mlopswithdatabricks/) lives on this site, and [*From CSV to Data Product with Databricks*](https://leanpub.com/from-csv-to-data-product-with-databricks) is the from-zero on-ramp on Free Edition.
 
 ---
 

@@ -1,7 +1,7 @@
 ---
 permalink: /databricks/free-edition-tutorial/
-title: "Databricks Free Edition Tutorial: 20 Hands-On Labs with Palmer Penguins (2026)"
-description: "A complete free Databricks tutorial: load a CSV into Bronze, build declarative pipelines, dashboards and lineage, teach a Genie agent, test its answers and serve a live app. Every lab in two routes — manual SQL or Genie — on the free Databricks edition."
+title: "Databricks Free Edition Tutorial: Palmer Penguins from CSV to Data Product (2026)"
+description: "Learn Databricks Free Edition with the Palmer Penguins: Bronze, Silver and Gold, declarative pipelines, lineage, a Genie agent you can test and a live app. Lab previews here; the full 30-lab workbook is on LeanPub."
 image: /databricks/free-edition-tutorial/palmer-penguins-scatterplot.png
 ---
 
@@ -9,37 +9,49 @@ image: /databricks/free-edition-tutorial/palmer-penguins-scatterplot.png
 
 **Palmer field guide · Data engineering and AI · 16 November 2026**
 
-The field team recorded 344 penguin observations over three seasons. How many have a weight? Follow the records from the original CSV to a dashboard and a chat answer you can check. When you outgrow the free tier, the production-scale version of this discipline is my book [*MLOps with Databricks on Azure End-to-End*](https://www.amazon.com/dp/B0FTSY78DR).
+The field team recorded 344 penguin observations over three seasons. How many have a weight? This page and the lab previews show the route from the original CSV to a dashboard and a chat answer you can check. The commands, both routes for every lab and the worked answers are in my workbook [*From CSV to Data Product with Databricks*](https://leanpub.com/from-csv-to-data-product-with-databricks) on LeanPub, which adds ten labs on releasing the survey as a data product.
 
 ![Scatterplot of flipper length (mm) against bill length (mm) for Adelie, Chinstrap and Gentoo penguins](palmer-penguins-scatterplot.png)
 
 
 ## Contents
 
-Start with the [field brief](#field-brief) for hands-on work or the [platform overview](#platform-overview) for a reading-first route. Choose Manual or Genie for each lab.
+Read the [field brief](#field-brief) first, then the lab previews. Each preview gives the task, the question the field notes start from and a review question. The labs themselves are in the guide.
 
-| Lab | Field exercise | Manual | Genie | Reading |
-| --- | --- | --- | --- | --- |
-| 01 | Create your work area | [Manual](labs-01-05/#manual-lab-01) | [Genie](labs-01-05/#genie-lab-01) | [Field notes](labs-01-05/#field-notes-01) |
-| 02 | Split the survey into two deliveries | [Manual](labs-01-05/#manual-lab-02) | [Genie](labs-01-05/#genie-lab-02) | [Field notes](labs-01-05/#field-notes-02) |
-| 03 | Count the records and weights | [Manual](labs-01-05/#manual-lab-03) | [Genie](labs-01-05/#genie-lab-03) | [Field notes](labs-01-05/#field-notes-03) |
-| 04 | Load the first file into Bronze | [Manual](labs-01-05/#manual-lab-04) | [Genie](labs-01-05/#genie-lab-04) | [Field notes](labs-01-05/#field-notes-04) |
-| 05 | Keep each observation, then count by group | [Manual](labs-01-05/#manual-lab-05) | [Genie](labs-01-05/#genie-lab-05) | [Field notes](labs-01-05/#field-notes-05) |
-| 06 | Let the late file start the job | [Manual](labs-06-10/#manual-lab-06) | [Genie](labs-06-10/#genie-lab-06) | [Field notes](labs-06-10/#field-notes-06) |
-| 07 | Find out why the job failed | [Manual](labs-06-10/#manual-lab-07) | [Genie](labs-06-10/#genie-lab-07) | [Field notes](labs-06-10/#field-notes-07) |
-| 08 | Rebuild the summary on canvas | [Manual](labs-06-10/#manual-lab-08) | [Genie](labs-06-10/#genie-lab-08) | [Field notes](labs-06-10/#field-notes-08) |
-| 09 | Match the two names for each species | [Manual](labs-06-10/#manual-lab-09) | [Genie](labs-06-10/#genie-lab-09) | [Field notes](labs-06-10/#field-notes-09) |
-| 10 | Inspect access and lineage | [Manual](labs-06-10/#manual-lab-10) | [Genie](labs-06-10/#genie-lab-10) | [Field notes](labs-06-10/#field-notes-10) |
-| 11 | Define “weighed” once | [Manual](labs-11-15/#manual-lab-11) | [Genie](labs-11-15/#genie-lab-11) | [Field notes](labs-11-15/#field-notes-11) |
-| 12 | Publish the station brief | [Manual](labs-11-15/#manual-lab-12) | [Genie](labs-11-15/#genie-lab-12) | [Field notes](labs-11-15/#field-notes-12) |
-| 13 | Teach the analyst’s agent | [Manual](labs-11-15/#manual-lab-13) | [Genie](labs-11-15/#genie-lab-13) | [Field notes](labs-11-15/#field-notes-13) |
-| 14 | Test a weight prediction | [Manual](labs-11-15/#manual-lab-14) | [Genie](labs-11-15/#genie-lab-14) | [Field notes](labs-11-15/#field-notes-14) |
-| 15 | Find an observation by similarity | [Manual](labs-11-15/#manual-lab-15) | [Genie](labs-11-15/#genie-lab-15) | [Field notes](labs-11-15/#field-notes-15) |
-| 16 | Use a tested lookup in chat | [Manual](labs-16-20/#manual-lab-16) | [Genie](labs-16-20/#genie-lab-16) | [Field notes](labs-16-20/#field-notes-16) |
-| 17 | Catch a fluent wrong answer | [Manual](labs-16-20/#manual-lab-17) | [Genie](labs-16-20/#genie-lab-17) | [Field notes](labs-16-20/#field-notes-17) |
-| 18 | Record the human decision | [Manual](labs-16-20/#manual-lab-18) | [Genie](labs-16-20/#genie-lab-18) | [Field notes](labs-16-20/#field-notes-18) |
-| 19 | Serve the station brief | [Manual](labs-16-20/#manual-lab-19) | [Genie](labs-16-20/#genie-lab-19) | [Field notes](labs-16-20/#field-notes-19) |
-| 20 | Answer the station lead | [Manual](labs-16-20/#manual-lab-20) | [Genie](labs-16-20/#genie-lab-20) | [Field notes](labs-16-20/#field-notes-20) |
+| Lab | Field exercise | Preview |
+| --- | --- | --- |
+| 01 | Create your work area | [Lab 01](labs-01-05/#manual-lab-01) |
+| 02 | Split the survey into two deliveries | [Lab 02](labs-01-05/#manual-lab-02) |
+| 03 | Count the records and weights | [Lab 03](labs-01-05/#manual-lab-03) |
+| 04 | Load the first file into Bronze | [Lab 04](labs-01-05/#manual-lab-04) |
+| 05 | Keep each observation, then count by group | [Lab 05](labs-01-05/#manual-lab-05) |
+| 06 | Let the late file start the job | [Lab 06](labs-06-10/#manual-lab-06) |
+| 07 | Find out why the job failed | [Lab 07](labs-06-10/#manual-lab-07) |
+| 08 | Rebuild the summary on canvas | [Lab 08](labs-06-10/#manual-lab-08) |
+| 09 | Match the two names for each species | [Lab 09](labs-06-10/#manual-lab-09) |
+| 10 | Inspect access and lineage | [Lab 10](labs-06-10/#manual-lab-10) |
+| 11 | Define “weighed” once | [Lab 11](labs-11-15/#manual-lab-11) |
+| 12 | Publish the station brief | [Lab 12](labs-11-15/#manual-lab-12) |
+| 13 | Teach the analyst’s agent | [Lab 13](labs-11-15/#manual-lab-13) |
+| 14 | Test a weight prediction | [Lab 14](labs-11-15/#manual-lab-14) |
+| 15 | Find an observation by similarity | [Lab 15](labs-11-15/#manual-lab-15) |
+| 16 | Use a tested lookup in chat | [Lab 16](labs-16-20/#manual-lab-16) |
+| 17 | Catch a fluent wrong answer | [Lab 17](labs-16-20/#manual-lab-17) |
+| 18 | Record the human decision | [Lab 18](labs-16-20/#manual-lab-18) |
+| 19 | Serve the station brief | [Lab 19](labs-16-20/#manual-lab-19) |
+| 20 | Answer the station lead | [Lab 20](labs-16-20/#manual-lab-20) |
+| 21 | Release a product | [In the guide](https://leanpub.com/from-csv-to-data-product-with-databricks) |
+| 22 | Place the workload | [In the guide](https://leanpub.com/from-csv-to-data-product-with-databricks) |
+| 23 | Draw the tenant boundary | [In the guide](https://leanpub.com/from-csv-to-data-product-with-databricks) |
+| 24 | Enforce row and column policy | [In the guide](https://leanpub.com/from-csv-to-data-product-with-databricks) |
+| 25 | Let a consumer find the product | [In the guide](https://leanpub.com/from-csv-to-data-product-with-databricks) |
+| 26 | Change the contract | [In the guide](https://leanpub.com/from-csv-to-data-product-with-databricks) |
+| 27 | Choose a table format | [In the guide](https://leanpub.com/from-csv-to-data-product-with-databricks) |
+| 28 | Rehearse a migration | [In the guide](https://leanpub.com/from-csv-to-data-product-with-databricks) |
+| 29 | Build a telco product | [In the guide](https://leanpub.com/from-csv-to-data-product-with-databricks) |
+| 30 | Operate the release | [In the guide](https://leanpub.com/from-csv-to-data-product-with-databricks) |
+
+Labs 21 to 30 exist only in [*From CSV to Data Product with Databricks*](https://leanpub.com/from-csv-to-data-product-with-databricks). They hand the workspace to a second team and release the survey as a data product, with tenant boundaries, row and column policy, a contract change and a rehearsed migration. BigQuery appears there as an architecture comparison, with no Google Cloud account needed.
 
 **Briefing and reference**
 
@@ -47,17 +59,15 @@ Start with the [field brief](#field-brief) for hands-on work or the [platform ov
 - [Summit updates](#summit-updates)
 - [Field brief](#field-brief)
 - [Acceptance checks](appendix/#acceptance-checks)
+- [Review questions](appendix/#answers-for-labs-01-to-05)
 - [Sources and credits](#sources-and-credits)
-- [Offline archive step 1](appendix/#offline-archive-step-1)
-- [Offline archive step 2](appendix/#offline-archive-step-2)
-- [Genie offline archive](appendix/#genie-offline-archive)
 - [Diagnosing a Genie answer](appendix/#diagnosing-a-genie-answer)
 - [Choosing an agent](appendix/#choosing-an-agent)
 - [Platform overview](#platform-overview)
 
-**Answer key**
+**Worked answers**
 
-[Answers for labs 01 to 05](appendix/#answers-for-labs-01-to-05) · [Answers for labs 06 to 10](appendix/#answers-for-labs-06-to-10) · [Answers for labs 11 to 15](appendix/#answers-for-labs-11-to-15) · [Answers for labs 16 to 20](appendix/#answers-for-labs-16-to-20)
+The answers to all twenty review questions are at the back of [the LeanPub guide](https://leanpub.com/from-csv-to-data-product-with-databricks).
 
 ## Free Edition overview
 
@@ -91,6 +101,8 @@ Eligible users can verify their identity for limited AI Runtime access. This gui
 
 **Sources** · [Free Edition overview](https://docs.databricks.com/aws/en/getting-started/free-edition) · [Edition limits](https://docs.databricks.com/aws/en/getting-started/free-edition-limitations) · [Free Edition vs. trial](https://docs.databricks.com/aws/en/getting-started/free-trial-vs-free-edition) · [Genie Code](https://docs.databricks.com/aws/en/genie-code/) · [Genie execution boundaries](https://docs.databricks.com/aws/en/databricks-ai/databricks-ai-trust)
 
+Everything in the guide runs on this free tier. [Get *From CSV to Data Product with Databricks* on LeanPub](https://leanpub.com/from-csv-to-data-product-with-databricks) and work through it on your own account.
+
 [Contents](#contents)
 
 ## Summit updates
@@ -121,6 +133,8 @@ Unity Catalog shows who can read a table and where its data came from. Genie Ont
 
 **Sources** · [Summit announcement](https://www.databricks.com/blog/lakeflow-new-era-agentic-data-engineering) · [Lakeflow file connectors](https://docs.databricks.com/aws/en/ingestion/lakeflow-connect/file-connectors-overview) · [ZeroOps requirements](https://docs.databricks.com/aws/en/zeroops/get-started) · [Real-Time Mode](https://docs.databricks.com/aws/en/ldp/real-time) · [Designer availability](https://www.databricks.com/blog/whats-new-lakeflow-designer-october-2026-roundup) · [November release notes](https://docs.databricks.com/aws/en/release-notes/product/2026/november) · [Genie Ontology](https://docs.databricks.com/aws/en/genie/genie-ontology/)
 
+The guide turns each of these announcements into a lab you run yourself, from the file connector in lab 04 to the ontology test in lab 13. [See it on LeanPub](https://leanpub.com/from-csv-to-data-product-with-databricks).
+
 [Contents](#contents)
 
 ## Field brief
@@ -147,15 +161,15 @@ Each notebook holds code in cells. For Python, choose Serverless in the notebook
 
 #### How to work through each lab
 
-For a reading-first pass, start with [platform overview](#platform-overview). Each lab links to its field notes. For hands-on work choose one continuous route. Track A starts in [Manual lab 01](labs-01-05/#manual-lab-01) with the commands you type. Track B starts in [Genie lab 01](labs-01-05/#genie-lab-01) and walks through all 20 labs using Genie. Each B lab includes its own setup, prompts, actions and results. Genie’s code can look different. Run it in the named editor and check the result.
+For a reading-first pass, start with the [platform overview](#platform-overview) and the lab previews. For hands-on work, the guide offers two continuous routes. The manual route gives you the commands to type. The Genie route walks through all 20 labs with prompts for the named editor, its own setup and the results to expect. Both operate on the same objects. [Get the guide on LeanPub](https://leanpub.com/from-csv-to-data-product-with-databricks).
 
 #### Verification
 
-The counts, missing weights, lookups and prediction errors were checked against the source data. Your messages confirm the volume, the Bronze repair and a successful file-triggered delivery with Gold at 344 / 342 / 2. For the rest, compare your own run with the checkpoint in each section.
+The counts, missing weights, lookups and prediction errors were checked against the source data. Your messages confirm the volume, the Bronze repair and a successful file-triggered delivery with Gold at 344 / 342 / 2. The guide has a checkpoint for every lab, so you can compare your own run as you go.
 
 **The more you know**
 
-Already have bronze_obs? Check for 224 rows from first.csv in lab 04. Then continue with Silver and Gold in [Manual lab 05](labs-01-05/#manual-lab-05) or [Genie lab 05](labs-01-05/#genie-lab-05).
+Already have bronze_obs? Check for 224 rows from first.csv in lab 04. Then continue with Silver and Gold in lab 05 of [the guide](https://leanpub.com/from-csv-to-data-product-with-databricks).
 
 **Sources** · [Publisher’s CSV](https://raw.githubusercontent.com/allisonhorst/palmerpenguins/main/inst/extdata/penguins.csv) · [Dataset and original studies](https://github.com/allisonhorst/palmerpenguins) · [CC0 licence](https://allisonhorst.github.io/palmerpenguins/LICENSE.html) · [ITIS taxonomic record](https://www.itis.gov/servlet/SingleRpt/SingleRpt?search_topic=TSN&search_value=174444) · [Genie Ontology](https://docs.databricks.com/aws/en/genie/genie-ontology/) · [Choose notebook compute](https://docs.databricks.com/aws/en/compute/serverless/notebooks)
 
@@ -182,13 +196,13 @@ A lakehouse lets you keep files in cloud storage and work with them as reliable,
 
 #### A fast way to read this guide
 
-Each of the next 20 sections follows one lab. Read the opening question, then try “Check your understanding” from memory. The answer key explains the reasoning. The end of each section links to both practical routes. In either route, “Field notes” brings you back to the corresponding field notes.
+Each lab preview opens with the task and the question its field notes start from. Try the review question from memory. The full lab, the field notes and the worked answer are in [*From CSV to Data Product with Databricks*](https://leanpub.com/from-csv-to-data-product-with-databricks).
 
 **Sources** · [Lakehouse fundamentals](https://docs.databricks.com/aws/en/lakehouse/) · [Delta tables and transactions](https://docs.databricks.com/aws/en/delta/) · [Work with volume files](https://docs.databricks.com/aws/en/volumes/volume-files) · [Unity Catalog privileges](https://docs.databricks.com/aws/en/data-governance/unity-catalog/best-practices) · [Pipeline refresh behavior](https://docs.databricks.com/aws/en/ldp/concepts/refresh)
 
 [Contents](#contents)
 
-> 📚 **Where this goes next.** These labs run on Free Edition quotas with one small CSV. The moment the same pipeline has to survive real volumes, schema drift, model registries and deployment gates, you are in MLOps territory. [*MLOps with Databricks on Azure End-to-End*](https://www.amazon.com/dp/B0FTSY78DR) covers that ground with the same hands-on discipline, and its free [code companion](https://mohammed-brueckner.com/mlopswithdatabricks/) lives on this site.
+> [*From CSV to Data Product with Databricks*](https://leanpub.com/from-csv-to-data-product-with-databricks) is the full version of this tutorial: 30 labs on 110 pages with every command for the manual and the Genie route, the field notes and the worked answers. It is sold on LeanPub.
 
 ## Sources and credits
 
@@ -210,7 +224,7 @@ Palmer Station Antarctica LTER and Kristen B. Gorman collected the observations.
 
 #### Reproducibility
 
-Both ways of getting the CSV give you the same 344 rows and eight columns. The notebook checks the contents before it saves the file. If your workspace can’t reach the publisher, the appendix contains the file itself. All the work stays in Databricks.
+Both ways of getting the CSV give you the same 344 rows and eight columns. The notebook checks the contents before it saves the file. If your workspace can’t reach the publisher, [the guide](https://leanpub.com/from-csv-to-data-product-with-databricks) contains the file itself. All the work stays in Databricks.
 
 #### Edition note
 
@@ -218,7 +232,7 @@ Rebuilt 15 November 2026 for catalog workspace. Source checks for the platform g
 
 #### Following up on an agent answer
 
-[Diagnosing a Genie answer](appendix/#diagnosing-a-genie-answer) explains the agent settings that change what a colleague sees, how a question is answered and how you test it.
+[Diagnosing a Genie answer](appendix/#diagnosing-a-genie-answer) previews the agent settings that change what a colleague sees, how a question is answered and how you test it. The full diagnosis is in [the guide](https://leanpub.com/from-csv-to-data-product-with-databricks).
 
 **Sources** · [Free Edition overview](https://docs.databricks.com/aws/en/getting-started/free-edition) · [Publisher’s CSV](https://raw.githubusercontent.com/allisonhorst/palmerpenguins/main/inst/extdata/penguins.csv) · [ITIS taxonomic record](https://www.itis.gov/servlet/SingleRpt/SingleRpt?search_topic=TSN&search_value=174444) · [Editorial design reference](https://platformeconomies.com/)
 
@@ -228,6 +242,6 @@ Rebuilt 15 November 2026 for catalog workspace. Source checks for the platform g
 
 ## About the author
 
-Mohammed Brückner is an enterprise architect in Munich, building production machine learning platforms on Azure and Databricks. More at [mohammed-brueckner.com](https://mohammed-brueckner.com) — and for talks or workshops on data platforms and enterprise AI, see [Speaking & Workshops](https://mohammed-brueckner.com/speaking/).
+Mohammed Brückner is an enterprise architect in Munich, building production machine learning platforms on Azure and Databricks. More at [mohammed-brueckner.com](https://mohammed-brueckner.com). For talks or workshops on data platforms and enterprise AI, see [Speaking & Workshops](https://mohammed-brueckner.com/speaking/).
 
-Books: [*Machine Learning Operations (MLOps) with Databricks on Azure End-to-End*](https://www.amazon.com/dp/B0FTSY78DR) — the production-scale continuation of this tutorial — and [Platform Economies](https://platformeconomies.com) (2026), on what happens when the API becomes the product.
+Books: [*From CSV to Data Product with Databricks*](https://leanpub.com/from-csv-to-data-product-with-databricks), the complete workbook behind this tutorial; [*Machine Learning Operations (MLOps) with Databricks on Azure End-to-End*](https://www.amazon.com/dp/B0FTSY78DR), the production-scale continuation; and [Platform Economies](https://platformeconomies.com) (2026), on what happens when the API becomes the product.

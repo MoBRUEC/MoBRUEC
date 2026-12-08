@@ -1317,7 +1317,7 @@ Mohammed Brückner is an enterprise architect in Munich, building production mac
 
 Books: [*Machine Learning Operations (MLOps) with Databricks on Azure End-to-End*](https://www.amazon.com/dp/B0FTSY78DR), the book this page grew out of; [Platform Economies](https://platformeconomies.com) (2026), on what happens when the API becomes the product; and [*IT's not magic, it's architecture*](https://mohammed-brueckner.com/publications).
 
-New to Databricks entirely? Start with the [Free Edition tutorial](https://mohammed-brueckner.com/databricks/free-edition-tutorial/) — twenty hands-on labs on the free tier, no credit card required.
+New to Databricks entirely? Start with [*From CSV to Data Product with Databricks*](https://leanpub.com/from-csv-to-data-product-with-databricks), 30 hands-on labs on the free tier, previewed in the [Free Edition tutorial](https://mohammed-brueckner.com/databricks/free-edition-tutorial/).
 
 ---
 
