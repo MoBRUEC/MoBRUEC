@@ -6,7 +6,7 @@ description: "The twenty review questions from the Databricks Free Edition tutor
 
 # Review Questions and Appendices
 
-*Part of the [Databricks Free Edition tutorial](../) with Palmer Penguins. The worked answers, the full acceptance table and the offline archive are in [*From CSV to Data Product with Databricks*](https://leanpub.com/from-csv-to-data-product-with-databricks) on LeanPub.*
+*Part of the [Databricks Free Edition tutorial](../) with Palmer Penguins. The worked answers, the full acceptance table and the offline archive are in [From CSV to Data Product with Databricks](https://leanpub.com/from-csv-to-data-product-with-databricks) on LeanPub.*
 
 ## Acceptance checks
 

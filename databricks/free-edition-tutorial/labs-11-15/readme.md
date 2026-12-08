@@ -6,7 +6,7 @@ description: "Labs 11-15 of the Databricks Free Edition tutorial: a metric view,
 
 # Labs 11–15: Shared Definitions, Agents and ML
 
-*Part of the [Databricks Free Edition tutorial](../) with Palmer Penguins. This page previews labs 11 to 15. The full labs are in [*From CSV to Data Product with Databricks*](https://leanpub.com/from-csv-to-data-product-with-databricks) on LeanPub.*
+*Part of the [Databricks Free Edition tutorial](../) with Palmer Penguins. This page previews labs 11 to 15. The full labs are in [From CSV to Data Product with Databricks](https://leanpub.com/from-csv-to-data-product-with-databricks) on LeanPub.*
 
 <a id="manual-lab-11"></a><a id="genie-lab-11"></a><a id="field-notes-11"></a>
 

@@ -6,7 +6,7 @@ description: "Labs 1-5 of the Databricks Free Edition tutorial: a workspace volu
 
 # Labs 01–05: From Raw CSV to Bronze and Silver
 
-*Part of the [Databricks Free Edition tutorial](../) with Palmer Penguins. This page previews labs 01 to 05. The full labs are in [*From CSV to Data Product with Databricks*](https://leanpub.com/from-csv-to-data-product-with-databricks) on LeanPub.*
+*Part of the [Databricks Free Edition tutorial](../) with Palmer Penguins. This page previews labs 01 to 05. The full labs are in [From CSV to Data Product with Databricks](https://leanpub.com/from-csv-to-data-product-with-databricks) on LeanPub.*
 
 <a id="manual-lab-01"></a><a id="genie-lab-01"></a><a id="field-notes-01"></a>
 

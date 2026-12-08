@@ -6,7 +6,7 @@ description: "Labs 6-10 of the Databricks Free Edition tutorial: file arrival tr
 
 # Labs 06–10: Triggers, Failures, Dashboards and Lineage
 
-*Part of the [Databricks Free Edition tutorial](../) with Palmer Penguins. This page previews labs 06 to 10. The full labs are in [*From CSV to Data Product with Databricks*](https://leanpub.com/from-csv-to-data-product-with-databricks) on LeanPub.*
+*Part of the [Databricks Free Edition tutorial](../) with Palmer Penguins. This page previews labs 06 to 10. The full labs are in [From CSV to Data Product with Databricks](https://leanpub.com/from-csv-to-data-product-with-databricks) on LeanPub.*
 
 <a id="manual-lab-06"></a><a id="genie-lab-06"></a><a id="field-notes-06"></a>
 
