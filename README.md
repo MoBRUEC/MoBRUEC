@@ -142,6 +142,6 @@ I give talks and run hands-on workshops on **platform economies**, **enterprise 
 
 ---
 
-<footer class="home-imprint">
+<footer class="home-imprint" id="impressum">
 <p>Imprint / Impressum -- This website is operated by: Mohammed Brückner | Sachsenkamstr 15, Munich | Email: impressum@mohammed-brueckner.com</p>
 </footer>
