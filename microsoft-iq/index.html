@@ -59656,7 +59656,7 @@ function GameHud({ currentWing, nearbyWing, nearbyNpc, nearbyBook, talkingNpc, a
 							className: "flex items-center gap-1 shrink-0",
 							role: "group",
 							"aria-label": "Filter by architecture tier",
-							children: TIER_OPTIONS.map((t) => {
+							children: [TIER_OPTIONS.map((t) => {
 								const active = activeTier === t.id;
 								return /* @__PURE__ */ (0, import_jsx_runtime.jsx)("button", {
 									type: "button",
@@ -59668,7 +59668,7 @@ function GameHud({ currentWing, nearbyWing, nearbyNpc, nearbyBook, talkingNpc, a
 									className: `rounded-lg px-2.5 py-1 text-[11px] font-semibold transition-colors cursor-pointer whitespace-nowrap shrink-0 ${active ? "bg-[#1f2937] text-white" : "bg-transparent text-[#4b5563] hover:bg-[#ece4d5] hover:text-[#171c22]"}`,
 									children: t.label
 								}, t.id);
-							})
+							}), /* @__PURE__ */ (0, import_jsx_runtime.jsx)("span", { style: { color: "#c9bfae" }, "aria-hidden": "true", children: "|" }, "legal-sep"), /* @__PURE__ */ (0, import_jsx_runtime.jsx)("a", { className: "rounded-lg px-2.5 py-1 text-[11px] font-semibold text-[#4b5563] hover:bg-[#ece4d5] hover:text-[#171c22] whitespace-nowrap shrink-0", style: { textDecoration: "underline" }, href: "https://mohammed-brueckner.com/", children: "Home" }, "legal-home"), /* @__PURE__ */ (0, import_jsx_runtime.jsx)("a", { className: "rounded-lg px-2.5 py-1 text-[11px] font-semibold text-[#4b5563] hover:bg-[#ece4d5] hover:text-[#171c22] whitespace-nowrap shrink-0", style: { textDecoration: "underline" }, href: "https://mohammed-brueckner.com/#impressum", children: "Impressum · Datenschutz" }, "legal-imprint")]
 						}), /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
 							className: "flex items-center gap-1 shrink-0",
 							role: "group",
