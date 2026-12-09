@@ -144,7 +144,7 @@ I give talks and run hands-on workshops on **platform economies**, **enterprise 
 
 <footer class="home-imprint" id="impressum">
 <p>Imprint / Impressum -- This website is operated by: Mohammed Brückner | Sachsenkamstr 15, Munich | Email: impressum@mohammed-brueckner.com</p>
-<details id="datenschutz"><summary>Datenschutz / Privacy</summary>
+<details id="datenschutz" markdown="0"><summary>Datenschutz / Privacy</summary>
 <p>Controller: Mohammed Brückner, contact as above. This site sets no cookies, has no forms and does not track you across sites. To deliver a page, your browser sends technical data, including your IP address, to GitHub Pages (hosting) and Cloudflare (delivery and cookie-free page statistics), both based in the USA. Depending on the page, it also loads files from Cloudflare cdnjs, jsDelivr, unpkg and the Tailwind CDN (code libraries), Amazon (book covers, podcast media), YouTube (video thumbnails) and Oracle Cloud (images). Legal basis: Art. 6(1)(f) GDPR, our interest in a working, secure site. The providers keep logs for the periods in their own policies. If you email me, I use your message only to reply and delete it when it is no longer needed. You may request access, rectification, erasure, restriction or portability, object to the processing (Art. 15–21 GDPR), and complain to a supervisory authority such as the Bayerisches Landesamt für Datenschutzaufsicht.</p>
 </details>
 </footer>
