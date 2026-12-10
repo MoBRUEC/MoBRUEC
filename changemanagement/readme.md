@@ -1,7 +1,7 @@
 ---
 permalink: /changemanagement/
 title: "Change Management Never Really Changes... Now Wait."
-description: "The Double Trinity Pyramid: a model for diagnosing where adoption of a change is stuck, across people, processes and technology."
+description: "The Double Trinity Pyramid: a model for diagnosing where adoption of a change is stuck. Its 20 tools and 8 exercises are in my field guide on LeanPub."
 ---
 
 # Change Management never really changes... Now wait.
@@ -18,48 +18,33 @@ One of the most important take-aways for anybody willing to get better at Change
 
 ## The Double Trinity Pyramid: A Mental Model for Change
 
-After years of experience in organizational transformation, I developed a mental model that helps explain why some change initiatives succeed while others fail: the **Double Trinity Pyramid**.
-
-**[🔗 Explore the Interactive Model](https://mohammed-brueckner.com/changemanagement/double-trinity-change-model/)**
-
-This model illustrates how successful organizational change requires balancing two critical trinities:
+After years of work in organizational transformation, I developed a model for where adoption of a change gets stuck: the **Double Trinity Pyramid**. A change takes hold when all six of its corners are covered at the same time. [Explore the interactive model](https://mohammed-brueckner.com/changemanagement/double-trinity-change-model/).
 
 ### Organizational Trinity
-The three pillars that must work in harmony for effective organizational change:
 
-- **People:** The human element driving and affected by change - including leadership support, employee engagement, and the right skill sets
-- **Processes:** Well-defined workflows and procedures that provide structure, consistency, and efficiency
-- **Technology:** The tools and systems that enable change at scale and provide capabilities for new ways of working
+- **People:** leadership support, engagement and the skills the new work needs
+- **Processes:** workflows with an owner for every handoff
+- **Technology:** systems that can do what the process asks
 
 ### Individual Trinity
-The three personal factors that determine individual adoption of change:
 
-- **Incentivized:** Clear rewards and recognition (both tangible and intangible) that motivate embracing change
-- **Intrinsically Motivated:** Personal belief in the value of change and understanding the "why" behind transformation
-- **Empowered:** Having the authority, resources, time, and tools to actually implement change
+- **Incentivized:** rewards that do not punish the change
+- **Intrinsically motivated:** the person knows why the change is happening and thinks it is worth it
+- **Empowered:** the mandate, time and tools to act
 
-### Finding the Sweet Spot
+---
 
-The magic happens when both trinities are balanced. This sweet spot is where organizational elements align with individual factors, creating an environment where change can flourish with minimal resistance.
+## The Field Guide: Change Starts and Ends with People
 
-#### Common Imbalances to Avoid
+The tools that go with the model are in my field guide [*Change Starts and Ends with People*](https://leanpub.com/change-starts-and-ends-with-people) on LeanPub. Its 20 tools and 8 exercises, by phase:
 
-**When Technology is Neglected:** Great intentions and motivation exist, but teams lack the technical capabilities to execute effectively. Enthusiastic people and well-designed workflows struggle with outdated systems and inadequate digital infrastructure.
+- **Diagnose:** the Double Trinity interview and a team heatmap
+- **Start with yourself:** a personal readiness check and weekly one-on-ones
+- **Plan the route:** a stakeholder map and a decision-rights ledger
+- **Run the change:** a change agent charter and a show and tell for feedback
+- **Measure and course-correct:** a KPI set from day one and a disengagement watchlist
 
-**When Processes are Neglected:** Even with motivated people and good technology, poor processes create friction and inefficiency. This leads to confusion, duplicated efforts, and inconsistent outcomes.
-
-**When People are Neglected:** Well-designed systems and processes fail without proper buy-in and engagement. Excellent technical infrastructure sits unused due to low adoption and resistance.
-
-**When Individual Factors are Misaligned:** Employees might be motivated but lack authority to implement changes, or they might have incentives that conflict with desired behaviors.
-
-### Key Benefits of Balance
-
-- Smoother transition periods with less friction
-- Higher adoption rates across the organization
-- Sustainable change implementation that sticks
-- Improved organizational performance and outcomes
-
-📊 **[Experience the full interactive model](https://mohammed-brueckner.com/changemanagement/double-trinity-change-model/)** to explore warning signs, implementation strategies, and additional resources.
+One case runs through all eight exercises: a purchasing and finance unit moves its approvals into a workflow system and later adds an AI assistant. Worked answers are at the back. The [free sample](https://leanpub.com/change-starts-and-ends-with-people/sample.pdf) holds the reader's guide and all of Part I.
 
 ---
 

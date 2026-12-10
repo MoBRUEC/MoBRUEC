@@ -22,6 +22,7 @@
 - [Building jArchi for Archi from Source](https://mohammed-brueckner.com/jArchi-Build/): verified build procedure
 - [From Discovery to Deployment with AI](https://mohammed-brueckner.com/how-to-ai/): enterprise AI adoption reality check
 - [Change Management / Double Trinity Pyramid](https://mohammed-brueckner.com/changemanagement/): diagnosing where adoption of a change is stuck
+- [Change Starts and Ends with People](https://leanpub.com/change-starts-and-ends-with-people): paid field guide on LeanPub with 20 tools and 8 exercises for the Double Trinity Pyramid
 - [Databricks Architecture Overview](https://mohammed-brueckner.com/databricks/) and [Azure Cost Calculator](https://mohammed-brueckner.com/databricks/cost-calculator/)
 - [Databricks Free Edition Tutorial](https://mohammed-brueckner.com/databricks/free-edition-tutorial/): previews of twenty labs from CSV ingestion to a served app; the full 30-lab workbook "From CSV to Data Product with Databricks" is on LeanPub
 
