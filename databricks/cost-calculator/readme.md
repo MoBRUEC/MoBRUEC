@@ -1,6 +1,6 @@
 ---
 permalink: /databricks/cost-calculator/
-title: "Estimate the Monthly Cost of an Azure Data and ML Platform"
+title: "Azure Data and ML Platform Cost Estimate"
 description: "Quick ballpark cost estimates for Azure data and ML platforms: Databricks, storage, and compute — a no-fuss calculator for early architecture conversations."
 ---
 

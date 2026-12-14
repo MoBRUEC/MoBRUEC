@@ -1,6 +1,6 @@
 ---
 permalink: /databricks/free-edition-tutorial/labs-11-15/
-title: "Databricks Labs 11-15: Metric Views, Genie Agents, ML and Vector Search"
+title: "Databricks Labs 11-15: Genie and Vector Search"
 description: "Labs 11-15 of the Databricks Free Edition tutorial: a metric view, a published brief, a Genie agent, a weight prediction with MLflow and vector search. Previews here; full labs in the LeanPub guide."
 ---
 

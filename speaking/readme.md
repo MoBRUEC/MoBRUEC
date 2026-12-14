@@ -1,5 +1,5 @@
 ---
-title: "Speaking & Workshops — Mohammed Brückner"
+title: "Speaking & Workshops"
 description: "Keynotes, panels and hands-on workshops on platform economies, enterprise AI and architecture — Mohammed Brückner, enterprise architect and author. Based in Munich, on stage in English or German."
 permalink: /speaking/
 image: /speaking/speaking-federated-operating-model.jpg

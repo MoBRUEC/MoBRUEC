@@ -33,7 +33,7 @@
       header .inner { display: flex; flex-wrap: wrap; align-items: center; }
       header .title-section { flex: 1 1 60%; }
       header .image-section { flex: 1 1 35%; text-align: center; }
-      header h1 { margin: 0; font-size: 2.5em; }
+      header h1, header .site-title { margin: 0; font-size: 2.5em; font-weight: normal; line-height: 1; color: #fff; letter-spacing: -1px; }
       header h2 { margin: 10px 0 0; font-size: 1.2em; }
       header img { max-width: 100%; height: auto; }
       /* Updated Sidebar Styles */
@@ -135,7 +135,7 @@
     <header>
       <div class="inner">
         <div class="title-section">
-          <h1>Mohammed Brückner</h1>
+          <p class="site-title">Mohammed Brückner</p>
           <h2>{{ site.description }}</h2>
           <ul class="social-links">
             {% for link in site.social_links %}

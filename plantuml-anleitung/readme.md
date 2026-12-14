@@ -1,5 +1,5 @@
 ---
-title: "PlantUML mit ArchiMate: Die kompakte deutsche Anleitung (2026)"
+title: "PlantUML mit ArchiMate: Anleitung (2026)"
 description: "PlantUML und ArchiMate auf Deutsch: Architekturdiagramme als Code — Installation, Export, Styling, Vorlagen und die häufigsten Fehler im Überblick."
 permalink: /plantuml-anleitung/
 lang: de

@@ -1,6 +1,6 @@
 ---
 permalink: /archify/
-title: "Archify: Architecture Diagrams Your AI Agent Has to Prove"
+title: "Archify: Diagrams Your AI Agent Has to Prove"
 description: "Archify turns a codebase into a validated, interactive architecture diagram — typed JSON candidate, schema gates, repository evidence, self-contained HTML output. What worked, what broke, and where it fits next to PlantUML and Mermaid."
 image: /archify/s4-monitor-architecture.png
 ---

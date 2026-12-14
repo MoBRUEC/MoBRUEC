@@ -1,6 +1,6 @@
 ---
 permalink: /plantuml-how-to/skinparam/
-title: "PlantUML skinparam linetype ortho: Why It Does Nothing (and How to Fix It)"
+title: "PlantUML skinparam linetype ortho Not Working"
 description: "skinparam linetype ortho, polyline and default compared, why ortho is silently ignored without Graphviz, the skinparam rectangle block, dpi and font size — a layout debugging reference."
 ---
 

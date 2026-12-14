@@ -1,6 +1,6 @@
 ---
 permalink: /mlopswithdatabricks/
-title: "MLOps on Azure Databricks: Working CLI & MLflow Scripts for the Full Lifecycle"
+title: "MLOps on Azure Databricks: CLI and MLflow"
 description: "Copy-paste Azure CLI, Databricks CLI and MLflow scripts for the full MLOps lifecycle — with field notes on compute costs, serving, monitoring and governance."
 ---
 

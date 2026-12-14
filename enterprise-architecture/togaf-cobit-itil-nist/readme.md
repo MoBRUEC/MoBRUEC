@@ -1,6 +1,6 @@
 ---
 permalink: /enterprise-architecture/togaf-cobit-itil-nist/
-title: "TOGAF, COBIT, ITIL 4, and NIST CSF 2.0 Traceability"
+title: "Tracing TOGAF, COBIT, ITIL 4 and NIST CSF"
 description: "Connect business objectives, architecture, governance, IT services, cybersecurity outcomes, and operating evidence without pretending frameworks are interchangeable."
 lang: en
 ---

@@ -1,6 +1,6 @@
 ---
 permalink: /threshold-test/
-title: "The Threshold Test: Five Questions That Separate AI Value from AI Activity"
+title: "The Threshold Test: AI Value vs AI Activity"
 description: "88% of organisations use AI; about 6% report both significant value and at least 5% of EBIT from it. Five questions, settled before the work starts, tell you which side you are on. Free one-page diagnostic sheet."
 ---
 

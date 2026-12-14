@@ -1,6 +1,6 @@
 ---
 permalink: /databricks/free-edition-tutorial/
-title: "Databricks Free Edition Tutorial: Palmer Penguins from CSV to Data Product (2026)"
+title: "Databricks Free Edition Tutorial (2026)"
 description: "Learn Databricks Free Edition with the Palmer Penguins: Bronze, Silver and Gold, declarative pipelines, lineage, a Genie agent you can test and a live app. Lab previews here; the full 30-lab workbook is on LeanPub."
 image: /databricks/free-edition-tutorial/palmer-penguins-scatterplot.png
 ---

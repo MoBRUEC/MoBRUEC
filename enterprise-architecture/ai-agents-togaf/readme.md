@@ -1,6 +1,6 @@
 ---
 permalink: /enterprise-architecture/ai-agents-togaf/
-title: "AI Agents in TOGAF: A Governed Integration Framework"
+title: "AI Agents in TOGAF: Governed Integration"
 description: "Integrate AI agents into enterprise architecture with TOGAF: two-lens risk classification, EU AI Act and GDPR by design, six patterns, a decision tree, and ADM embedding."
 lang: en
 image: /enterprise-architecture/ai-agents-togaf/00-framework-overview.jpg

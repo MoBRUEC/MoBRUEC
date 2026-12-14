@@ -1,6 +1,6 @@
 ---
 permalink: /databricks/free-edition-tutorial/labs-06-10/
-title: "Databricks Labs 6-10: File Arrival Triggers, Job Repair, Dashboards, Lineage"
+title: "Databricks Labs 6-10: Triggers, Jobs, Lineage"
 description: "Labs 6-10 of the Databricks Free Edition tutorial: file arrival triggers, repairing a failed job run, a dashboard canvas, taxonomic names and Unity Catalog lineage. Previews here; full labs in the LeanPub guide."
 ---
 

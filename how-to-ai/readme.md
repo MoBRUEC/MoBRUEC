@@ -3,7 +3,7 @@ permalink: /how-to-ai/
 redirect_from:
   - /excel/
   - /excel/excel-magic.html
-title: "From Discovery to Deployment with AI: A 2026 Reality Check"
+title: "From Discovery to Deployment with AI (2026)"
 description: "Nadella vs. Vogels, 405 billion dollars of AI capex, and why so few AI pilots become enterprise-wide deployments — a practitioner reality check on enterprise AI adoption in 2026."
 ---
 

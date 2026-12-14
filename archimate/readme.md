@@ -1,6 +1,6 @@
 ---
 permalink: /archimate/
-title: "Architecture as Code: Why Your Diagrams Deserve Better"
+title: "Architecture as Code with ArchiMate"
 description: "Architecture diagrams as code: with PlantUML and ArchiMate, a changed dependency shows up as a reviewable diff in the pull request."
 ---
 

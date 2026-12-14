@@ -1,6 +1,6 @@
 ---
 permalink: /databricks/free-edition-tutorial/appendix/
-title: "Databricks Free Edition Tutorial: Review Questions and Appendices"
+title: "Databricks Free Edition: Review Questions"
 description: "The twenty review questions from the Databricks Free Edition tutorial, the acceptance checks, and how to diagnose a wrong Genie answer. Worked answers and the offline archive are in the LeanPub guide."
 ---
 

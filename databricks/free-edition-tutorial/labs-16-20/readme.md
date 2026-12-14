@@ -1,6 +1,6 @@
 ---
 permalink: /databricks/free-edition-tutorial/labs-16-20/
-title: "Databricks Labs 16-20: Testing Agent Answers, Human Review and Apps"
+title: "Databricks Labs 16-20: Agent Tests and Apps"
 description: "Labs 16-20 of the Databricks Free Edition tutorial: tested lookups in chat, catching a wrong agent answer, human review in Lakebase and a live Databricks App. Previews here; full labs in the LeanPub guide."
 ---
 

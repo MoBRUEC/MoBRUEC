@@ -1,5 +1,5 @@
 ---
-title: "APIOps as Code: Documenting the API Lifecycle with PlantUML"
+title: "APIOps as Code: API Lifecycle in PlantUML"
 description: "APIOps explained: the API lifecycle from CI/CD to APIOps, documented as code with PlantUML — maturity stages, pipeline diagrams, and why APIs are products, not plumbing."
 permalink: /apiops/
 ---

@@ -1,6 +1,6 @@
 ---
 permalink: /databricks/free-edition-tutorial/labs-01-05/
-title: "Databricks Free Edition Labs 1-5: CSV to Bronze with SQL or Genie"
+title: "Databricks Labs 1-5: CSV to Bronze with Genie"
 description: "Labs 1-5 of the Databricks Free Edition tutorial: a workspace volume, the Palmer Penguins CSV, TRY_CAST counts, Bronze with read_files and a declarative pipeline, Silver. Previews here; full labs in the LeanPub guide."
 ---
 
