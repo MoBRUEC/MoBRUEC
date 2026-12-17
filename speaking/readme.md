@@ -49,7 +49,7 @@ I am based in **Munich** and work in **English and German**.
 - **Data and AI platforms on Azure** — Databricks, Microsoft Fabric, MLOps: the architecture behind governed, scalable AI.
 - **Change management** — diagnosing stalled change with the Double Trinity Pyramid.
 
-<p><img src="speaking-talk-topics.gif" alt="Animated card: what I speak about. Platform compression, the Threshold Test, practical enterprise AI, architecture as code and change management, each with what the audience leaves with." width="540" height="675" loading="lazy"></p>
+<p><img src="speaking-talk-topics.gif" alt="Animated map: what I speak about. The view flies across a blue canvas from card to card: platform compression, the Threshold Test, practical enterprise AI, architecture as code and change management, each with what the audience leaves with." width="540" height="675" loading="lazy"></p>
 
 ---
 
