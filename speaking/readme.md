@@ -65,14 +65,39 @@ I am based in **Munich** and work in **English and German**.
 
 ## Workshops
 
-At Microsoft, I ran an AI and sustainability envisioning workshop for a global consumer goods group. The teams ranked the proposed use cases and took that list into delivery.
+I have run **at least two dozen** GenAI and AI-adoption workshops, at primary insurers, reinsurers and other companies. Prompt engineering and embeddings came up in all of them.
 
-The formats I run:
+### A case: AI for sustainability targets
 
-- **AI Design Sprints** — rapid, structured innovation workshops that move a concept to a testable prototype in days, not quarters.
-- **AI opportunity mapping** — finding the use cases in your organization where AI pays back, and killing the ones that will not.
-- **Envisioning and design thinking workshops** — Billboard Design Thinking and envisioning formats for leadership and product teams.
+In May 2023, as part of a Microsoft team, I co-facilitated an AI design thinking workshop with a global consumer goods group. We were looking for AI use cases that would help the company reach its sustainability goals. Nine people from the client's side worked through it with us, and the day ended with a list of use cases. The colleague who led the workshop wrote about it [on LinkedIn](https://www.linkedin.com/posts/christianheselhaus_ai-sustainability-bingchat-activity-7062465070148014081-P95d).
 
+### Which format fits
+
+| Where you are | Format |
+|---|---|
+| You believe AI could help somewhere in a business area, and nobody knows where to start | AI Design Sprint® Opportunity Mapping |
+| Copilot licences are bought, and few people use it day to day | AI Design Sprint®: Copilot |
+| Leadership wants to see what the Microsoft AI stack can do for its own processes | AI envisioning with AI cards |
+| A team needs Copilot in daily work, or IT has to decide how to extend it | The Process Academy Copilot courses |
+
+### AI Design Sprint® Opportunity Mapping
+
+This is 33A's method, built on the Google Design Sprint and extended with design thinking and service design. It takes one day plus preparation, with up to six people: usually the head of the business area, whoever owns digitalization, and someone from IT. The input is a map of a department, a value stream or an org chart; the output is one focus area and the process in it to work on first. I am a certified facilitator. [33A's description of the format](https://www.33a.ai/opportunitymapping).
+
+### AI Design Sprint®: Copilot
+
+I co-developed this module with Michael Brandt, 33A's founder, and I lead its technical training. Each participant picks the workflow where Copilot would save them the most time and builds a first prototype for it that afternoon. It suits learning and development teams that own Copilot adoption, and IT or procurement teams deciding who gets a licence. The format is one day on site for up to 15 people, followed by monthly online check-ins. [33A's description of the module](https://www.33a.ai/copilot).
+
+### AI envisioning with AI cards
+
+This is the format I ran at Microsoft, and I still run it with a focus on the Microsoft AI stack, using my own updated card deck. It takes half a day, on site, hybrid or online. We collect your processes and the problems in them, go through the cards to see what current AI can actually do, place the cards on your workflow to turn them into concrete ideas, and rank those ideas by value and feasibility. For leadership and product teams I also run Billboard Design Thinking sessions.
+
+### Copilot courses with Process Academy
+
+I run two of the Copilot courses that Process Academy offers, in German or English, on site or remote, one day each:
+
+- **[Copilot Business & Process Booster](https://process-academy.org/en/trainings/alle/copilot-business-prozess-booster/)** covers Microsoft 365 Copilot in Teams, Word, Excel and PowerPoint, applied to the participants' own workflows. The result is a prioritized use-case catalog and a prompt playbook.
+- **[Copilot Architecture & Extensibility Deep-Dive](https://process-academy.org/en/trainings/alle/copilot-architecture-extensibility/)** is for IT teams deciding when built-in Copilot is enough and when they need Copilot Studio, connectors, API actions or custom agents. The result is an architecture blueprint and a proof-of-concept plan.
 
 ![Mohammed Brückner presenting the NASA cost curve and the requirements illusion at a Munich workshop](speaking-requirements-illusion.jpg)
 

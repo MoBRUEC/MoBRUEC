@@ -67,7 +67,7 @@ Explore my full collection of publications at [mohammed-brueckner.com/publicatio
 
 -   **PRINCE2 Practitioner**: Well-versed in structured project management methods, for controlled project delivery.
 
--   **AI Design Sprint Facilitation**: Expert at leading quick innovation workshops to form and test AI solutions, moving concepts to practical prototypes.
+-   **AI Design Sprint® Facilitator (33A)**: Certified for Opportunity Mapping and for the Copilot module, which I co-developed with 33A's founder.
 
 -   **CDMP Certificate**: Certified Data Management Professional, demonstrating foundational knowledge in data management practices and principles.
 
@@ -79,7 +79,7 @@ Explore my full collection of publications at [mohammed-brueckner.com/publicatio
 
 -   I design cloud architecture on **Azure** and **AWS**, including hybrid setups, data platforms, analytics and security.
 
--   I run **design thinking workshops** and **AI opportunity mapping sessions**; the [speaking page](https://mohammed-brueckner.com/speaking/) describes the formats.
+-   I have run at least two dozen GenAI and AI-adoption workshops, from AI opportunity mapping to hands-on Copilot training; the [speaking page](https://mohammed-brueckner.com/speaking/#workshops) describes the formats.
 
 -   I won the Microsoft internal "AI Pitch Perfect" contest.
 
@@ -134,7 +134,7 @@ Connect on [LinkedIn](https://linkedin.com/in/mbrueckner) to discuss **enterpris
 
 ### Speaking & Workshops
 
-I give talks and run hands-on workshops on **platform economies**, **enterprise AI**, and **architecture** — at conferences like TDWI and Heise Digital, at community events like the practitioner-led **AI in Product** IT Community Workshop in Munich ([materials](https://mohammed-brueckner.com/aicommunity/)), and inside companies. Topics, formats, and booking: **[mohammed-brueckner.com/speaking](https://mohammed-brueckner.com/speaking/)**.
+I give talks and run hands-on workshops on **platform economies**, **enterprise AI**, and **architecture** — at conferences like TDWI and Heise Digital, at community events like the practitioner-led **AI in Product** IT Community Workshop in Munich ([materials](https://mohammed-brueckner.com/aicommunity/)), and inside companies. For in-house workshops I use 33A's AI Design Sprint®, the AI-cards envisioning format I ran at Microsoft, and two Process Academy Copilot courses. Topics, formats, and booking: **[mohammed-brueckner.com/speaking](https://mohammed-brueckner.com/speaking/)**.
 
 ---
 
