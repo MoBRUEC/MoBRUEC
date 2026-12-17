@@ -134,7 +134,7 @@ Connect on [LinkedIn](https://linkedin.com/in/mbrueckner) to discuss **enterpris
 
 ### Speaking & Workshops
 
-I give talks and run hands-on workshops on **platform economies**, **enterprise AI**, and **architecture** — at conferences like TDWI and Heise Digital, at community events like the practitioner-led **AI in Product** IT Community Workshop in Munich ([materials](https://mohammed-brueckner.com/aicommunity/)), and inside companies. For in-house workshops I use 33A's AI Design Sprint®, the AI-cards envisioning format I ran at Microsoft, and two Process Academy Copilot courses. Topics, formats, and booking: **[mohammed-brueckner.com/speaking](https://mohammed-brueckner.com/speaking/)**.
+I give talks and run hands-on workshops on **platform economies**, **enterprise AI**, and **architecture** — at conferences like TDWI and Heise Digital, at community events like the practitioner-led **AI in Product** IT Community Workshop in Munich ([materials](https://mohammed-brueckner.com/aicommunity/)), and inside companies. For in-house workshops I use 33A's AI Design Sprint®, the AI-cards envisioning format I ran at Microsoft, and two Process Academy Copilot courses. Topics, formats, and booking: **[mohammed-brueckner.com/speaking](https://mohammed-brueckner.com/speaking/)**. For enquiries, message me on [LinkedIn](https://www.linkedin.com/in/mbrueckner/).
 
 ---
 

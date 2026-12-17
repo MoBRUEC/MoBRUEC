@@ -82,7 +82,7 @@ In May 2023, as part of a Microsoft team, I co-facilitated an AI design thinking
 
 ### AI Design Sprint® Opportunity Mapping
 
-This is 33A's method, built on the Google Design Sprint and extended with design thinking and service design. It takes one day plus preparation, with up to six people: usually the head of the business area, whoever owns digitalization, and someone from IT. The input is a map of a department, a value stream or an org chart; the output is one focus area and the process in it to work on first. I am a certified facilitator. [33A's description of the format](https://www.33a.ai/opportunitymapping).
+This is 33A's method, built on the Google Design Sprint and extended with design thinking and service design. It takes one day plus preparation, with up to six people: usually the head of the business area, whoever owns digitalization, and someone from IT. The input is a map of a department, a value stream or an org chart; the output is one focus area and the process in it to work on first. I am a certified facilitator. [33A's description of the format](https://www.33a.ai/products).
 
 ### AI Design Sprint®: Copilot
 
@@ -98,6 +98,8 @@ I run two of the Copilot courses that Process Academy offers, in German or Engli
 
 - **[Copilot Business & Process Booster](https://process-academy.org/en/trainings/alle/copilot-business-prozess-booster/)** covers Microsoft 365 Copilot in Teams, Word, Excel and PowerPoint, applied to the participants' own workflows. The result is a prioritized use-case catalog and a prompt playbook.
 - **[Copilot Architecture & Extensibility Deep-Dive](https://process-academy.org/en/trainings/alle/copilot-architecture-extensibility/)** is for IT teams deciding when built-in Copilot is enough and when they need Copilot Studio, connectors, API actions or custom agents. The result is an architecture blueprint and a proof-of-concept plan.
+
+To book any of these formats, write to me directly [on LinkedIn](https://www.linkedin.com/in/mbrueckner/).
 
 ![Mohammed Brückner presenting the NASA cost curve and the requirements illusion at a Munich workshop](speaking-requirements-illusion.jpg)
 
