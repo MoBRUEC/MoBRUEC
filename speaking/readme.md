@@ -49,6 +49,8 @@ I am based in **Munich** and work in **English and German**.
 - **Data and AI platforms on Azure** — Databricks, Microsoft Fabric, MLOps: the architecture behind governed, scalable AI.
 - **Change management** — diagnosing stalled change with the Double Trinity Pyramid.
 
+<p><img src="speaking-talk-topics.gif" alt="Animated card: what I speak about. Platform compression, the Threshold Test, practical enterprise AI, architecture as code and change management, each with what the audience leaves with." width="540" height="675" loading="lazy"></p>
+
 ---
 
 ## Selected talks and appearances
@@ -80,6 +82,8 @@ In May 2023, as part of a Microsoft team, I co-facilitated an AI design thinking
 | Leadership wants to see what the Microsoft AI stack can do for its own processes | AI envisioning with AI cards |
 | A team needs Copilot in daily work, or IT has to decide how to extend it | The Process Academy Copilot courses |
 
+<p><img src="speaking-which-workshop.gif" alt="Animated card: which AI workshop fits. Five starting situations, each matched to Opportunity Mapping, the Copilot sprint, AI envisioning with AI cards, or one of two Process Academy Copilot courses." width="540" height="675" loading="lazy"></p>
+
 ### AI Design Sprint® Opportunity Mapping
 
 This is 33A's method, built on the Google Design Sprint and extended with design thinking and service design. It takes one day plus preparation, with up to six people: usually the head of the business area, whoever owns digitalization, and someone from IT. The input is a map of a department, a value stream or an org chart; the output is one focus area and the process in it to work on first. I am a certified facilitator. [33A's description of the format](https://www.33a.ai/products).
@@ -91,6 +95,8 @@ I co-developed this module with Michael Brandt, 33A's founder, and I lead its te
 ### AI envisioning with AI cards
 
 This is the format I ran at Microsoft, and I still run it with a focus on the Microsoft AI stack, using my own updated card deck. It takes half a day, on site, hybrid or online. We collect your processes and the problems in them, go through the cards to see what current AI can actually do, place the cards on your workflow to turn them into concrete ideas, and rank those ideas by value and feasibility. For leadership and product teams I also run Billboard Design Thinking sessions.
+
+<p><img src="speaking-ai-envisioning.gif" alt="Animated card: AI envisioning in half a day. Four steps: collect processes and problems, go through the AI cards, place the cards on the workflow, rank the ideas by value and feasibility." width="540" height="675" loading="lazy"></p>
 
 ### Copilot courses with Process Academy
 
