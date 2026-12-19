@@ -1,25 +1,26 @@
 # Mohammed Brückner — mohammed-brueckner.com
 
-> Enterprise architect and author based in Munich. Hands-on guides on PlantUML and ArchiMate, platform economics, MLOps with Databricks, change management, and practical enterprise AI adoption.
+> Enterprise architect and author based in Munich. Writes on PlantUML and ArchiMate, platform economics, MLOps with Databricks, change management, and practical enterprise AI adoption.
 
 ## Core content
 
 - [Enterprise Architecture](https://mohammed-brueckner.com/enterprise-architecture/): connected practitioner guides on modeling, governance, AI accountability, and operating evidence
-- [Modeling AI Agents in ArchiMate 4](https://mohammed-brueckner.com/enterprise-architecture/archimate-ai-agents/): separate software behavior and assigned roles from human accountability
+- [Modeling AI Agents in ArchiMate 4](https://mohammed-brueckner.com/enterprise-architecture/archimate-ai-agents/): three statements to keep apart when an AI agent appears in a model, and what Archi 5.6 refuses
 - [TOGAF, COBIT, ITIL 4, and NIST CSF 2.0](https://mohammed-brueckner.com/enterprise-architecture/togaf-cobit-itil-nist/): trace one decision from business objective to operating evidence without an artificial framework crosswalk
 - [AI Agents in TOGAF](https://mohammed-brueckner.com/enterprise-architecture/ai-agents-togaf/): governed integration of AI agents into enterprise architecture: two-lens classification, EU AI Act and GDPR by design, six patterns, a decision tree, ADM embedding, validated in expert interviews
-- [Archify](https://mohammed-brueckner.com/archify/): validated architecture diagrams with repository evidence, including a real run and four documented failures
+- [Archify](https://mohammed-brueckner.com/archify/): architecture diagrams with repository evidence, shown on one real run
 - [House of Microsoft IQ](https://mohammed-brueckner.com/microsoft-iq/): a browser-based 3D explorer game; walk seven architectural wings covering Work IQ, Fabric IQ, Foundry IQ, Web IQ, security and governance, and Agent 365 (needs JavaScript and WebGL)
-- [PlantUML with ArchiMate: Complete Guide](https://mohammed-brueckner.com/plantuml-how-to/): the site's most-read resource — setup, export, styling, ArchiMate examples, troubleshooting
-- [PlantUML ArchiMate Templates](https://mohammed-brueckner.com/plantuml-how-to/templates/): copy-paste starting points for application, technology, business, and migration views
-- [PlantUML Troubleshooting](https://mohammed-brueckner.com/plantuml-how-to/troubleshooting/): the error catalog with fixes
-- [PlantUML skinparam and layout](https://mohammed-brueckner.com/plantuml-how-to/skinparam/): linetype ortho, the rectangle block, dpi, and why ortho is ignored without Graphviz
-- [PlantUML vs. Mermaid](https://mohammed-brueckner.com/plantuml-how-to/plantuml-vs-mermaid/): honest comparison for architecture work
-- [PlantUML C4 Diagrams](https://mohammed-brueckner.com/plantuml-how-to/c4-diagrams/): context, container, and component diagrams with the C4-PlantUML library
-- [PlantUML Anleitung (Deutsch)](https://mohammed-brueckner.com/plantuml-anleitung/): the compact German guide
+- [PlantUML with ArchiMate](https://mohammed-brueckner.com/plantuml-how-to/): a first ArchiMate diagram in eleven lines, and a misplaced flag many examples copy
+- [PlantUML ArchiMate Templates](https://mohammed-brueckner.com/plantuml-how-to/templates/): five views, the question each one answers, and two relationships Archi rejects
+- [PlantUML Troubleshooting](https://mohammed-brueckner.com/plantuml-how-to/troubleshooting/): four failures PlantUML does not report clearly, with fixes
+- [PlantUML skinparam and layout](https://mohammed-brueckner.com/plantuml-how-to/skinparam/): why linetype ortho is ignored without Graphviz, and when polyline is the better choice
+- [PlantUML vs. Mermaid](https://mohammed-brueckner.com/plantuml-how-to/plantuml-vs-mermaid/): three questions that decide it, and the same C4 view in both
+- [PlantUML C4 Diagrams](https://mohammed-brueckner.com/plantuml-how-to/c4-diagrams/): which level answers which question, and two mistakes that render without a warning
+- [PlantUML Anleitung (Deutsch)](https://mohammed-brueckner.com/plantuml-anleitung/): a first diagram, in German
+- [Diagrams That Don't Lie](https://leanpub.com/diagrams-that-dont-lie): paid book on LeanPub (133-page PDF) on PlantUML, C4 and ArchiMate as code, drift checks in the pipeline, coding agents, and Archi with jArchi. The PlantUML, Archify, jArchi and ArchiMate pages listed here are short previews of it
 - [APIOps as Code](https://mohammed-brueckner.com/apiops/): the API lifecycle from CI/CD to APIOps, documented with PlantUML
-- [Architecture as Code](https://mohammed-brueckner.com/archimate/): why diagrams deserve better than desktop drawing tools
-- [Building jArchi for Archi from Source](https://mohammed-brueckner.com/jArchi-Build/): verified build procedure
+- [Architecture as Code](https://mohammed-brueckner.com/archimate/): why drawn diagrams go stale, and what text does and does not fix
+- [Building jArchi for Archi from Source](https://mohammed-brueckner.com/jArchi-Build/): which jArchi version fits Archi 5.6, and where source builds fail
 - [From Discovery to Deployment with AI](https://mohammed-brueckner.com/how-to-ai/): enterprise AI adoption reality check
 - [Change Management / Double Trinity Pyramid](https://mohammed-brueckner.com/changemanagement/): diagnosing where adoption of a change is stuck
 - [Change Starts and Ends with People](https://leanpub.com/change-starts-and-ends-with-people): paid field guide on LeanPub with 20 tools and 8 exercises for the Double Trinity Pyramid

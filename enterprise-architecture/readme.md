@@ -61,13 +61,13 @@ That is also why I test the tools. In my [Archify run](https://mohammed-brueckne
 
 ## Model and communicate
 
-**[Architecture as Code](https://mohammed-brueckner.com/archimate/)** shows how to review a diagram change in Git before merging it.
+**[Architecture as Code](https://mohammed-brueckner.com/archimate/)** follows one diagram from correct to wrong in a single week, and says what keeping it as text would have fixed.
 
-**[PlantUML with ArchiMate](https://mohammed-brueckner.com/plantuml-how-to/)** is the practical reference: setup, export, styling, business views, Archi integration, and the errors that otherwise consume an afternoon. Keep [the templates](https://mohammed-brueckner.com/plantuml-how-to/templates/) nearby when a blank page is the obstacle.
+**[PlantUML with ArchiMate](https://mohammed-brueckner.com/plantuml-how-to/)** gets you to a first diagram in eleven lines. [The templates page](https://mohammed-brueckner.com/plantuml-how-to/templates/) shows five views and the question each one answers. The full treatment, from setup to drift checks in the pipeline, is in my book [*Diagrams That Don't Lie*](https://leanpub.com/diagrams-that-dont-lie).
 
 **[Archify](https://mohammed-brueckner.com/archify/)** addresses the next failure mode. Text in Git is still only somebody's memory. Archify asks an agent to anchor diagram nodes to source files and validates the result before rendering.
 
-**[Building jArchi from source](https://mohammed-brueckner.com/jArchi-Build/)** is the narrow, verified procedure for getting the Archi scripting plugin built when the ready-made path is not available.
+**[Building jArchi from source](https://mohammed-brueckner.com/jArchi-Build/)** covers which version of the scripting plug-in fits Archi 5.6 and where a source build usually fails.
 
 ## Govern and operate
 
@@ -79,7 +79,7 @@ That is also why I test the tools. In my [Archify run](https://mohammed-brueckne
 
 ## AI and accountability
 
-**[Modeling AI Agents in ArchiMate 4](archimate-ai-agents/)** shows why an AI component performing a task is not the same thing as that component owning the outcome. The model needs both the assignment and the accountable human or organization.
+**[Modeling AI Agents in ArchiMate 4](archimate-ai-agents/)** keeps three statements apart: what the software computes, which work it is given, and who is accountable for the result.
 
 **[AI Agents in TOGAF](ai-agents-togaf/)** is the governed path from experiment to production: two-lens classification, EU AI Act and GDPR by design, six patterns behind a governance-first decision tree, and embedding in the ADM. One animated diagram per step.
 

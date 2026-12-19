@@ -1,79 +1,31 @@
 ---
 permalink: /plantuml-how-to/plantuml-vs-mermaid/
-title: "PlantUML vs Mermaid: Which Should You Use? (2026)"
-description: "Mermaid for READMEs and inline docs, PlantUML for the architecture repository. The comparison: notation depth, ArchiMate support, layout control, scale and CI — and the three questions that decide it."
+title: "PlantUML vs Mermaid: Which Should You Use?"
+description: "Three questions decide between PlantUML and Mermaid for architecture diagrams, plus what happened when I gave both the same C4 view."
 ---
 
-# PlantUML vs. Mermaid: An Honest Comparison for Architecture Work
+# PlantUML vs. Mermaid: three questions that settle it
 
-I use both. That is the answer nobody wants, but the honest one: they overlap in the middle and differ at the edges, and architecture work lives at the edges. Here is how to choose — and when the answer is "both".
+<a id="the-decision"></a><a id="the-short-version"></a>
 
-> 📚 Already chose PlantUML? The [Complete Guide](../), [Templates](../templates/), and [Troubleshooting](../troubleshooting/) are the next stops.
+1. **Does the diagram follow ArchiMate or C4?** Use PlantUML. Mermaid has no ArchiMate.
+2. **Where does it live?** For a README that people edit in the browser, use Mermaid: GitHub and GitLab draw it without a build step. For an architecture repository with a pipeline, use PlantUML.
+3. **How big will it get?** Ten boxes work in either, and by thirty you want the layout control PlantUML gives you.
 
----
-
-## The Short Version
-
-| Dimension | PlantUML | Mermaid |
-|---|---|---|
-| Notation depth | Very deep (UML, ArchiMate, C4, ERD, BPMN-ish, dozens more) | Focused (flowcharts, sequence, class, ER, Gantt, a few more) |
-| ArchiMate support | Yes, via bundled standard library | No |
-| Layout control | Strong (direction hints, linetype, hidden constraints) | Limited (what the renderer decides, mostly) |
-| Rendering | Java + Graphviz (or Smetana) | JavaScript, in-browser |
-| Markdown embedding | Via plugins (not native on GitHub) | Native on GitHub, GitLab, Notion, many wikis |
-| Large diagrams | Built for it (local rendering, no practical cap) | Struggles (browser layout, canvas limits) |
-| Learning curve | Steeper | Gentle |
-| Styling | skinparam, themes, sprites — powerful, verbose | Themes and init directives — simpler, less control |
-| CI/CD integration | Mature (jar, -pipe, containers) | Mature (mermaid-cli, mmdc) |
+I use both, Mermaid for READMEs and PlantUML for the architecture repository.
 
 ---
 
-## Where Mermaid Genuinely Wins
+<a id="where-mermaid-genuinely-wins"></a><a id="where-plantuml-genuinely-wins"></a>
 
-**Zero-friction embedding.** Mermaid renders natively in GitHub markdown, GitLab, Notion, Obsidian, and most modern wiki tools. Write a fenced block, done. No build step, no image pipeline, no plugin hunting. For README-level diagrams — "here is how these four services talk" — that friction reduction is real value.
+## The same C4 view in both
 
-**The gentle on-ramp.** A flowchart in Mermaid is three lines and immediately readable by someone who has never seen the syntax. For documentation that *other people* must maintain, that matters more than notation purity.
+An earlier version of this page said Mermaid does not speak C4. It does, in a diagram type its documentation marks as experimental. For my book I translated a system context view line for line. The element and relationship lines came out identical to the PlantUML version and only the header changed.
 
-**Sequence diagrams for docs.** If the deliverable is "a sequence diagram inside a markdown page," Mermaid is the shortest path and looks good out of the box.
+The pictures differed. PlantUML put the view in one readable row. Mermaid drew it tall and narrow, with one arrow label running across a box, and its setting for more shapes per row did not change that render.
 
-## Where PlantUML Genuinely Wins
-
-**Serious architecture notation.** ArchiMate, C4, full UML — if your organization runs on a modeling standard, Mermaid simply does not speak it. PlantUML's ArchiMate library ships with the jar; the [complete guide](../) covers it end to end.
-
-**Scale.** Landscape views with forty elements, migration views with three plateaus, technology layers with nested groupings — PlantUML's local rendering handles these. Mermaid's in-browser layout degrades much earlier, and offers few settings to correct it.
-
-**Layout control.** PlantUML lets me set the line style (`skinparam linetype ortho`), add direction hints and hidden layout constraints. I use those controls when the placement of a dependency matters to the reader. Mermaid offers few of them.
-
-**Everything is text in a real toolchain.** Local jar, `-pipe` in CI, Kroki as an HTTP renderer, Graphviz or Smetana underneath. PlantUML slots into a documentation-as-code pipeline like a grown-up tool.
-
-## The Decision
-
-Ask three questions:
-
-1. **Does the diagram follow a standard?** ArchiMate/C4/UML → PlantUML. No standard, just boxes and arrows → either, lean Mermaid.
-2. **Where does it live?** Inside GitHub markdown that non-specialists edit → Mermaid. In a docs-as-code repo with a build pipeline → PlantUML.
-3. **How big will it get?** Ten nodes → Mermaid is fine. Fifty → PlantUML.
-
-Mature teams I work with split the work: **Mermaid for READMEs and inline docs, PlantUML for the architecture repository**.
-
-## What About the AI Angle?
-
-Both are text, so both are LLM-friendly — paste a system description, get a first-draft diagram. Mermaid's simpler grammar means fewer hallucinated constructs; PlantUML's richer grammar means the model occasionally invents relationship macros that do not exist. Either way: the review step is not optional. AI draws confidently wrong arrows just as well as correct ones.
+Both sources, the Mermaid render and a sequence diagram written in both languages are in Part III of [*Diagrams That Don't Lie*](https://leanpub.com/diagrams-that-dont-lie), on LeanPub. It ends with an exercise: six requests to an architecture team, and you choose the notation for each.
 
 ---
 
-## Further Reading
-
-- [PlantUML with ArchiMate: Complete Guide](../) — if you picked PlantUML
-- [PlantUML C4 Diagrams](../c4-diagrams/) — if C4 is your notation
-- [Architecture as Code: Why Your Diagrams Deserve Better](https://mohammed-brueckner.com/archimate/) — the case for text-based diagrams at all
-- [PlantUML ArchiMate Templates](../templates/) — starting points once you have decided
-- [PlantUML Troubleshooting](../troubleshooting/) — for when the decision fights back
-
----
-
-**About the author:** Mohammed Brückner is an enterprise architect in Munich and the author of [Platform Economies](https://platformeconomies.com) (2026). He speaks and runs workshops on architecture and platform economics — see [Speaking & Workshops](https://mohammed-brueckner.com/speaking/).
-
----
-
-**Last Updated:** November 2026
+**Related:** [Your first ArchiMate diagram in PlantUML](../) · [C4 diagrams with PlantUML](../c4-diagrams/) · [Archify](../../archify/)

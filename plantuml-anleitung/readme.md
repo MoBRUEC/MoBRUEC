@@ -1,6 +1,6 @@
 ---
-title: "PlantUML mit ArchiMate: Anleitung (2026)"
-description: "PlantUML und ArchiMate auf Deutsch: Architekturdiagramme als Code — Installation, Export, Styling, Vorlagen und die häufigsten Fehler im Überblick."
+title: "PlantUML mit ArchiMate: Erstes Diagramm"
+description: "Ein erstes ArchiMate-Diagramm mit PlantUML in elf Zeilen: installieren, rendern, Beziehungen richtig lesen. Mehr dazu in meinem Buch auf LeanPub."
 permalink: /plantuml-anleitung/
 lang: de
 alternates:
@@ -12,88 +12,52 @@ alternates:
     href: https://mohammed-brueckner.com/plantuml-how-to/
 ---
 
-# PlantUML mit ArchiMate: Die kompakte deutsche Anleitung
+# PlantUML mit ArchiMate: das erste Diagramm
 
-Eine PlantUML-Datei lässt sich zusammen mit dem Code in Git versionieren. Im Pull Request sieht das Team, welche Komponente oder Beziehung sich geändert hat. Diese Anleitung fasst auf Deutsch zusammen, wie Sie mit PlantUML und der ArchiMate-Erweiterung Unternehmensarchitektur als Code erstellen. Die ausführlichen englischen Original-Guides sind unten verlinkt.
-
----
-
-## Inhaltsverzeichnis
-
-- [Warum Diagramme als Code?](#warum-diagramme-als-code)
-- [Installation und Schnellstart](#installation-und-schnellstart)
-- [Ein erstes ArchiMate-Beispiel](#ein-erstes-archimate-beispiel)
-- [Export und Qualität](#export-und-qualität)
-- [Die häufigsten Fehler](#die-häufigsten-fehler)
-- [Vorlagen und Vertiefung](#vorlagen-und-vertiefung)
-
----
-
-## Warum Diagramme als Code?
-
-Infrastruktur steht oft schon in Terraform, APIs in OpenAPI. Architekturdiagramme liegen dagegen häufig als Binärdateien auf persönlichen Laufwerken, und eine Änderung lässt sich darin nicht nachvollziehen. Mit PlantUML entsteht das Diagramm aus Text, liegt neben dem Code im Git, und eine geänderte Beziehung erscheint im Pull Request als Zeilenänderung. Mit der ArchiMate-Erweiterung entstehen daraus standardkonforme Unternehmensarchitektur-Diagramme.
-
-## Installation und Schnellstart
-
-Der schnellste Weg ist die [VS-Code-Erweiterung „PlantUML"](https://marketplace.visualstudio.com/items?itemName=jebbs.plantuml) — Vorschau beim Tippen, ohne weitere Einrichtung. Für die Kommandozeile und CI:
-
-1. Java installieren (aktuelles JRE genügt)
-2. `plantuml.jar` von [plantuml.com/download](https://plantuml.com/download) laden
-3. Rendern: `java -jar plantuml.jar diagramm.puml`
-
-Die ArchiMate-Bibliothek ist im Jar **bereits enthalten** — kein separater Download nötig: `!include <archimate/Archimate>`. Für sehr große Diagramme oder als Online-Alternative: [Kroki.io](https://kroki.io/).
-
-## Ein erstes ArchiMate-Beispiel
+<a id="ein-erstes-archimate-beispiel"></a>Die ArchiMate-Bibliothek steckt bereits im PlantUML-Jar. Diese elf Zeilen ergeben ein vollständiges Diagramm:
 
 ```plantuml
-@startuml
+@startuml bestellung
 !include <archimate/Archimate>
-left to right direction
-!theme plain
-!global $ARCH_SPECIAL_SHAPES = %true()
-skinparam linetype ortho
+title Brezn & Bytes: wer nimmt die Bestellung an?
 
-title Beispiel: Bestellplattform (ArchiMate)
+Business_Actor(customer, "Kunde")
+Application_Component(shopWeb, "Shop Web")
+Application_Component(orderService, "Order Service")
 
-Business_Actor(kunde, "Kunde")
-Application_Component(portal, "Bestellportal")
-Application_Service(api, "Bestell-API")
-Technology_Node(server, "Anwendungsserver")
-
-Rel_Serving(portal, kunde, "Bedient")
-Rel_Realization(portal, api, "Realisiert")
-Rel_Assignment(server, portal, "Führt aus")
-
+Rel_Serving(shopWeb, customer, "bestellt online")
+Rel_Flow(shopWeb, orderService, "neue Bestellung")
 @enduml
 ```
 
-Drei Dinge machen dieses Grundgerüst stabil: `!theme plain` (kein Theme überschreibt die ArchiMate-Formen), `$ARCH_SPECIAL_SHAPES = %true()` (echte ArchiMate-Symbole statt generischer Kästen) und `skinparam linetype ortho` (rechtwinklige Linien statt „Spaghetti-Layout").
+<a id="installation-und-schnellstart"></a><a id="export-und-qualität"></a>Sie brauchen dafür Java, Graphviz und das Jar von [plantuml.com/download](https://plantuml.com/download). Gerendert wird so:
 
-## Export und Qualität
+```bash
+java -jar plantuml.jar -tsvg bestellung.puml
+```
 
-- **PNG für Dokumente:** `skinparam dpi 300` vor dem Rendern — sonst wirken die Diagramme in Präsentationen unscharf.
-- **SVG für Skalierung:** `java -jar plantuml.jar -tsvg diagramm.puml` — Vektorgrafik, beliebig zoombar.
-- **CI-Integration:** `plantuml -pipe` im Build-Job — veraltete Diagramme werden so zum Build-Fehler statt zur peinlichen Entdeckung im Steering Board.
-
-## Die häufigsten Fehler
-
-1. **`!include <archimate/Archimate>` schlägt fehl** → PlantUML ist veraltet. Neues Jar laden, fertig. Es gibt keinen separaten Bibliotheks-Download.
-2. **„Diagram too large" auf dem Online-Server** → lokal rendern oder Kroki nutzen. Oder das Diagramm teilen: eine Sicht pro Fragestellung.
-3. **Layout kreuzt sich** → `left to right direction` und `skinparam linetype ortho`. Richtungshinweise wie `Rel_Flow_Right(a, b, "label")` sparsam einsetzen.
-4. **Falsche Beziehungsrichtung** → Serving zeigt vom Anbieter zum Nutzer, Access vom zugreifenden Verhalten zum Datenobjekt. Rückwärts gezeichnete Pfeile sind das Erste, was ein ArchiMate-geschulter Reviewer bemerkt.
-5. **skinparam ohne Wirkung** → Reihenfolge prüfen: eigene `skinparam`-Zeilen gehören **hinter** Includes und Themes.
-
-Die vollständige Fehlersammlung (englisch): [PlantUML Troubleshooting](https://mohammed-brueckner.com/plantuml-how-to/troubleshooting/).
-
-## Vorlagen und Vertiefung
-
-- **[Komplette englische Anleitung](https://mohammed-brueckner.com/plantuml-how-to/)** — Installation, Export, Styling, Business Views, Praxisfall
-- **[Vorlagen zum Kopieren](https://mohammed-brueckner.com/plantuml-how-to/templates/)** — Application Landscape, Technologie-Schicht, Business View, Migrations-Sicht
-- **[C4-Diagramme mit PlantUML](https://mohammed-brueckner.com/plantuml-how-to/c4-diagrams/)** — die Alternative für Entwickler-Teams
-- **[PlantUML vs. Mermaid](https://mohammed-brueckner.com/plantuml-how-to/plantuml-vs-mermaid/)** — ein ehrlicher Vergleich
-- **[jArchi für Archi aus dem Quellcode bauen](https://mohammed-brueckner.com/jArchi-Build/)** — Scripting direkt in Archi
-- **[Architecture as Code (englisch)](https://mohammed-brueckner.com/archimate/)** — warum Zeichentools verloren haben
+SVG bleibt in Präsentationen scharf und wird nicht abgeschnitten. PNG endet bei 4096 Pixeln pro Seite, ohne Warnung.
 
 ---
 
-**Zuletzt aktualisiert:** August 2026
+<a id="die-häufigsten-fehler"></a>
+
+## Drei Fehler, die PlantUML nicht meldet
+
+- **Serving verkehrt herum.** Der Pfeil zeigt vom Anbieter zum Nutzer. `Rel_Serving(shopWeb, customer)` heißt: Shop Web bedient den Kunden.
+- **`linetype ortho` ohne Graphviz.** PlantUML ignoriert die Zeile und zeichnet Kurven.
+- **`$ARCH_SPECIAL_SHAPES` nach dem Include.** So stand es früher auch auf dieser Seite. Die Einstellung wirkt nur, wenn sie vor `!include` steht.
+
+---
+
+<a id="warum-diagramme-als-code"></a><a id="vorlagen-und-vertiefung"></a>
+
+## Das Buch dazu
+
+In [*Diagrams That Don't Lie*](https://leanpub.com/diagrams-that-dont-lie) übernimmt eine Münchner Bäckereikette einen Fahrradkurier und muss klären, was ihr jetzt eigentlich gehört. Das Buch zeigt an diesem Fall unter anderem fünf ArchiMate-Vorlagen und eine Container-Sicht, die direkt aus der Compose-Datei entsteht.
+
+Es ist auf Englisch geschrieben, umfasst 133 Seiten und erscheint als PDF [auf LeanPub](https://leanpub.com/diagrams-that-dont-lie). Teil I steht vollständig in der [kostenlosen Leseprobe](https://leanpub.com/diagrams-that-dont-lie/sample.pdf).
+
+---
+
+**Kurz beantwortet (englisch):** [Vorlagen](../plantuml-how-to/templates/) · [Fehlersuche](../plantuml-how-to/troubleshooting/) · [linetype ortho](../plantuml-how-to/skinparam/) · [C4](../plantuml-how-to/c4-diagrams/) · [PlantUML oder Mermaid](../plantuml-how-to/plantuml-vs-mermaid/) · [jArchi](../jArchi-Build/)

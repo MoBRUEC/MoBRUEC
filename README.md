@@ -2,7 +2,7 @@
 
 I'm Mohammed Brückner, an enterprise architect in Munich. I write about the diagrams teams maintain, the platforms they depend on and the decisions behind AI investment.
 
-Two ways in: if you draw architecture diagrams, start with the [PlantUML guide](https://mohammed-brueckner.com/plantuml-how-to/). If you fund AI pilots, run them through [the Threshold Test](https://mohammed-brueckner.com/threshold-test/).
+Two ways in: if you draw architecture diagrams, start with [PlantUML](https://mohammed-brueckner.com/plantuml-how-to/). If you fund AI pilots, run them through [the Threshold Test](https://mohammed-brueckner.com/threshold-test/).
 
 ## Out Now
 
@@ -16,9 +16,9 @@ Just published: **[The Threshold Test](https://mohammed-brueckner.com/threshold-
 
 The pages below draw the most readers on this site. If you work with architecture diagrams, start here:
 
-- **[PlantUML with ArchiMate: Complete Guide](https://mohammed-brueckner.com/plantuml-how-to/)** — the most-read page on this site: local setup, export, styling, business domain views, and full ArchiMate examples.
-- **[Architecture as Code: Why Your Diagrams Deserve Better](https://mohammed-brueckner.com/archimate/)** — why manual drawing tools fail modern engineering, and what replaces them.
-- **[Building jArchi 1.11.0 for Archi 5.6 from Source](https://mohammed-brueckner.com/jArchi-Build/)** — a verified, repeatable build procedure with all eight traps documented.
+- **[PlantUML with ArchiMate](https://mohammed-brueckner.com/plantuml-how-to/)** — the most-read page on this site: a first ArchiMate diagram in eleven lines. The long version is my book [*Diagrams That Don't Lie*](https://leanpub.com/diagrams-that-dont-lie), on LeanPub.
+- **[Architecture as Code](https://mohammed-brueckner.com/archimate/)** — how a correct diagram went wrong between a Friday and a Thursday.
+- **[Building jArchi 1.11.0 for Archi 5.6 from Source](https://mohammed-brueckner.com/jArchi-Build/)** — which version fits, and where source builds usually fail.
 - **[Databricks Architecture Overview](https://mohammed-brueckner.com/databricks/)** — the lakehouse building blocks, visually explained (with a cost calculator).
 - **[Databricks Free Edition Tutorial](https://mohammed-brueckner.com/databricks/free-edition-tutorial/)** — raw CSV to pipelines, dashboards, a Genie agent you can test and a live app, previewed lab by lab. The full workbook, [*From CSV to Data Product with Databricks*](https://leanpub.com/from-csv-to-data-product-with-databricks), is on LeanPub.
 - **[Change Management never really changes... Now wait.](https://mohammed-brueckner.com/changemanagement/)** — the Double Trinity Pyramid, for working out where adoption of a change is getting stuck, and the [field guide](https://leanpub.com/change-starts-and-ends-with-people) with its tools.
@@ -28,7 +28,7 @@ The pages below draw the most readers on this site. If you work with architectur
 Architecture only earns its keep when it survives delivery. My EA guides connect strategy to models, governance, and operating evidence. That includes an [Archify diagram](https://mohammed-brueckner.com/archify/) whose boxes link back to repository files rather than an agent's imagination.
 
 - **[Enterprise Architecture](https://mohammed-brueckner.com/enterprise-architecture/)** — start here for the connected guides.
-- **[Modeling AI Agents in ArchiMate 4](https://mohammed-brueckner.com/enterprise-architecture/archimate-ai-agents/)** — separate task execution from human accountability.
+- **[Modeling AI Agents in ArchiMate 4](https://mohammed-brueckner.com/enterprise-architecture/archimate-ai-agents/)** — three sentences to keep apart, and what Archi 5.6 refuses.
 - **[TOGAF, COBIT, ITIL 4, and NIST CSF 2.0](https://mohammed-brueckner.com/enterprise-architecture/togaf-cobit-itil-nist/)** — a practical traceability method, not another framework beauty contest.
 - **[AI Agents in TOGAF](https://mohammed-brueckner.com/enterprise-architecture/ai-agents-togaf/)** — a governed path from AI experiment to production, in nine animated steps.
 

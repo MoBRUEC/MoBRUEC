@@ -1,265 +1,36 @@
 ---
 permalink: /plantuml-how-to/templates/
-title: "PlantUML ArchiMate Templates to Copy (2026)"
-description: "Ready-made PlantUML ArchiMate templates: application landscape, technology layer, business view, migration view and system architecture diagrams. Copy, paste, adapt."
+title: "PlantUML ArchiMate Templates: Five Views"
+description: "Five ArchiMate views in PlantUML, the question each one answers, and two modelling mistakes Archi rejects. Full templates are in my book on LeanPub."
 ---
 
-# PlantUML ArchiMate Templates: Copy-Paste Starting Points
+# PlantUML ArchiMate templates: five views, five questions
 
-Five templates covering the views I build most often. Every one renders with a current PlantUML out of the box — the ArchiMate standard library is bundled, no downloads needed. Adapt the element names, delete what you do not need, and keep the skeleton.
+<a id="template-1-application-landscape"></a>This is an application landscape for a bakery chain that has just bought a delivery start-up. It has one grouping per company, because after an acquisition the steering committee asks "who owns this?" first.
 
-> 📚 New here? Start with the [PlantUML with ArchiMate Complete Guide](https://mohammed-brueckner.com/plantuml-how-to/) — setup, export, styling, and full annotated examples.
+![ArchiMate application landscape of Brezn & Bytes and KurierKatze, with services between the applications and their users](/assets/diagrams-that-dont-lie/application-landscape.png)
 
----
+It is the first of five templates in my book [*Diagrams That Don't Lie*](https://leanpub.com/diagrams-that-dont-lie):
 
-## Table of Contents
-
-- [Template 1: Application Landscape](#template-1-application-landscape)
-- [Template 2: Technology Layer](#template-2-technology-layer)
-- [Template 3: Business View](#template-3-business-view)
-- [Template 4: Migration View (Current → Target)](#template-4-migration-view-current--target)
-- [Template 5: System Architecture Diagram](#template-5-system-architecture-diagram)
-- [Usage Notes](#usage-notes)
-
----
-
-## Template 1: Application Landscape
-
-The classic "what applications do we have and who uses them" view. Application components, their services, and the business actors they serve.
-
-```plantuml
-@startuml
-!include <archimate/Archimate>
-left to right direction
-!theme plain
-!global $ARCH_SPECIAL_SHAPES = %true()
-skinparam linetype ortho
-
-title Application Landscape — Template
-
-Business_Actor(customer, "Customer")
-Business_Actor(agent, "Service Agent")
-
-Grouping(core, "Core Applications") {
-  Application_Component(portal, "Customer Portal")
-  Application_Component(crm, "CRM Suite")
-  Application_Component(billing, "Billing Engine")
-}
-
-Application_Service(portalApi, "Portal API")
-Application_Service(crmSvc, "Customer Data Service")
-Application_Service(billingSvc, "Invoicing Service")
-
-Rel_Serving(portalApi, portal, "Serves")
-Rel_Realization(portal, portalApi, "Realizes")
-Rel_Realization(crm, crmSvc, "Realizes")
-Rel_Realization(billing, billingSvc, "Realizes")
-
-Rel_Serving(portal, customer, "Serves")
-Rel_Serving(crm, agent, "Serves")
-Rel_Flow(crm, billing, "Customer Billing Data")
-
-@enduml
-```
+| Template | Question it answers | Reader |
+|---|---|---|
+| Application landscape | Which applications do we run, who uses them, where does an order go? | CTO, steering committee |
+| <a id="template-2-technology-layer"></a>Technology layer | What runs where, and how is it connected? | Operations, security, audit |
+| <a id="template-3-business-view"></a>Business view | Who does what, in which order, for which capability? | Business managers |
+| <a id="template-4-migration-view-current--target"></a>Migration view | What changes, in which order, and what does each step deliver? | Steering committee |
+| <a id="template-5-system-architecture-diagram"></a>One component, top to bottom | How does this service connect the business process to the machine it runs on? | New developers, auditors |
 
 ---
 
-## Template 2: Technology Layer
+## If you copied the earlier templates from this page
 
-Infrastructure reality: nodes, system software, networks. The view that reveals end-of-life databases.
+Two relationships in them render in PlantUML and are refused by Archi, which checks every relationship against the ArchiMate specification:
 
-```plantuml
-@startuml
-!include <archimate/Archimate>
-left to right direction
-!theme plain
-!global $ARCH_SPECIAL_SHAPES = %true()
-skinparam linetype ortho
+- **Application component to node.** The old migration and system views assigned components directly to a server or cluster. Use the artifact in between: the container image realizes the component, and the node is assigned to the image.
+- **Capability to process.** The old business view aggregated processes under a capability. In ArchiMate the process realizes the capability.
 
-title Technology Layer — Template
-
-Grouping(dc, "Data Center / Cloud Region") {
-  Technology_Node(appServer, "Application Server")
-  Technology_Node(dbServer, "Database Server")
-  Technology_SystemSoftware(jvm, "JVM Runtime")
-  Technology_SystemSoftware(rdbms, "PostgreSQL")
-  Technology_Artifact(appJar, "application.jar")
-  Technology_Artifact(schema, "DB Schema")
-}
-
-Technology_CommunicationNetwork(lan, "Internal Network")
-Technology_CommunicationNetwork(internet, "Internet")
-Technology_Device(userDevice, "User Device")
-
-Rel_Assignment(appServer, jvm, "Runs")
-Rel_Assignment(dbServer, rdbms, "Runs")
-Rel_Realization(appJar, jvm, "Runs on")
-Rel_Realization(schema, rdbms, "Hosted by")
-Rel_Flow(appServer, dbServer, "JDBC")
-Rel_Association(appServer, lan, "Connected")
-Rel_Flow(userDevice, internet, "HTTPS")
-Rel_Flow(internet, appServer, "Exposes")
-
-@enduml
-```
+The five templates in the book were loaded into Archi 5.6 as well as rendered in PlantUML. Each comes with its full source, the rendered view and notes on adapting it to your own landscape. [Get them on LeanPub](https://leanpub.com/diagrams-that-dont-lie).
 
 ---
 
-## Template 3: Business View
-
-The slide leadership reads: capabilities, processes, and the roles that own them.
-
-```plantuml
-@startuml
-!include <archimate/Archimate>
-left to right direction
-!theme plain
-!global $ARCH_SPECIAL_SHAPES = %true()
-skinparam linetype ortho
-
-title Business View — Template
-
-Strategy_Capability(sales, "Sales")
-Strategy_Capability(fulfillment, "Fulfillment")
-
-Business_Role(accountMgr, "Account Manager")
-Business_Role(warehouse, "Warehouse Operator")
-
-Business_Process(quoteToCash, "Quote-to-Cash")
-Business_Process(orderHandling, "Order Handling")
-Business_Process(shipping, "Shipping")
-
-Business_Object(order, "Customer Order")
-Business_Object(invoice, "Invoice")
-
-Rel_Assignment(accountMgr, quoteToCash, "Performs")
-Rel_Assignment(warehouse, shipping, "Performs")
-Rel_Triggering(quoteToCash, orderHandling, "Triggers")
-Rel_Triggering(orderHandling, shipping, "Triggers")
-Rel_Access(orderHandling, order, "Reads/Writes")
-Rel_Access(quoteToCash, invoice, "Creates")
-Rel_Aggregation(sales, quoteToCash, "Contains")
-Rel_Aggregation(fulfillment, shipping, "Contains")
-
-@enduml
-```
-
----
-
-## Template 4: Migration View (Current → Target)
-
-One view per migration wave. Triggering and Flow relationships between plateaus make the program plan visible.
-
-```plantuml
-@startuml
-!include <archimate/Archimate>
-left to right direction
-!theme plain
-!global $ARCH_SPECIAL_SHAPES = %true()
-skinparam linetype ortho
-
-title Migration View — Template
-
-Grouping(plateauNow, "Current State") {
-  Application_Component(legacyApp, "Legacy Monolith")
-  Technology_Node(onPrem, "On-Prem Server")
-}
-
-Grouping(plateauWave1, "Wave 1 — Rehost") {
-  Application_Component(liftedApp, "Monolith on VM")
-  Technology_Node(cloudVm, "Cloud VM")
-}
-
-Grouping(plateauTarget, "Target State") {
-  Application_Component(serviceA, "Service A")
-  Application_Component(serviceB, "Service B")
-  Technology_Node(k8s, "Kubernetes Cluster")
-}
-
-Rel_Assignment(legacyApp, onPrem, "Runs on")
-Rel_Assignment(liftedApp, cloudVm, "Runs on")
-Rel_Assignment(serviceA, k8s, "Runs on")
-Rel_Assignment(serviceB, k8s, "Runs on")
-
-Rel_Triggering(legacyApp, liftedApp, "Wave 1: Lift & Shift")
-Rel_Triggering(liftedApp, serviceA, "Wave 2: Decompose")
-Rel_Triggering(liftedApp, serviceB, "Wave 2: Decompose")
-Rel_Flow(serviceA, serviceB, "Events")
-
-@enduml
-```
-
----
-
-## Template 5: System Architecture Diagram
-
-For the "plantuml system architecture diagram" searches: a single-system view showing how one application decomposes across layers — business context, application internals, and the technology it runs on.
-
-```plantuml
-@startuml
-!include <archimate/Archimate>
-left to right direction
-!theme plain
-!global $ARCH_SPECIAL_SHAPES = %true()
-skinparam linetype ortho
-
-title System Architecture — Template
-
-Business_Actor(user, "End User")
-Business_Process(coreProcess, "Core Business Process")
-
-Grouping(appLayer, "Application Layer") {
-  Application_Component(frontend, "Web Frontend")
-  Application_Component(backend, "API Backend")
-  Application_Component(worker, "Background Worker")
-  Application_DataObject(store, "Application Data")
-}
-
-Application_Service(api, "Public API")
-
-Grouping(techLayer, "Technology Layer") {
-  Technology_Node(container, "Container Host")
-  Technology_Node(database, "Database Node")
-  Technology_SystemSoftware(engine, "Container Runtime")
-}
-
-Rel_Serving(frontend, user, "Serves")
-Rel_Serving(api, coreProcess, "Supports")
-Rel_Realization(backend, api, "Realizes")
-Rel_Flow(frontend, backend, "REST/JSON")
-Rel_Flow(backend, worker, "Jobs")
-Rel_Access(worker, store, "Reads/Writes")
-
-Rel_Assignment(frontend, container, "Deployed on")
-Rel_Assignment(backend, container, "Deployed on")
-Rel_Assignment(worker, container, "Deployed on")
-Rel_Assignment(container, engine, "Runs")
-Rel_Flow(container, database, "SQL")
-
-@enduml
-```
-
----
-
-## Usage Notes
-
-**Render after replacing the names.** Replace my element names with yours and render straight away, before you refine anything.
-
-**One view, one question.** If a view must show both who uses an application and where it runs, start with the application and technology templates separately.
-
-**Keep the header block identical everywhere.** The `!theme plain` + `$ARCH_SPECIAL_SHAPES` + `linetype ortho` combination is the baseline that survives PlantUML updates. Style per-view below it, never inside the includes.
-
-**Direction variants fix crossed lines.** Every relationship macro accepts `_Up`, `_Down`, `_Left`, `_Right` suffixes (e.g. `Rel_Flow_Right(a, b, "label")`). Use them when the automatic layout crosses lines — but if you need more than three or four, the diagram wants to be two diagrams.
-
----
-
-## Further Reading
-
-- [PlantUML with ArchiMate: Complete Guide](https://mohammed-brueckner.com/plantuml-how-to/) — the full guide these templates come from
-- [PlantUML Troubleshooting](../troubleshooting/) — when a template refuses to render
-- [PlantUML vs. Mermaid](../plantuml-vs-mermaid/) — if you are still choosing your tool
-- [Architecture as Code: Why Your Diagrams Deserve Better](https://mohammed-brueckner.com/archimate/) — the case for all of this
-
----
-
-**Last Updated:** August 2026
+**Related:** [Your first ArchiMate diagram](../) · [Troubleshooting](../troubleshooting/) · [Architecture as Code](../../archimate/)

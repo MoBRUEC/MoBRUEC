@@ -10,7 +10,7 @@ CI/CD automated how we ship code. APIOps automates how we ship APIs — the desi
 
 The APIOps cycle also drives Part Four of my book [Platform Economies](https://platformeconomies.com), where the lifecycle becomes part of the operating model.
 
-> 📚 Diagrams on this page are PlantUML. New to it? [PlantUML with ArchiMate: Complete Guide](https://mohammed-brueckner.com/plantuml-how-to/) · [C4 diagrams with PlantUML](https://mohammed-brueckner.com/plantuml-how-to/c4-diagrams/)
+> 📚 Diagrams on this page are PlantUML. New to it? [Your first PlantUML diagram](https://mohammed-brueckner.com/plantuml-how-to/) · [C4 diagrams with PlantUML](https://mohammed-brueckner.com/plantuml-how-to/c4-diagrams/)
 
 ---
 
@@ -133,7 +133,7 @@ If you want the diagnostic version of this: the [Platform Compression Scorecard]
 - **[Platform Economies — the book](https://mohammed-brueckner.com/platform-economies/)** — Part Four covers the APIOps cycle, maturity measurement, and where agentic AI fits the pipeline
 - [Enterprise Architecture](https://mohammed-brueckner.com/enterprise-architecture/) — connect API decisions to models, governance, and operating evidence
 - [TOGAF, COBIT, ITIL 4, and NIST CSF 2.0](https://mohammed-brueckner.com/enterprise-architecture/togaf-cobit-itil-nist/) — a practical traceability method for decisions that cross organizational boundaries
-- [PlantUML with ArchiMate: Complete Guide](https://mohammed-brueckner.com/plantuml-how-to/) — model the architecture around your APIs
+- [PlantUML with ArchiMate](https://mohammed-brueckner.com/plantuml-how-to/) — a first diagram of the architecture around your APIs
 - [PlantUML C4 Diagrams](https://mohammed-brueckner.com/plantuml-how-to/c4-diagrams/) — the notation used for the toolchain diagram
 - [Internal Developer Platforms: From Tools to Products](https://mohammed-brueckner.com/developer-platforms/) — the product mindset applied to platforms
 - [Architecture as Code](https://mohammed-brueckner.com/archimate/) — why all of this belongs in Git
