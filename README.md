@@ -16,7 +16,7 @@ Just published: **[The Threshold Test](https://mohammed-brueckner.com/threshold-
 
 The pages below draw the most readers on this site. If you work with architecture diagrams, start here:
 
-- **[PlantUML with ArchiMate](https://mohammed-brueckner.com/plantuml-how-to/)** — the most-read page on this site: a first ArchiMate diagram in eleven lines. The long version is my book [*Diagrams That Don't Lie*](https://leanpub.com/diagrams-that-dont-lie), on LeanPub.
+- **[PlantUML with ArchiMate](https://mohammed-brueckner.com/plantuml-how-to/)** — the most-read page on this site: setup, an architecture diagram to copy and all 11 ArchiMate relationships. The long version is my book [*Diagrams That Don't Lie*](https://leanpub.com/diagrams-that-dont-lie), on LeanPub.
 - **[Architecture as Code](https://mohammed-brueckner.com/archimate/)** — how a correct diagram went wrong between a Friday and a Thursday.
 - **[Building jArchi 1.11.0 for Archi 5.6 from Source](https://mohammed-brueckner.com/jArchi-Build/)** — which version fits, and where source builds usually fail.
 - **[Databricks Architecture Overview](https://mohammed-brueckner.com/databricks/)** — the lakehouse building blocks, visually explained (with a cost calculator).

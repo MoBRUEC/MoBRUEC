@@ -1,7 +1,7 @@
 ---
 permalink: /plantuml-how-to/skinparam/
 title: "PlantUML skinparam linetype ortho Not Working"
-description: "skinparam linetype ortho needs Graphviz. Without it PlantUML ignores the line and draws curves. How to check, and why polyline is often the better choice."
+description: "Why skinparam linetype ortho does nothing without Graphviz, when polyline is better, and how to set rectangle colours, dpi and font size."
 ---
 
 <script type="application/ld+json">
@@ -9,7 +9,7 @@ description: "skinparam linetype ortho needs Graphviz. Without it PlantUML ignor
   "@context": "https://schema.org",
   "@type": "TechArticle",
   "headline": "PlantUML skinparam linetype ortho: why the lines still curve",
-  "description": "skinparam linetype ortho needs Graphviz. Without it PlantUML ignores the line and draws curves. How to check, and why polyline is often the better choice.",
+  "description": "Why skinparam linetype ortho does nothing without Graphviz, when polyline is better, and how to set rectangle colours, dpi and font size.",
   "url": "https://mohammed-brueckner.com/plantuml-how-to/skinparam/",
   "inLanguage": "en",
   "proficiencyLevel": "Intermediate",
@@ -58,11 +58,42 @@ This is one source file rendered three ways. With ortho and Graphviz you get rig
 
 ---
 
-<a id="the-skinparam-rectangle-block"></a><a id="dpi-scale-and-font-size"></a><a id="skinparam-is-legacy-the-style-block"></a><a id="layout-debugging-checklist"></a>
+<a id="the-skinparam-rectangle-block"></a>
+
+## The skinparam rectangle block
+
+```plantuml
+@startuml
+skinparam rectangle {
+  BackgroundColor #FFE66D
+  BorderColor #FF6B6B
+  BorderThickness 2
+}
+rectangle "Order Service" as O
+rectangle "Payment Service" as P
+O --> P
+@enduml
+```
+
+Inside the braces, drop the prefix. `rectangleBackgroundColor` belongs on a line of its own outside the block; inside it, PlantUML ignores it without a message. The same form works for `class`, `component`, `node` and `database`.
+
+---
+
+<a id="dpi-scale-and-font-size"></a>
+
+## dpi and font size
+
+`skinparam dpi 300` makes a PNG about three times as wide and as high, for print or slides. If the target accepts SVG, export with `-tsvg` and you can skip the setting.
+
+`skinparam defaultFontSize 18` sets the size for the whole diagram. A specific setting such as `skinparam titleFontSize 24` overrides it for one kind of text.
+
+---
+
+<a id="skinparam-is-legacy-the-style-block"></a><a id="layout-debugging-checklist"></a>
 
 ## Styling ArchiMate elements
 
-The picture comes from [*Diagrams That Don't Lie*](https://leanpub.com/diagrams-that-dont-lie), my book on LeanPub about keeping architecture diagrams true. Its styling chapter tests each way of changing an ArchiMate element's colour by reading the fill out of the rendered SVG. Most of the `<style>` and `skinparam` recipes have no effect, because the library sets the colour on the element itself. The book shows the ones that work, along with the layout fixes in the order I try them.
+The three renders above come from [*Diagrams That Don't Lie*](https://leanpub.com/diagrams-that-dont-lie), my book on LeanPub about keeping architecture diagrams true. Its styling chapter tests each way of changing an ArchiMate element's colour by reading the fill out of the rendered SVG. Most of the `<style>` and `skinparam` recipes have no effect, because the library sets the colour on the element itself. The book shows the ones that work, along with the layout fixes in the order I try them.
 
 ---
 

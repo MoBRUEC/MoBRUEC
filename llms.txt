@@ -10,10 +10,10 @@
 - [AI Agents in TOGAF](https://mohammed-brueckner.com/enterprise-architecture/ai-agents-togaf/): governed integration of AI agents into enterprise architecture: two-lens classification, EU AI Act and GDPR by design, six patterns, a decision tree, ADM embedding, validated in expert interviews
 - [Archify](https://mohammed-brueckner.com/archify/): architecture diagrams with repository evidence, shown on one real run
 - [House of Microsoft IQ](https://mohammed-brueckner.com/microsoft-iq/): a browser-based 3D explorer game; walk seven architectural wings covering Work IQ, Fabric IQ, Foundry IQ, Web IQ, security and governance, and Agent 365 (needs JavaScript and WebGL)
-- [PlantUML with ArchiMate](https://mohammed-brueckner.com/plantuml-how-to/): a first ArchiMate diagram in eleven lines, and a misplaced flag many examples copy
-- [PlantUML ArchiMate Templates](https://mohammed-brueckner.com/plantuml-how-to/templates/): five views, the question each one answers, and two relationships Archi rejects
+- [PlantUML with ArchiMate](https://mohammed-brueckner.com/plantuml-how-to/): setup, an architecture diagram to copy, all 11 relationships, and getting PlantUML into Archi or Sparx Enterprise Architect
+- [PlantUML ArchiMate Templates](https://mohammed-brueckner.com/plantuml-how-to/templates/): a system architecture diagram to copy, five views with the question each one answers, and two relationships Archi rejects
 - [PlantUML Troubleshooting](https://mohammed-brueckner.com/plantuml-how-to/troubleshooting/): four failures PlantUML does not report clearly, with fixes
-- [PlantUML skinparam and layout](https://mohammed-brueckner.com/plantuml-how-to/skinparam/): why linetype ortho is ignored without Graphviz, and when polyline is the better choice
+- [PlantUML skinparam and layout](https://mohammed-brueckner.com/plantuml-how-to/skinparam/): why linetype ortho is ignored without Graphviz, when polyline is the better choice, and rectangle colours, dpi and font size
 - [PlantUML vs. Mermaid](https://mohammed-brueckner.com/plantuml-how-to/plantuml-vs-mermaid/): three questions that decide it, and the same C4 view in both
 - [PlantUML C4 Diagrams](https://mohammed-brueckner.com/plantuml-how-to/c4-diagrams/): which level answers which question, and two mistakes that render without a warning
 - [PlantUML Anleitung (Deutsch)](https://mohammed-brueckner.com/plantuml-anleitung/): a first diagram, in German

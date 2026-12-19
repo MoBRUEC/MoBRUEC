@@ -63,7 +63,7 @@ That is also why I test the tools. In my [Archify run](https://mohammed-brueckne
 
 **[Architecture as Code](https://mohammed-brueckner.com/archimate/)** follows one diagram from correct to wrong in a single week, and says what keeping it as text would have fixed.
 
-**[PlantUML with ArchiMate](https://mohammed-brueckner.com/plantuml-how-to/)** gets you to a first diagram in eleven lines. [The templates page](https://mohammed-brueckner.com/plantuml-how-to/templates/) shows five views and the question each one answers. The full treatment, from setup to drift checks in the pipeline, is in my book [*Diagrams That Don't Lie*](https://leanpub.com/diagrams-that-dont-lie).
+**[PlantUML with ArchiMate](https://mohammed-brueckner.com/plantuml-how-to/)** has the setup, an architecture diagram to copy and the 11 relationships. [The templates page](https://mohammed-brueckner.com/plantuml-how-to/templates/) adds a system architecture diagram and the question each of five views answers. The full treatment, from setup to drift checks in the pipeline, is in my book [*Diagrams That Don't Lie*](https://leanpub.com/diagrams-that-dont-lie).
 
 **[Archify](https://mohammed-brueckner.com/archify/)** addresses the next failure mode. Text in Git is still only somebody's memory. Archify asks an agent to anchor diagram nodes to source files and validates the result before rendering.
 
