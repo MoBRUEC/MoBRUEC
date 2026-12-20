@@ -55,6 +55,7 @@ I am based in **Munich** and work in **English and German**.
 
 ## Selected talks and appearances
 
+- **Leanpub Launch**, December 2026. Len from Leanpub and I talk for seven minutes about my Databricks workbook and what happens when departments define "active customer" differently. [Watch it on the tutorial page](https://mohammed-brueckner.com/databricks/free-edition-tutorial/#seven-minutes-with-len-from-leanpub).
 - **AI in Product IT Community Workshop**, Munich, May 2026. I opened the panel discussion on practical AI adoption in product and platform teams, in front of over 50 practitioners. The discussion was among practitioners, without vendor pitches, and covered hallucinations, ego-driven adoption and the people problems that decide whether AI succeeds. Materials and slides: [mohammed-brueckner.com/aicommunity](https://mohammed-brueckner.com/aicommunity/).
 - **TDWI** — conference talks on data architecture and strategy.
 - **Heise Digital** — conference talks for the German tech audience.

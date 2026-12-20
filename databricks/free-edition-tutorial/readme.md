@@ -13,6 +13,49 @@ The field team recorded 344 penguin observations over three seasons. How many ha
 
 ![Scatterplot of flipper length (mm) against bill length (mm) for Adelie, Chinstrap and Gentoo penguins](palmer-penguins-scatterplot.png)
 
+## Seven minutes with Len from Leanpub
+
+Len from Leanpub recorded this launch video for the workbook with me. We start with the two missing weights and get to why numbers in management reports don't add up, and to departments that each define "active customer" their own way.
+
+<div id="launch-video" style="position:relative;aspect-ratio:16/9;max-width:960px;background:#000;">
+  <a href="https://youtu.be/D-LTb_pRhyM" data-launch-start="0" style="display:block;height:100%;">
+    <img src="leanpub-launch-video.jpg" width="960" height="540" alt="Play the Leanpub launch video: Len and Mohammed Brückner on either side of the cover of From CSV to Data Product with Databricks" style="display:block;width:100%;height:100%;object-fit:cover;">
+    <span aria-hidden="true" style="position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);padding:.6em 1.1em;border-radius:.4em;background:#c00;color:#fff;font-weight:bold;">&#9654; Play (6:56)</span>
+  </a>
+</div>
+
+<p><small>Pressing play loads the video from YouTube, which then receives your IP address and may store data in your browser. <a href="https://mohammed-brueckner.com/#datenschutz">Datenschutz</a></small></p>
+
+<ul>
+  <li><a href="https://youtu.be/D-LTb_pRhyM?t=91" data-launch-start="91">1:31</a> How do you know the answer you got is the right one?</li>
+  <li><a href="https://youtu.be/D-LTb_pRhyM?t=187" data-launch-start="187">3:07</a> Len's investment banking days, and the Excel errors you answer for even under time pressure</li>
+  <li><a href="https://youtu.be/D-LTb_pRhyM?t=282" data-launch-start="282">4:42</a> Why penguins, and doing the labs by hand or with Genie</li>
+  <li><a href="https://youtu.be/D-LTb_pRhyM?t=374" data-launch-start="374">6:14</a> The mathematician who modelled how penguin eggs hatch at the zoo</li>
+</ul>
+
+Thank you, Len, for the conversation and for the zoo story. Leanpub records these launches with other authors too; you can watch them and subscribe on [Leanpub's YouTube channel](https://www.youtube.com/@leanpub). The workbook itself is [on LeanPub](https://leanpub.com/from-csv-to-data-product-with-databricks).
+
+<script>
+(function () {
+  var box = document.getElementById("launch-video");
+  document.querySelectorAll("a[data-launch-start]").forEach(function (link) {
+    link.addEventListener("click", function (event) {
+      if (event.ctrlKey || event.metaKey || event.shiftKey) return;
+      event.preventDefault();
+      var frame = document.createElement("iframe");
+      frame.src = "https://www.youtube-nocookie.com/embed/D-LTb_pRhyM?autoplay=1&rel=0&start=" + link.dataset.launchStart;
+      frame.title = "Leanpub launch video: From CSV to Data Product with Databricks";
+      frame.allow = "autoplay; encrypted-media; picture-in-picture; fullscreen";
+      frame.allowFullscreen = true;
+      frame.referrerPolicy = "strict-origin-when-cross-origin";
+      frame.style.cssText = "position:absolute;inset:0;width:100%;height:100%;border:0;";
+      box.replaceChildren(frame);
+      box.scrollIntoView({ block: "nearest" });
+    });
+  });
+})();
+</script>
+
 
 ## Contents
 
