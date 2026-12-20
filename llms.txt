@@ -17,7 +17,7 @@
 - [PlantUML vs. Mermaid](https://mohammed-brueckner.com/plantuml-how-to/plantuml-vs-mermaid/): three questions that decide it, and the same C4 view in both
 - [PlantUML C4 Diagrams](https://mohammed-brueckner.com/plantuml-how-to/c4-diagrams/): which level answers which question, and two mistakes that render without a warning
 - [PlantUML Anleitung (Deutsch)](https://mohammed-brueckner.com/plantuml-anleitung/): a first diagram, in German
-- [Diagrams That Don't Lie](https://leanpub.com/diagrams-that-dont-lie): paid book on LeanPub (133-page PDF) on PlantUML, C4 and ArchiMate as code, drift checks in the pipeline, coding agents, and Archi with jArchi. The PlantUML, Archify, jArchi and ArchiMate pages listed here are short previews of it
+- [Diagrams That Don't Lie](https://leanpub.com/diagrams-that-dont-lie): paid book on LeanPub (133-page PDF) on drawing ArchiMate diagrams with PlantUML, plus C4, drift checks in the pipeline, coding agents, and Archi with jArchi. The PlantUML, Archify, jArchi and ArchiMate pages listed here are short previews of it
 - [APIOps as Code](https://mohammed-brueckner.com/apiops/): the API lifecycle from CI/CD to APIOps, documented with PlantUML
 - [Architecture as Code](https://mohammed-brueckner.com/archimate/): why drawn diagrams go stale, and what text does and does not fix
 - [Building jArchi for Archi from Source](https://mohammed-brueckner.com/jArchi-Build/): which jArchi version fits Archi 5.6, and where source builds fail
@@ -25,7 +25,7 @@
 - [Change Management / Double Trinity Pyramid](https://mohammed-brueckner.com/changemanagement/): diagnosing where adoption of a change is stuck
 - [Change Starts and Ends with People](https://leanpub.com/change-starts-and-ends-with-people): paid field guide on LeanPub with 20 tools and 8 exercises for the Double Trinity Pyramid
 - [Databricks Architecture Overview](https://mohammed-brueckner.com/databricks/) and [Azure Cost Calculator](https://mohammed-brueckner.com/databricks/cost-calculator/)
-- [Databricks Free Edition Tutorial](https://mohammed-brueckner.com/databricks/free-edition-tutorial/): previews of twenty labs from CSV ingestion to a served app; the full 30-lab workbook "From CSV to Data Product with Databricks" is on LeanPub
+- [Databricks Free Edition Tutorial](https://mohammed-brueckner.com/databricks/free-edition-tutorial/): previews of twenty labs from CSV ingestion to a served app; the full version is [From CSV to Data Product with Databricks](https://leanpub.com/from-csv-to-data-product-with-databricks), a paid PDF workbook with 30 hands-on labs for Databricks Free Edition; assumes basic SQL
 
 ## Interactive tools
 

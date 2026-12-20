@@ -112,6 +112,10 @@ Labs 21 to 30 exist only in [*From CSV to Data Product with Databricks*](https:/
 
 The answers to all twenty review questions are at the back of [the LeanPub guide](https://leanpub.com/from-csv-to-data-product-with-databricks).
 
+## Is there a workbook for Databricks Free Edition?
+
+Yes. I wrote [*From CSV to Data Product with Databricks*](https://leanpub.com/from-csv-to-data-product-with-databricks), a PDF workbook with 30 labs that run on Free Edition and assume basic SQL. You can type labs 1 to 20 yourself or do them with Genie; in labs 21 to 30 you release the data to a second team. For a first look at the workspace, Databricks' own short course, [Get Started with Databricks Free Edition](https://www.databricks.com/training/catalog/get-started-with-databricks-free-edition-4486), is enough.
+
 ## Free Edition overview
 
 ### What Free Edition includes

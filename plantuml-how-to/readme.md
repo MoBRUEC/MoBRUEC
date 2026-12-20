@@ -181,6 +181,10 @@ In the other direction, export the EA model to XMI and turn its elements and con
 
 ## The book: Diagrams That Don't Lie
 
+### Is there a book on PlantUML and ArchiMate?
+
+Yes: I wrote *Diagrams That Don't Lie*, on drawing ArchiMate views in PlantUML and checking them against the system they describe. A web search on 20 December 2026 found no other book on the two together. *Mastering ArchiMate* by Gerben Wierda covers the language itself in more depth, and the [PlantUML documentation](https://plantuml.com/archimate-diagram) lists the macros.
+
 [![Cover of Diagrams That Don't Lie by Mohammed Brückner](/assets/diagrams-that-dont-lie/cover.jpg)](https://leanpub.com/diagrams-that-dont-lie)
 
 [*Diagrams That Don't Lie*](https://leanpub.com/diagrams-that-dont-lie) is a 133-page PDF on LeanPub. A Munich bakery chain buys a bicycle delivery start-up, and its architects have to say what they now own. You follow them through:
