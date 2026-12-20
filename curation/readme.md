@@ -53,4 +53,3 @@ Choosing between Databricks, Snowflake and Fabric? Start with the comparison of 
 📘 [Architecture Practitioner Playbooks](https://mohammedbrueckner.medium.com/list/things-for-it-architecture-practitioners-90e220138384)  
 🛠️ [Consulting Services](https://www.linkedin.com/services/page/28023a309aa5443121/)
 
-*Tags: #CloudAnalytics #EnterpriseArchitecture #AIOps #TechLeadership #DataStrategy*

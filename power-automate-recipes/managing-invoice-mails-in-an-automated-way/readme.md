@@ -14,7 +14,7 @@ In the trigger, make sure "Include attachments" is turned on.
 Beyond some boiler plate details like initiating variables I am checking here for the type of ride service and do add some prefix/suffix based on that, together with the time of the day (using Convert To TimeZone).
 ![switch clause in Power Automate](../images/8.png)
 
-What you basically want to make sure is that you end up with a unique file name for your attachment because sooner or later those files could end up in the same directory somehwere. (In my case I am stashing them all into the same OneDrive folder, in fact. Good practice? Well I am not talking about hundres of thousands of files there so I am not worried.)
+What you basically want to make sure is that you end up with a unique file name for your attachment because sooner or later those files could end up in the same directory somewhere. (In my case I am stashing them all into the same OneDrive folder, in fact. Good practice? Well I am not talking about hundreds of thousands of files there so I am not worried.)
 ![switch clause in Power Automate](../images/9.png)
 
 For generating unique file names you can always take advantage of the unique attachment IDs for example, like I do in this example:

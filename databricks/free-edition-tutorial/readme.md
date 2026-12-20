@@ -124,7 +124,7 @@ You can run this tutorial in a browser with a free Databricks account. Choose Fr
 
 #### Account and compute
 
-Choose Free Edition when signing up. No credit card or cloud contract is required. Your account has one workspace and one metastore, serverless compute and managed storage. Python and SQL are supported. The single SQL warehouse is capped at 2X-Small.
+No credit card or cloud contract is required. Your account has one workspace and one metastore, serverless compute and managed storage. Python and SQL are supported. The single SQL warehouse is capped at 2X-Small.
 
 #### Quotas and recovery
 
@@ -212,7 +212,7 @@ For a reading-first pass, start with the [platform overview](#platform-overview)
 
 #### Verification
 
-The counts, missing weights, lookups and prediction errors were checked against the source data. Your messages confirm the volume, the Bronze repair and a successful file-triggered delivery with Gold at 344 / 342 / 2. The guide has a checkpoint for every lab, so you can compare your own run as you go.
+The counts, missing weights, lookups and prediction errors were checked against the source data. A complete run ends with Gold at 344 observations, 342 weights and 2 missing. The guide has a checkpoint for every lab, so you can compare your own run as you go.
 
 **The more you know**
 
@@ -255,7 +255,7 @@ Each lab preview opens with the task and the question its field notes start from
 
 ### Sources and data credits
 
-Each lab links to the Databricks instructions it uses. This section also tells you where the field records and the scientific names came from, so you can check either one against its source. The screens in this tutorial follow Databricks on AWS.
+The field records and the scientific names come from public sources, so you can check either one yourself. The tutorial follows Databricks on AWS.
 
 #### Free Edition and the summit
 
@@ -273,15 +273,11 @@ Palmer Station Antarctica LTER and Kristen B. Gorman collected the observations.
 
 Both ways of getting the CSV give you the same 344 rows and eight columns. The notebook checks the contents before it saves the file. If your workspace can’t reach the publisher, [the guide](https://leanpub.com/from-csv-to-data-product-with-databricks) contains the file itself. All the work stays in Databricks.
 
-#### Edition note
-
-Rebuilt 15 November 2026 for catalog workspace. Source checks for the platform guide were performed on 14 November. For counts and later steps, use the checks in your own workspace.
-
 #### Following up on an agent answer
 
 [Diagnosing a Genie answer](appendix/#diagnosing-a-genie-answer) previews the agent settings that change what a colleague sees, how a question is answered and how you test it. The full diagnosis is in [the guide](https://leanpub.com/from-csv-to-data-product-with-databricks).
 
-**Sources** · [Free Edition overview](https://docs.databricks.com/aws/en/getting-started/free-edition) · [Publisher’s CSV](https://raw.githubusercontent.com/allisonhorst/palmerpenguins/main/inst/extdata/penguins.csv) · [ITIS taxonomic record](https://www.itis.gov/servlet/SingleRpt/SingleRpt?search_topic=TSN&search_value=174444) · [Editorial design reference](https://platformeconomies.com/)
+**Sources** · [Free Edition overview](https://docs.databricks.com/aws/en/getting-started/free-edition) · [Publisher’s CSV](https://raw.githubusercontent.com/allisonhorst/palmerpenguins/main/inst/extdata/penguins.csv) · [ITIS taxonomic record](https://www.itis.gov/servlet/SingleRpt/SingleRpt?search_topic=TSN&search_value=174444)
 
 [Contents](#contents)
 

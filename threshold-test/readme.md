@@ -92,7 +92,7 @@ A business case argues forward; a threshold judges backward. The 88/39/6 pattern
 
 Five questions, one page, ten minutes per pilot. Skipping them is the expensive option, because the gap shows up a year later.
 
-> 📚 **Where this comes from.** The Threshold Test is diagnostic sheet PE-01 from *Platform Economies: Survival in the Era of Platform Compression* — the book on what AI does to business models when it stops being a feature and starts being a rule shift. If the score above made you uncomfortable, that is the book working: [platformeconomies.com](https://platformeconomies.com).
+> 📚 **Where this comes from.** The Threshold Test is diagnostic sheet PE-01 from *Platform Economies* — the book on what AI does to business models when it stops being a feature and starts being a rule shift. If the score above made you uncomfortable, that is the book working: [platformeconomies.com](https://platformeconomies.com).
 
 Related tool on this site: **[the Platform Compression Scorecard](https://mohammed-brueckner.com/scorecard/)** — score your organisation on the five compression signals from Part Six of the book. Background reading: [What Is a Platform Economy?](https://mohammed-brueckner.com/platform-economy/)
 

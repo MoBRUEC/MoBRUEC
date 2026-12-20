@@ -120,4 +120,4 @@ Tell me the audience, the occasion, and what should be different afterwards. I w
 
 ---
 
-*Mohammed Brückner is an enterprise architect and author based in Munich. His books include [Platform Economies](https://mohammed-brueckner.com/platform-economies/), [IT's not magic, it's architecture](https://www.amazon.com/-/de/dp/B0CVZ1BWPN), and [MLOps with Databricks on Azure End-To-End](https://www.amazon.com/dp/B0FTSY78DR). He hosts the [Platform Economies podcast](https://open.spotify.com/show/0LUvemwzThUrQR8f5UmFRW).*
+*Mohammed Brückner is an enterprise architect and author based in Munich. His books include [Platform Economies](https://mohammed-brueckner.com/platform-economies/), [IT's not magic, it's architecture](https://www.amazon.com/-/de/dp/B0CVZ1BWPN), and [MLOps with Databricks on Azure End-To-End](https://www.amazon.com/dp/B0FTSY78DR). He hosts the [Platform Economist podcast](https://open.spotify.com/show/0LUvemwzThUrQR8f5UmFRW).*

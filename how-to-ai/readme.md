@@ -65,7 +65,7 @@ The deepest insight from comparing these two leaders is that their visions are n
 
 **Establish governance early.** Sixty percent of organizations report that Responsible AI boosts ROI and efficiency, and 55% report improved customer experience and innovation, though nearly half say turning RAI principles into operational processes has been challenging.
 
-The first half of 2026 may vindicate Nadella's emphasis on execution rigor. The second half may vindicate Vogels' bets on rapid scaling of specific applications. The year ahead will not be binary; it will be messy, iterative, and appropriately human-driven. The enterprises that recognize this complementarity — that capability without orchestration is useless, and orchestration without proven use cases is wasted effort — will capture the value both leaders envision.
+The enterprises that recognize this complementarity — that capability without orchestration is useless, and orchestration without proven use cases is wasted effort — will capture the value both leaders envision.
 
 ## Key Resources for Getting Started
 

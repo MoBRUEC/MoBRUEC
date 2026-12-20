@@ -17,7 +17,7 @@ I went through the blueprint objective by objective and built a full scenario se
 ## Table of Contents
 
 - [The exam at a glance](#the-exam-at-a-glance)
-- [Who it is actually for](#who-it-is-actually-for)
+- [Who it is for](#who-it-is-for)
 - [The blueprint, and what the weights tell you](#the-blueprint-and-what-the-weights-tell-you)
 - [How to prepare](#how-to-prepare)
 - [Ten architecture decisions to practise](#ten-architecture-decisions-to-practise)
@@ -285,7 +285,7 @@ The exam guide contains three official sample items with full rationale (covered
 - [Integration in a Serverless World](https://mohammed-brueckner.com/integration/) — the pattern vocabulary that transfers directly.
 - [MLOps with Databricks on Azure: Complete Code Companion](https://mohammed-brueckner.com/mlopswithdatabricks/) — the evaluation and observability muscle Domain 4 assumes.
 - [Change Management Never Really Changes](https://mohammed-brueckner.com/changemanagement/) — why human-in-the-loop redesigns stall.
-- [Platform Compression Scorecard](https://mohammed-brueckner.com/scorecard/) — twelve questions on where your own platform sits.
+- [Platform Compression Scorecard](https://mohammed-brueckner.com/scorecard/) — five signals to rate your own organization on.
 - [All publications](https://mohammed-brueckner.com/publications/) — the full list, including [Platform Economies](https://mohammed-brueckner.com/platform-economies/).
 - 🎧 [Podcast](https://mohammed-brueckner.com/podcast/) — platform economics and enterprise architecture, in audio.
 

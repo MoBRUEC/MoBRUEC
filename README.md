@@ -93,11 +93,11 @@ For the contest entries and related milestones, see [Achievements and Developmen
 
 ### Platform Economics
 
-Current business growth calls for **platform-driven plans**. Explore the details of **platform economics** and their effect on digital business models through my [specialized AI consultant](https://chat.openai.com/g/g-ZcYuscMSi-platform-economist) and learn more with [FAZ's expert analysis](https://www.linkedin.com/showcase/fazdeconomy/). For more understanding, check out my [podcast](https://mohammed-brueckner.com/podcast/).
+Current business growth calls for **platform-driven plans**. Explore the details of **platform economics** and their effect on digital business models through my [Platform Economist GPT](https://chat.openai.com/g/g-ZcYuscMSi-platform-economist) and learn more with [FAZ's expert analysis](https://www.linkedin.com/showcase/fazdeconomy/). For more understanding, check out my [podcast](https://mohammed-brueckner.com/podcast/).
 
 ### Enterprise Architecture Implementation
 
-Watch my discussion on modern **enterprise architecture** with OPITZ CONSULTING, exploring how to build adaptable and strong IT structures:
+Watch my discussion with OPITZ CONSULTING: [Enterprise Architecture Management Reloaded](https://www.youtube.com/watch?v=7n0MBTRpND4) (in German).
 
 ## Strategic Insights
 
@@ -115,15 +115,15 @@ Watch my discussion on modern **enterprise architecture** with OPITZ CONSULTING,
 
 ## Featured Podcasts
 
-Explore key topics on **technology strategy**, **AI innovation**, and **leadership** with these informative podcast episodes from my "Platform Economies" series:
+Explore key topics on **technology strategy**, **AI innovation**, and **leadership** with these informative podcast episodes from my podcast, *The Platform Economist*:
 
-* 🎧 [**Platform Economics & Cloud Transformation**](https://open.spotify.com/episode/0Uta648a12bgT6x6v0XFXE?si=DZDDYHzhTJmppy01tK6dGQ) 👉  
+* 🎧 [**Platform Economics & Cloud Transformation**](https://open.spotify.com/episode/0Uta648a12bgT6x6v0XFXE?si=DZDDYHzhTJmppy01tK6dGQ)  
   This episode looks at the intersection of platform economics and cloud transformation, exploring how smart cloud use can power platform growth and create new business options.
 
-* 🎧 [**AI's Role in Modern Enterprise Architecture**](https://open.spotify.com/episode/5GPzIee2Q0PREXjGSt83tg?si=RRPTWwSRQZOLvfz62BdeVA) 👉  
+* 🎧 [**AI's Role in Modern Enterprise Architecture**](https://open.spotify.com/episode/5GPzIee2Q0PREXjGSt83tg?si=RRPTWwSRQZOLvfz62BdeVA)  
   Discover how artificial intelligence is changing enterprise architecture, from automating design processes to aiding decision-making and guiding smarter system designs.
 
-* 🎧 [**Navigating Digital Transformation Challenges**](https://open.spotify.com/episode/3a6FpbumwmJhoaw6nWQGKS?si=RYgx1Nn0R2Sb_5fFttE44g) 👉  
+* 🎧 [**Navigating Digital Transformation Challenges**](https://open.spotify.com/episode/3a6FpbumwmJhoaw6nWQGKS?si=RYgx1Nn0R2Sb_5fFttE44g)  
   This episode provides useful advice for overcoming common difficulties in digital transformation, focusing on leadership approaches, cultural shifts, and using technology for successful business change.
 
 ## Blogging & More

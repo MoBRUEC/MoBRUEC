@@ -102,7 +102,7 @@ Both routes and the worked answer for this lab are in [the LeanPub guide](https:
 
 ---
 
-← [Labs 11–15](../labs-11-15/) · [Answer key](../appendix/) →
+← [Labs 11–15](../labs-11-15/) · [Review questions](../appendix/) →
 
 ---
 

@@ -50,7 +50,7 @@ One case runs through all eight exercises: a purchasing and finance unit moves i
 
 ## Essential Reading for Change Leaders
 
-Some books you should love and cherish with regards to integration and organizing value chain across (diverse) teams are as follow:
+Books I recommend on change and on organizing value chains across teams:
 
 * [The Effective Change Manager's Handbook: Essential Guidance to the Change Management Body of Knowledge](https://amzn.to/3YTHj2W)
 * [Project to Product: How to Survive and Thrive in the Age of Digital Disruption with the Flow Framework](https://amzn.to/3XDvTz7)

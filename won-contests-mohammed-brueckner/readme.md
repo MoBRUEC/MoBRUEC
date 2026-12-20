@@ -1,7 +1,7 @@
 ---
 permalink: /won-contests-mohammed-brueckner/
 title: "Contests and Achievements"
-description: "CloudShow wins, AI Pitch Perfect, and other contests — proof that architecture can be fun and occasionally trophy-shaped."
+description: "CloudShow wins and other contests — proof that architecture can be fun and occasionally trophy-shaped."
 ---
 
 # Contests and Achievements
@@ -21,5 +21,4 @@ Or the Integromat contest of 2021, which I won as well. [Learn how to create a v
 
 Want to pick up a great No-Code Automation Tool? Why not start with Power Automate? [I have some recipes for you.](https://mohammed-brueckner.com/power-automate-recipes/) -- If you are into serverless cloud architecture, you might [enjoy these write-ups here.](https://medium.com/serverless-and-lowocode-pioneers)
 
-And that's enough of that - 
 I had/have the great honor of working for companies like [Microsoft](https://www.linkedin.com/feed/update/urn:li:activity:7014115289978011648/), Bosch, Teradata and others. Being eternally grateful for that.

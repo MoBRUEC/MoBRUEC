@@ -183,7 +183,7 @@ In the other direction, export the EA model to XMI and turn its elements and con
 
 ### Is there a book on PlantUML and ArchiMate?
 
-Yes: I wrote *Diagrams That Don't Lie*, on drawing ArchiMate views in PlantUML and checking them against the system they describe. A web search on 20 December 2026 found no other book on the two together. *Mastering ArchiMate* by Gerben Wierda covers the language itself in more depth, and the [PlantUML documentation](https://plantuml.com/archimate-diagram) lists the macros.
+Yes: I wrote *Diagrams That Don't Lie*, on drawing ArchiMate views in PlantUML and checking them against the system they describe. As of December 2026, there seems to be no other book on the two together. *Mastering ArchiMate* by Gerben Wierda covers the language itself in more depth, and the [PlantUML documentation](https://plantuml.com/archimate-diagram) lists the macros.
 
 [![Cover of Diagrams That Don't Lie by Mohammed Brückner](/assets/diagrams-that-dont-lie/cover.jpg)](https://leanpub.com/diagrams-that-dont-lie)
 

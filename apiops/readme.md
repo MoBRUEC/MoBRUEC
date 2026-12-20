@@ -137,7 +137,3 @@ If you want the diagnostic version of this: the [Platform Compression Scorecard]
 - [PlantUML C4 Diagrams](https://mohammed-brueckner.com/plantuml-how-to/c4-diagrams/) — the notation used for the toolchain diagram
 - [Internal Developer Platforms: From Tools to Products](https://mohammed-brueckner.com/developer-platforms/) — the product mindset applied to platforms
 - [Architecture as Code](https://mohammed-brueckner.com/archimate/) — why all of this belongs in Git
-
----
-
-**Last Updated:** October 2026

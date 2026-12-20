@@ -831,7 +831,7 @@ class SecureNetworkManager:
 
 ---
 
-## Chapter 8: Deployment and Serving (continued)
+## Chapter 8: Deployment and Serving
 
 A model that serves no traffic is an expensive file. This is where registered versions become endpoints.
 

@@ -118,10 +118,4 @@ The ideas in the book connect to work already published here:
 
 ---
 
-### Stay in the Loop
-
-The book drops September 2026. In the meantime, the only links you need are the Amazon marketplaces above.
-
----
-
 *Platform Economies. September 2026. The rules have already changed.*
