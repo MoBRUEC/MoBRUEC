@@ -6,7 +6,13 @@ Two ways in: if you draw architecture diagrams, start with [PlantUML](https://mo
 
 ## Out Now
 
-**Platform Economies** is out. My latest book examines what happens to software companies when their platform provider adds the feature they sell. It covers three rule shifts: efficiency over headcount, value over volume, and platforms over features.
+{% include goat-scene.html live="wide" %}
+
+**Building Indie Games with AI Agents** is my newest book. You build five complete browser games. The agent writes the code, and you learn to judge whether a jump feels right.
+
+[**Get it on LeanPub**](https://leanpub.com/building-indie-games-with-ai-agents) or look at the [five games](https://mohammed-brueckner.com/indie-games-with-ai-agents/) first. No developer title needed: [Citizen Developers and Coding Agents](https://mohammed-brueckner.com/citizen-developers/) explains what you can now build yourself, in games and in data, and when to call an engineer.
+
+**Platform Economies** examines what happens to software companies when their platform provider adds the feature they sell. It covers three rule shifts: efficiency over headcount, value over volume, and platforms over features.
 
 [**Buy on Amazon**](https://www.amazon.com/dp/B0H3VVNPZ3) — Kindle and paperback; other Amazon marketplaces are linked from [platformeconomies.com](https://platformeconomies.com). Full details, ISBN, and what is inside: [Platform Economies book page](https://mohammed-brueckner.com/platform-economies/). New here? Start with [What Is a Platform Economy?](https://mohammed-brueckner.com/platform-economy/) or try the interactive [Platform Compression Scorecard](https://mohammed-brueckner.com/scorecard/).
 

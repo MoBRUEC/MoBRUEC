@@ -12,6 +12,10 @@ The foundation of successful IT delivery remains architecture and team dynamics 
 
 These resources explore leading IT innovation through AI, platform economics, and production-grade MLOps systems.
 
+* **[Building Indie Games with AI Agents](https://mohammed-brueckner.com/indie-games-with-ai-agents/)** — **new on LeanPub**
+
+Five browser games built with a coding agent, from a one-button goat to an action game, and the way to launch day. PDF with a companion ZIP, sold on [LeanPub](https://leanpub.com/building-indie-games-with-ai-agents).
+
 * **[Platform Economies — How AI Is Rewriting the Rules of Platforms, APIs, and Partnerships](https://www.amazon.com/dp/B0H3VVNPZ3)** — **out now in Kindle and paperback**
 
 Kindle and paperback, published September 2026, ISBN 979-8-1954-5157-8. Full details: [Platform Economies book page](https://mohammed-brueckner.com/platform-economies/).

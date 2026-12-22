@@ -25,6 +25,8 @@ The gap reveals three core barriers: talent scarcity, cost unpredictability, and
 
 **Talent scarcity is the binding constraint.** The scarce developer is the one who understands when to trust the model, when to override it, when to escalate to human review, and how to integrate AI-generated components into a production system with proper observability, error handling, and rollback mechanisms.
 
+With a coding agent, an analyst can build a pipeline and a hobbyist can finish a game; [Citizen Developers and Coding Agents](https://mohammed-brueckner.com/citizen-developers/) looks at what they still have to decide themselves and when an engineer should step in.
+
 **Cost unpredictability is the second barrier.** Inference costs grow with usage, so a pilot's monthly bill says little about the bill at full scale. Prompt length, caching and model choice decide how steeply it rises. Enterprises need tooling to monitor token usage, optimize prompts, cache frequent queries, and dynamically route requests to smaller models when appropriate.
 
 **Data readiness is the third barrier.** Poor data quality, compliance risk and weak systems integration stop initiatives that worked in a demo. An AI model trained on high-quality public data performs brilliantly in demos. Deployed in an enterprise with messy, siloed, inconsistent data, it hallucinates, produces incorrect outputs, or fails silently. Enterprises need data governance frameworks, data quality pipelines, and integration layers that prepare data for AI consumption. It involves cleaning decades-old databases, normalizing schemas, enforcing access controls, and building APIs that expose enterprise data safely to AI systems. It is also the prerequisite for any AI deployment beyond demos.

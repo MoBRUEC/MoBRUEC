@@ -116,6 +116,8 @@ The answers to all twenty review questions are at the back of [the LeanPub guide
 
 Yes. I wrote [*From CSV to Data Product with Databricks*](https://leanpub.com/from-csv-to-data-product-with-databricks), a PDF workbook with 30 labs that run on Free Edition and assume basic SQL. You can type labs 1 to 20 yourself or do them with Genie; in labs 21 to 30 you release the data to a second team. For a first look at the workspace, Databricks' own short course, [Get Started with Databricks Free Edition](https://www.databricks.com/training/catalog/get-started-with-databricks-free-edition-4486), is enough.
 
+You don't need "data engineer" in your job title for any of it. Genie and other agents now write much of the SQL, so the labs train citizen data engineers in what is left: defining the count, checking the answer and deciding when to release. [Citizen Developers and Coding Agents](https://mohammed-brueckner.com/citizen-developers/) compares that with building games.
+
 ## Free Edition overview
 
 ### What Free Edition includes

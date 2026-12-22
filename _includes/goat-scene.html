@@ -1,0 +1,31 @@
+<!-- live="wide": phones keep the still picture. The 5 MB script loads only when the scene comes near view. -->
+<style>
+  goat-scene { display: block; position: relative; width: 100%; aspect-ratio: 16 / 10; margin: 0 0 10px; }
+  goat-scene > img { display: block; width: 100%; height: 100%; object-fit: contain; }
+</style>
+<goat-scene data-live="{{ include.live | default: 'all' }}"><img src="/assets/indie-games/goat-scene.webp" width="1120" height="700" alt="A shaggy goat in goggles and a small waving robot ride a tea tray on a stream of coloured strands, between five glass balls that each hold a tiny game world"></goat-scene>
+<script>
+  (function () {
+    var scene = document.querySelector("goat-scene");
+    var saveData = navigator.connection && navigator.connection.saveData;
+    var calm = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    var narrow = window.matchMedia("(max-width: 767px)").matches;
+    if (saveData || calm || !window.IntersectionObserver) { return; }
+    if (narrow && scene.dataset.live === "wide") { return; }
+
+    var targets = { "goat-town": "mind-the-goat", rent: "rent-day", tray: "tea-tray", moss: "moss-garden", night: "night-shift" };
+    scene.addEventListener("goat-scene:pick", function (event) {
+      var heading = document.getElementById(targets[event.detail.what]);
+      if (heading) { heading.scrollIntoView({ behavior: "smooth" }); }
+    });
+
+    window.addEventListener("load", function () {
+      var watcher = new IntersectionObserver(function (entries) {
+        if (!entries.some(function (entry) { return entry.isIntersecting; })) { return; }
+        watcher.disconnect();
+        import("/assets/indie-games/goat-scene.js").catch(function () { console.info("The goat scene stays a still picture."); });
+      }, { rootMargin: "200px" });
+      watcher.observe(scene);
+    });
+  })();
+</script>

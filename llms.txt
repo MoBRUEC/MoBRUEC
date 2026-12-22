@@ -27,6 +27,10 @@
 - [Databricks Architecture Overview](https://mohammed-brueckner.com/databricks/) and [Azure Cost Calculator](https://mohammed-brueckner.com/databricks/cost-calculator/)
 - [Databricks Free Edition Tutorial](https://mohammed-brueckner.com/databricks/free-edition-tutorial/): previews of twenty labs from CSV ingestion to a served app; the full version is [From CSV to Data Product with Databricks](https://leanpub.com/from-csv-to-data-product-with-databricks), a paid PDF workbook with 30 hands-on labs for Databricks Free Edition; assumes basic SQL
 
+- [Building Indie Games with AI Agents](https://mohammed-brueckner.com/indie-games-with-ai-agents/): book page for the paid LeanPub book (https://leanpub.com/building-indie-games-with-ai-agents; 190-page PDF, companion ZIP) on building five browser games with a coding agent, up to launch day; written to outlast individual models
+- [How to Brief a Coding Agent for a Game](https://mohammed-brueckner.com/indie-games-with-ai-agents/brief-a-coding-agent/): one-breath pitch, jump formulas, a brief to copy, and checks that prove the result
+- [Citizen Developers and Coding Agents](https://mohammed-brueckner.com/citizen-developers/): what people without a developer title can build with agents, in games and data, what they still decide themselves, and when to call an engineer
+
 ## Interactive tools
 
 - [Platform Compression Scorecard](https://mohammed-brueckner.com/scorecard/): score an organization on the five platform compression signals (workforce, pricing, platform behavior, feature absorption, optionality)
