@@ -16,6 +16,31 @@ image: /assets/indie-games/mind-the-goat.jpg
 }
 </script>
 
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "TechArticle",
+  "headline": "How to Brief a Coding Agent for a Game",
+  "description": "A one-breath pitch, jump height and gravity formulas, a short brief to copy, and checks that prove the result.",
+  "author": {
+    "@id": "https://mohammed-brueckner.com/#person"
+  },
+  "publisher": {
+    "@id": "https://mohammed-brueckner.com/#person"
+  },
+  "datePublished": "2026-12-22",
+  "dateModified": "2026-12-22",
+  "inLanguage": "en",
+  "image": "https://mohammed-brueckner.com/assets/indie-games/mind-the-goat.jpg",
+  "mainEntityOfPage": "https://mohammed-brueckner.com/indie-games-with-ai-agents/brief-a-coding-agent/",
+  "about": [
+    "AI coding agents",
+    "Game development",
+    "Game feel"
+  ]
+}
+</script>
+
 # How to Brief a Coding Agent for a Game
 
 Give the agent a one-sentence pitch, the numbers behind the feel, a list of limits and a way to prove the result. Leave one of them out and it fills the gap with the average of every game it has seen. The example below is the first game from my book [*Building Indie Games with AI Agents*](https://mohammed-brueckner.com/indie-games-with-ai-agents/), in which a goat jumps across rooftops to eat pies.

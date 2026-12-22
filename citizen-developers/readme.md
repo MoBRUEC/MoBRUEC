@@ -5,6 +5,52 @@ description: "Coding agents let people without a developer title build games and
 image: /assets/indie-games/goat-scene-share.jpg
 ---
 
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "Citizen Developers and Coding Agents",
+  "description": "What people without a developer title can build with coding agents, what stays with them, and when to call an engineer.",
+  "author": {
+    "@id": "https://mohammed-brueckner.com/#person"
+  },
+  "publisher": {
+    "@id": "https://mohammed-brueckner.com/#person"
+  },
+  "datePublished": "2026-12-22",
+  "dateModified": "2026-12-22",
+  "inLanguage": "en",
+  "image": "https://mohammed-brueckner.com/assets/indie-games/goat-scene-share.jpg",
+  "mainEntityOfPage": "https://mohammed-brueckner.com/citizen-developers/",
+  "about": [
+    "Citizen developer",
+    "Citizen data engineer",
+    "AI coding agents"
+  ]
+}
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://mohammed-brueckner.com/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Citizen Developers and Coding Agents",
+      "item": "https://mohammed-brueckner.com/citizen-developers/"
+    }
+  ]
+}
+</script>
+
 # Citizen Developers and Coding Agents
 
 A citizen developer builds software without having "developer" in the job title. That used to mean a low-code form or a spreadsheet that only one colleague dared to touch. With a coding agent it can mean a 3D race down a hill, or a data pipeline that a second team relies on. I have written a book about each: [*Building Indie Games with AI Agents*](https://mohammed-brueckner.com/indie-games-with-ai-agents/) and [*From CSV to Data Product with Databricks*](https://mohammed-brueckner.com/databricks/free-edition-tutorial/).
