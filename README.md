@@ -20,6 +20,21 @@ Just published: **[The Threshold Test](https://mohammed-brueckner.com/threshold-
 
 New on video: [seven minutes with Len from Leanpub](https://mohammed-brueckner.com/databricks/free-edition-tutorial/#seven-minutes-with-len-from-leanpub) about my Databricks workbook, missing penguin weights and Excel errors.
 
+## AI Adoption
+
+<figure markdown="0" style="margin:1.5em 0;">
+<img src="/assets/ai-adoption/legacy-enterprises-ai-butler-wide.jpg" width="1200" height="630" loading="lazy" alt="A caveman in furs sits on a rock at the mouth of a cave while a butler in tails pours him red wine. A badge beside the caveman reads Legacy Enterprises; beside the butler stand the names OpenAI, Anthropic, Kimi, DeepSeek and Google AI." style="display:block;width:100%;max-width:100%;height:auto;border-radius:6px;">
+<figcaption><em>Legacy Enterprises and its AI vendors.</em></figcaption>
+</figure>
+
+[From Discovery to Deployment with AI](https://mohammed-brueckner.com/how-to-ai/) has six short explainers on bringing AI into a company. I have written eight books on the same subjects:
+
+- **Money and strategy:** [Platform Economies](https://platformeconomies.com)
+- **Data and operations:** [From CSV to Data Product with Databricks](https://leanpub.com/from-csv-to-data-product-with-databricks) and [MLOps with Databricks on Azure](https://www.amazon.com/dp/B0FTSY78DR)
+- **Architecture:** [IT's not magic, it's architecture](https://www.amazon.com/dp/B0CVZ1BWPN) and [Diagrams That Don't Lie](https://leanpub.com/diagrams-that-dont-lie)
+- **People:** [Change Starts and Ends with People](https://leanpub.com/change-starts-and-ends-with-people) and the gamebook [The Office Adventure](https://www.amazon.com/dp/B0DS5YT1KX)
+- **Practice:** [Building Indie Games with AI Agents](https://leanpub.com/building-indie-games-with-ai-agents)
+
 ## Most-Read Resources
 
 The pages below draw the most readers on this site. If you work with architecture diagrams, start here:
@@ -113,7 +128,7 @@ Watch my discussion with OPITZ CONSULTING: [Enterprise Architecture Management R
 
 -   [Change Management frameworks](https://mohammed-brueckner.com/changemanagement/): Access practical structures and methods for handling organizational change in digital transformation efforts.
 
--   [AI implementation roadmaps](https://mohammed-brueckner.com/how-to-ai/): Start with structured plans for good AI adoption and deployment within your business.
+-   [AI adoption](https://mohammed-brueckner.com/how-to-ai/): Where pilots stall between the demo and daily work, and what to do about each case.
 
 -   [Claude Certified Architect (CCAR-P) exam guide](https://mohammed-brueckner.com/claude-certified-architect/): The published exam objectives for Anthropic's architect certification, and ten architecture decisions to practise.
 

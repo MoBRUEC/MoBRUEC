@@ -21,7 +21,7 @@
 - [APIOps as Code](https://mohammed-brueckner.com/apiops/): the API lifecycle from CI/CD to APIOps, documented with PlantUML
 - [Architecture as Code](https://mohammed-brueckner.com/archimate/): why drawn diagrams go stale, and what text does and does not fix
 - [Building jArchi for Archi from Source](https://mohammed-brueckner.com/jArchi-Build/): which jArchi version fits Archi 5.6, and where source builds fail
-- [From Discovery to Deployment with AI](https://mohammed-brueckner.com/how-to-ai/): enterprise AI adoption reality check
+- [From Discovery to Deployment with AI](https://mohammed-brueckner.com/how-to-ai/): why company AI pilots stall between demo and daily work, in six explainers (value, data, operations, architecture, people, practice), each with the matching book out of the author's eight
 - [Change Management / Double Trinity Pyramid](https://mohammed-brueckner.com/changemanagement/): diagnosing where adoption of a change is stuck
 - [Change Starts and Ends with People](https://leanpub.com/change-starts-and-ends-with-people): paid field guide on LeanPub with 20 tools and 8 exercises for the Double Trinity Pyramid
 - [Databricks Architecture Overview](https://mohammed-brueckner.com/databricks/) and [Azure Cost Calculator](https://mohammed-brueckner.com/databricks/cost-calculator/)

@@ -2,6 +2,7 @@
 title: "What Is a Platform Economy? Definition (2026)"
 description: "Platform economy explained: how AI is collapsing the middle ground between infrastructure, platform, and feature owners — and what platform compression means for your business."
 permalink: /platform-economy/
+image: /assets/ai-adoption/legacy-enterprises-ai-butler-wide.jpg
 redirect_from:
   - /AMaaS/
 ---
@@ -62,7 +63,7 @@ No. Most executives believe they are building a platform. They are building a pr
 
 ### What is the Status-Quo Trap?
 
-The Status-Quo Trap is responding to compression by optimizing the current model instead of changing it. Seventy-two percent of organizations adopted AI in at least one business function; only twenty-one percent report measurable bottom-line impact. The fifty-one-point gap is the trap in action: AI deployed as a productivity tool for the old model instead of a transformation engine for a new one. Why smart organizations fall into it anyway — and the two response models that avoid it — is where the book goes next.
+The Status-Quo Trap is responding to compression by optimizing the current model instead of changing it. In [McKinsey's State of AI 2025](https://www.mckinsey.com/capabilities/quantumblack/our-insights/the-state-of-ai-2025), 88% of organisations use AI in at least one function and 39% report any effect on EBIT. Some of that gap is time: the tools are new. The rest is AI bought as a productivity tool for a business model that stays as it was. The [book](https://platformeconomies.com) has a chapter on firms that did this and the two responses that avoid it.
 
 ### Can a company escape being a feature?
 
@@ -70,20 +71,31 @@ Yes, but the paths are narrower than the keynote slides suggest. There are three
 
 ### Is platform compression only a tech-industry problem?
 
-No. It arrives first where software is the product, but the mechanism — infrastructure absorbing features, platforms taxing ecosystems — works in any industry that touches software. Which means every industry. Professional services feel it when AI absorbs the junior tier. Manufacturing feels it when the equipment vendor's platform absorbs the analytics vendor.
+No. It arrives first where software is the product, but the mechanism — infrastructure absorbing features, platforms taxing ecosystems — works in any industry that touches software. Professional services feel it when AI absorbs the junior tier. Manufacturing feels it when the equipment vendor's platform absorbs the analytics vendor.
 
 ---
 
-## Where to Go Deeper
+## AI adoption inside a platform economy
 
-- **[Platform Economies — the book](https://mohammed-brueckner.com/platform-economies/)** — six parts, twenty-three chapters, the forensic autopsy of what the last seven years got right and wrong
-- **[The Platform Compression Scorecard](https://mohammed-brueckner.com/scorecard/)** — score your organization on the five signals
-- **[Internal Developer Platforms: From Tools to Products](https://mohammed-brueckner.com/developer-platforms/)** — the platform-engineering angle for technical teams
-- **[From Discovery to Deployment with AI](https://mohammed-brueckner.com/how-to-ai/)** — the adoption data behind the rule shifts
+<figure markdown="0" style="margin:1.5em 0;">
+<img src="/assets/ai-adoption/legacy-enterprises-ai-butler-wide.jpg" width="1200" height="630" loading="lazy" alt="A caveman in furs sits on a rock at the mouth of a cave while a butler in tails pours him red wine. A badge beside the caveman reads Legacy Enterprises; beside the butler stand the names OpenAI, Anthropic, Kimi, DeepSeek and Google AI." style="display:block;width:100%;max-width:100%;height:auto;border-radius:6px;">
+<figcaption><em>A feature owner with five suppliers, all of them larger than he is.</em></figcaption>
+</figure>
 
----
+A company that adopts AI becomes a customer of the infrastructure and platform owners described above. It can still own its data and its architecture, and train people to judge the output. These are the books I would read for it:
 
-*The full argument is in the 241-page book, [Platform Economies](https://platformeconomies.com).*
+- **The strategy:** [Platform Economies](https://platformeconomies.com) explains the three layers, the rule shifts and the response models in full. Start here.
+- **The data:** [From CSV to Data Product with Databricks](https://leanpub.com/from-csv-to-data-product-with-databricks) builds a data product that another team can rely on, and [MLOps with Databricks on Azure](https://www.amazon.com/dp/B0FTSY78DR) runs the models on top of it.
+- **The architecture:** [IT's not magic, it's architecture](https://www.amazon.com/dp/B0CVZ1BWPN) covers the principles, and [Diagrams That Don't Lie](https://leanpub.com/diagrams-that-dont-lie) keeps the drawings in step with the system. You need both to know how hard it would be to leave a platform.
+- **The people:** [Change Starts and Ends with People](https://leanpub.com/change-starts-and-ends-with-people) is the field guide for the rollout. [The Office Adventure](https://www.amazon.com/dp/B0DS5YT1KX) is a gamebook about the same subject, with a coffee machine that gains sentience.
+- **The practice:** [Building Indie Games with AI Agents](https://leanpub.com/building-indie-games-with-ai-agents) lets you learn to direct an agent on a project that is entirely yours.
+
+## Where to go deeper on this site
+
+- **[From Discovery to Deployment with AI](https://mohammed-brueckner.com/how-to-ai/)** takes the adoption question step by step
+- **[The Platform Compression Scorecard](https://mohammed-brueckner.com/scorecard/)** scores your organization on the five signals
+- **[Platform Economies, the book page](https://mohammed-brueckner.com/platform-economies/)** lists what is in the six parts
+- **[Internal Developer Platforms: From Tools to Products](https://mohammed-brueckner.com/developer-platforms/)** has the platform-engineering angle for technical teams
 
 <script type="application/ld+json">
 {
@@ -113,7 +125,7 @@ No. It arrives first where software is the product, but the mechanism — infras
     {
       "@type": "Question",
       "name": "Is platform compression only a tech-industry problem?",
-      "acceptedAnswer": { "@type": "Answer", "text": "No. The mechanism — infrastructure absorbing features, platforms taxing ecosystems — works in any industry that touches software, which means every industry." }
+      "acceptedAnswer": { "@type": "Answer", "text": "No. The mechanism — infrastructure absorbing features, platforms taxing ecosystems — works in any industry that touches software." }
     }
   ]
 }

@@ -3,97 +3,105 @@ permalink: /how-to-ai/
 redirect_from:
   - /excel/
   - /excel/excel-magic.html
-title: "From Discovery to Deployment with AI (2026)"
-description: "Nadella vs. Vogels, 405 billion dollars of AI capex, and why so few AI pilots become enterprise-wide deployments — a practitioner reality check on enterprise AI adoption in 2026."
+title: "AI Adoption: From Discovery to Deployment"
+description: "Why company AI pilots stall between the demo and daily work, in six explainers: value, data, operations, architecture, people and practice. Each one leads to a book."
+image: /assets/ai-adoption/legacy-enterprises-ai-butler-wide.jpg
 ---
 
-# From Discovery to Deployment with AI, a reality check as of 2026
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "From Discovery to Deployment with AI",
+  "description": "Why company AI pilots stall between the demo and daily work: value, data, operations, architecture, people and practice.",
+  "url": "https://mohammed-brueckner.com/how-to-ai/",
+  "image": "https://mohammed-brueckner.com/assets/ai-adoption/legacy-enterprises-ai-butler-wide.jpg",
+  "inLanguage": "en",
+  "dateModified": "2026-12-26",
+  "author": { "@id": "https://mohammed-brueckner.com/#person" },
+  "mainEntityOfPage": "https://mohammed-brueckner.com/how-to-ai/"
+}
+</script>
 
-At the end of 2025, Microsoft's Satya Nadella and Amazon's Werner Vogels each published a vision for 2026, and the two disagree on where the constraint lies. Since ChatGPT arrived in late 2022, few doubt that AI affects how value is created. [It can certainly help you code against the Microsoft Graph API and Azure, as I found out.](https://mohammedbrueckner.medium.com/integrating-m365-graph-api-using-chatgpt-b22a15dc6ff)
+# From Discovery to Deployment with AI
 
-![Satya Nadella and Werner Vogels AI Perspectives](satya-and-werner-vogels-ai-perspectives-end-of25-start-of-26.png)
+The butler in this picture is very good at his job. He has brought a decent bottle and a clean towel, and he pours without spilling a drop. His guest will finish the glass and go back to turning meat over an open fire.
 
-Nadella frames 2026 as the year AI transitions from discovery to diffusion — from benchmarking models to deploying systems that solve actual problems. Vogels takes a different stance: AI capability is sufficient; the constraint is human-centered scaling. Both leaders are allocating billions to their bets. Microsoft deployed $34.9 billion in a single quarter's capex for AI infrastructure, up 74% year-over-year. Amazon announced $50 billion for U.S. government AI infrastructure plus quantum computing consolidation. The combined big-tech AI capex forecast for 2025 was $405 billion.
+<figure markdown="0" style="margin:1.5em 0;">
+<img src="/assets/ai-adoption/legacy-enterprises-ai-butler.jpg" width="1024" height="1024" alt="A caveman in furs sits on a rock at the mouth of a cave while a butler in tails pours him red wine. A badge beside the caveman reads Legacy Enterprises; beside the butler stand the names OpenAI, Anthropic, Kimi, DeepSeek and Google AI." style="display:block;width:100%;max-width:640px;height:auto;border-radius:6px;">
+<figcaption><em>The service is excellent. The kitchen has not changed.</em></figcaption>
+</figure>
 
-For anyone deciding whether to invest, the skills question comes next. Anthropic now certifies the role: see [what the Claude Certified Architect (CCAR-P) exam actually tests](https://mohammed-brueckner.com/claude-certified-architect/) — orchestration, cost control and governance, the gap described below.
+Most arguments about AI adoption are about which butler to hire. The six explainers below look at the cave: what has to change in your own company once the pilot has gone well. Each ends at the book where I work the subject out properly. There are eight books by now, and I will shamelessly recommend all of them.
 
-## The Two-Speed AI World
+## The gap both cloud vendors describe
 
-Labs and mainstream enterprises are moving at different speeds. The labs ship new models and agent tooling every few months; mainstream enterprises run pilots that rarely become enterprise-wide deployments.
+At the end of 2025, Microsoft's Satya Nadella wrote about a ["model overhang"](https://snscratchpad.com/posts/looking-ahead-2026/): the models can do more than we currently manage to use. Amazon's Werner Vogels asked for ["AI in the human loop, not the other way around"](https://www.allthingsdistributed.com/2025/11/tech-predictions-for-2026-and-beyond.html). They run competing clouds, and both were describing work that starts after the purchase.
 
-The gap reveals three core barriers: talent scarcity, cost unpredictability, and data readiness.
+[McKinsey's State of AI 2025](https://www.mckinsey.com/capabilities/quantumblack/our-insights/the-state-of-ai-2025) puts numbers on it. In that survey, 88% of organisations use AI in at least one function, and 39% report any effect on EBIT. About 6% of respondents report significant value together with an EBIT effect of at least 5%.
 
-**Talent scarcity is the binding constraint.** The scarce developer is the one who understands when to trust the model, when to override it, when to escalate to human review, and how to integrate AI-generated components into a production system with proper observability, error handling, and rollback mechanisms.
+## 1. Decide what would count as success
 
-With a coding agent, an analyst can build a pipeline and a hobbyist can finish a game; [Citizen Developers and Coding Agents](https://mohammed-brueckner.com/citizen-developers/) looks at what they still have to decide themselves and when an engineer should step in.
+Before anybody builds a pilot, write down the number it has to reach, whose budget will show it and the date on which you stop if it has not. My [Threshold Test](https://mohammed-brueckner.com/threshold-test/) is a one-page sheet for this, free to download.
 
-**Cost unpredictability is the second barrier.** Inference costs grow with usage, so a pilot's monthly bill says little about the bill at full scale. Prompt length, caching and model choice decide how steeply it rises. Enterprises need tooling to monitor token usage, optimize prompts, cache frequent queries, and dynamically route requests to smaller models when appropriate.
+The awkward case is the pilot that succeeds. Say a consulting firm uses AI to do the analysis in half the time and still bills by the hour. Its dashboards are green, and sooner or later a client works out what the hours are now worth. I call this the Status-Quo Trap, and it has its own chapter in **[Platform Economies](https://platformeconomies.com)**, next to the two responses that get a company out of it. Read this book first if you sign off the budget.
 
-**Data readiness is the third barrier.** Poor data quality, compliance risk and weak systems integration stop initiatives that worked in a demo. An AI model trained on high-quality public data performs brilliantly in demos. Deployed in an enterprise with messy, siloed, inconsistent data, it hallucinates, produces incorrect outputs, or fails silently. Enterprises need data governance frameworks, data quality pipelines, and integration layers that prepare data for AI consumption. It involves cleaning decades-old databases, normalizing schemas, enforcing access controls, and building APIs that expose enterprise data safely to AI systems. It is also the prerequisite for any AI deployment beyond demos.
+## 2. Agree on what the data means
 
-## Where deployment pays off
+A pipeline passes all its checks with 224 records. Finance needs all 344. Nobody has made an error the software could see: a season is missing, and the checks never asked for it. Put an assistant on top of that table and it will answer from 224 records without saying so.
 
-The productivity gains where AI has been deployed with discipline are substantial. Sales teams with high Copilot adoption show 9.4% revenue per seller gains and 20% higher close rates. Security analysts show 68.44% fewer incident reopenings and 54.34% faster policy conflict resolution. Teachers save 5.9 hours per week — six weeks per school year. Students show 65% higher willingness to attempt challenging tasks. Khan Academy's Khanmigo reached 1.4 million users after one year — 1,400% above initial projections.
+You repair this by hand once, so that you recognise it later. **[From CSV to Data Product with Databricks](https://leanpub.com/from-csv-to-data-product-with-databricks)** takes you from the raw file to a dashboard and an AI agent that share one definition, in 30 labs on the free edition of Databricks. The data is about penguins, which keeps the department politics out of it. You can look at [previews of twenty labs](https://mohammed-brueckner.com/databricks/free-edition-tutorial/) before you buy.
 
-Coding is the largest departmental use case, capturing 55% of departmental AI spend at $4.0 billion in 2025, with 50% of developers now using AI coding tools daily. Healthcare captured nearly half of all vertical AI spend — approximately $1.5 billion — more than tripling from the prior year. Companies spent $37 billion on generative AI in 2025, up from $11.5 billion in 2024 — a 3.2x year-over-year increase.
+## 3. Run it like software
 
-Respondents who reported both significant value from AI and an EBIT impact of 5% or more (about 6% of [McKinsey's 2025 survey](https://www.mckinsey.com/capabilities/quantumblack/our-insights/the-state-of-ai-2025)) pushed for transformative innovation via AI, redesigned workflows, scaled faster, and invested more.
+A pilot has one user group, one patient developer and a bill nobody looks at. In production, inference cost grows with use, a new model version changes answers that people had come to rely on, and somebody has to notice at a weekend.
 
-## The Model Overhang Problem
+The unglamorous parts are separate environments, a model registry, monitored cost and a deployment you can repeat. **[Machine Learning Operations (MLOps) with Databricks on Azure End-to-End](https://www.amazon.com/dp/B0FTSY78DR)** goes through them in the order you would build them. I have put [scripts and field notes](https://mohammed-brueckner.com/mlopswithdatabricks/) from it on this site.
 
-Nadella's "model overhang" describes where the industry stands: it has built models with capabilities that vastly exceed current deployment readiness. GPT-4, Claude 3.5, Gemini Ultra — these models can generate astonishing outputs in labs. They fail unpredictably the moment they encounter real-world messiness: incomplete data, contradictory instructions, evolving context, missing permissions. An AI can draft a legal memo brilliantly but cannot determine if the user has authority to access the underlying case files. It can generate a sales forecast but cannot reconcile conflicting data sources or flag when assumptions have changed. What is missing is the orchestration around the model (memory, permissions, tool integration, failsafes) that would let its output be acted on.
+## 4. Give it a place in the architecture
 
-Training compute for frontier models doubled every five months through 2025. Dataset sizes doubled every eight months. Performance improvements per unit of compute are flattening. High-quality public data is becoming exhausted. The industry is approaching a wall where simply scaling models larger yields diminishing returns. Smaller models trained on better, domain-specific data may outperform massive general-purpose models. If that holds, it undermines the investment thesis behind $405 billion in capex.
+Put on a diagram what the system reads, what it writes to and who answers for it, because the risk review will ask.
 
-Nadella's solution is not to stop investing in compute but to redirect focus toward orchestration systems. Multiple specialized models working together. Memory systems that retain context across sessions. Permission frameworks that respect organizational data boundaries. Tool integration that allows AI to access APIs, databases, and external services safely. Failsafes that detect when an AI's output is unreliable and escalate to human review. These are engineering problems, not research problems. They require execution discipline, not more theoretical breakthroughs.
+**[IT's not magic, it's architecture](https://www.amazon.com/dp/B0CVZ1BWPN)** covers the groundwork: how to connect IT strategy to what the business wants, and what agility and architecture can expect of each other. It is a short book, and you can hand it to a manager.
 
-## Vogels' Human-Centered Counterpoint
+**[Diagrams That Don't Lie](https://leanpub.com/diagrams-that-dont-lie)** is for whoever keeps the drawings. The pipeline rejects a change when a diagram no longer matches the system. One part tests what a coding agent invents when it draws without rules, and the last part models an AI agent together with the person who answers for it. If agents are already on your roadmap, read [AI Agents in TOGAF](https://mohammed-brueckner.com/enterprise-architecture/ai-agents-togaf/) as well.
 
-Vogels' counter-narrative assumes AI capability is sufficient and reframes the challenge as human-centered scaling. His five predictions for 2026 — companion robots for loneliness, renaissance developers, quantum-safe security, defense tech acceleration, and AI-powered personalized learning — share a common thread: technology serving human flourishing rather than humans adapting to technology. Vogels writes, "We've caught glimpses of a future that values autonomy, empathy, and individual expertise. In the coming year, we will begin the transition into a new era of AI in the human loop, not the other way around."
+## 5. Look at Monday morning
 
-Consider the companion robot prediction. WHO data shows loneliness affects one in six people worldwide and is designated a public health crisis. Social isolation increases death risk by 32% — comparable to smoking. Amazon's Astro robot has documented genuine emotional attachments forming between users and machines. Paro, a seal-like robot deployed in long-term care facilities, showed that 95% of dementia participants experienced measurable improvements in mood, reduced agitation, decreased medication usage, and improved sleep patterns. With clinical evidence of that kind, the open question is whether care systems will deploy companion robots at scale.
+The tool is live, the training was well attended, and the requests still arrive by email. It may be that nobody has the mandate to work differently, or that the old way is what gets rewarded.
 
-The renaissance developer prediction reflects Vogels' view that AI will raise the level developers work at rather than replace them. Early concerns that compilers would obsolete assembly programmers proved false. Higher abstractions enabled orders of magnitude more software creation. Generative AI will do the same. A renaissance developer combines AI-assisted code generation with systems thinking, domain expertise, business acumen, and understanding of real-world constraints.
+**[Change Starts and Ends with People](https://leanpub.com/change-starts-and-ends-with-people)** has 20 tools and 8 exercises for finding out which it is, before you book a second training course. The running case is a purchasing unit that moves its approvals into a workflow system and later adds an AI assistant. The model behind it, the [Double Trinity Pyramid](https://mohammed-brueckner.com/changemanagement/), is explained on this site.
 
-## Practical Frameworks for Getting Started
+## 6. Let people practise where nothing breaks
 
-The deepest insight from comparing these two leaders is that their visions are not contradictory — they are complementary. Nadella sees the engineering and resource-allocation problems clearly. Vogels sees the human-centered solution opportunities clearly. An enterprise that adopts both perspectives — building orchestration systems to deploy proven solutions at scale — will emerge stronger than those betting on only one framework.
+Judging what an agent delivers takes practice, and a payroll system is a poor place to get it.
 
-**Start with strategic alignment, not crowdsourcing.** Instead of crowdsourcing AI efforts ground-up, successful companies followed enterprise-wide strategies centered on top-down programs where senior leadership picked focused AI investments in workflows or business processes where payoffs could be big. Half of AI high performers intended to use AI to transform their businesses, and most redesigned workflows rather than simply automating existing processes.
+In **[Building Indie Games with AI Agents](https://leanpub.com/building-indie-games-with-ai-agents)** the agent writes the code for five browser games, and you say what is wrong with the jump. You learn to put a wish into numbers and to ask for proof, and you will need both again when the agent writes a report. [Citizen Developers and Coding Agents](https://mohammed-brueckner.com/citizen-developers/) explains where an engineer should take over.
 
-**Prioritize internal use cases first.** Sixty-three percent of organizations prioritized internal AI use cases before developing customer-facing applications in 2025, providing controlled environments for testing and refinement while building expertise and demonstrating ROI through internal efficiency gains.
+For a team that is tired of transformation slides, there is **[The Office Adventure: Digital Transformation Quest](https://www.amazon.com/dp/B0DS5YT1KX)**, a pen-and-paper gamebook. You play Milton Paperclip or Sandra "The Spreadsheet" Martinez, roll a twenty-sided die, and try to introduce AI without upsetting the coffee machine.
 
-**Understand the build-versus-buy shift.** By the end of 2025, 76% of AI use cases were being purchased rather than built in-house, compared to 53% purchased versus 47% built internally in 2024. This shift reflects the maturity of available solutions and the complexity of building production-ready AI systems from scratch.
+## Which book first?
 
-**Establish governance early.** Sixty percent of organizations report that Responsible AI boosts ROI and efficiency, and 55% report improved customer experience and innovation, though nearly half say turning RAI principles into operational processes has been challenging.
+| What you hear in the meeting | Start with |
+|---|---|
+| "The pilot was a success. What did it save?" | [Platform Economies](https://platformeconomies.com) |
+| "Why do our two reports disagree?" | [From CSV to Data Product with Databricks](https://leanpub.com/from-csv-to-data-product-with-databricks) |
+| "It worked on my machine." | [MLOps with Databricks on Azure](https://www.amazon.com/dp/B0FTSY78DR) |
+| "What does the architect actually do here?" | [IT's not magic, it's architecture](https://www.amazon.com/dp/B0CVZ1BWPN) |
+| "Is this diagram still right?" | [Diagrams That Don't Lie](https://leanpub.com/diagrams-that-dont-lie) |
+| "We trained everybody and nobody uses it." | [Change Starts and Ends with People](https://leanpub.com/change-starts-and-ends-with-people) |
+| "I have an idea and no developer." | [Building Indie Games with AI Agents](https://leanpub.com/building-indie-games-with-ai-agents) |
+| "Please, no more slides." | [The Office Adventure](https://www.amazon.com/dp/B0DS5YT1KX) |
 
-The enterprises that recognize this complementarity — that capability without orchestration is useless, and orchestration without proven use cases is wasted effort — will capture the value both leaders envision.
+The four LeanPub titles are PDFs; the other four are on Amazon.
 
-## Key Resources for Getting Started
+## If you would rather talk
 
-**Understanding AI's Business Impact**
+I run [workshops](https://mohammed-brueckner.com/speaking/#workshops) on finding AI use cases and on getting Copilot into daily work. The quickest way to reach me is [LinkedIn](https://www.linkedin.com/in/mbrueckner/).
 
-* [**HBR: 6 Ways AI Changed Business in 2024**](https://hbr.org/2025/01/6-ways-ai-changed-business-in-2024-according-to-executives) - Organizations reporting real business value from AI investments, with transformation being gradual but measurable
-* [**McKinsey: The State of AI in 2025**](https://www.mckinsey.com/capabilities/quantumblack/our-insights/the-state-of-ai) - Comprehensive analysis of agents, innovation, and enterprise transformation with data from 1,993 participants across 105 nations
-* [**Deloitte Tech Trends 2026**](https://www.deloitte.com/us/en/insights/topics/technology-management/tech-trends.html) - Five interconnected forces reshaping business, with emphasis on AI economics and organizational readiness
-* [**Microsoft: 1,000+ AI Success Stories**](https://www.microsoft.com/en-us/microsoft-cloud/blog/2025/07/24/ai-powered-success-with-1000-stories-of-customer-transformation-and-innovation/) - Real-world examples of organizations transforming with AI across industries and use cases
+If you design these systems for a living, my notes on the [Claude Certified Architect exam](https://mohammed-brueckner.com/claude-certified-architect/) include ten architecture decisions to practise on.
 
-**Implementation Strategy & Frameworks**
-
-* [**PwC: 2026 AI Business Predictions**](https://www.pwc.com/us/en/tech-effect/ai-analytics/ai-predictions.html) - Strategic guidance on enterprise-wide AI programs, AI agents, and orchestration layers
-* [**Gartner: Scaling AI Strategy**](https://www.gartner.com/en/articles/scaling-ai) - Best practices for composable architecture, cost monitoring, and avoiding expensive infrastructure build-outs
-* [**Weaviate: State of Enterprise AI 2025**](https://weaviate.io/blog/enterprise-ai-trends-2025) - Survey of 250+ technology leaders showing measured progress over hype, with focus on internal-first strategies
-* [**Wharton: Business Model Innovation with AI**](https://executiveeducation.wharton.upenn.edu/thought-leadership/wharton-at-work/2024/03/business-model-innovation-with-ai/) - Companies embracing GenAI for business model innovation are 1.5x more likely to experience considerable revenue growth
-
-**Case Studies & Practical Applications**
-
-* [**Google Cloud: 1,000+ Gen AI Use Cases**](https://cloud.google.com/transform/101-real-world-generative-ai-use-cases-from-industry-leaders) - Real-world implementations from industry leaders across sectors
-* [**Menlo Ventures: State of Gen AI in Enterprise**](https://menlovc.com/perspective/2025-the-state-of-generative-ai-in-the-enterprise/) - Data-driven analysis of $37B in enterprise AI spend, showing where money flows and what drives success
-* [**Deloitte: State of Gen AI in Enterprise**](https://www.deloitte.com/us/en/what-we-do/capabilities/applied-artificial-intelligence/content/state-of-generative-ai-in-enterprise.html) - Survey of 2,773 leaders with industry-specific insights and case studies on value creation
-
-### Listen Up: Podcasts to Get You Started
-
-Podcast episodes on getting started with AI in a business:
+## Podcast episodes on getting started
 
 🎧 [**Making the Business Case for AI**](https://spotifycreators-web.app.link/e/1yRFBbintVb)
 How to build a business case for an AI project, from the first idea to an outcome you can measure.
@@ -115,26 +123,3 @@ Why AI results depend on the data strategy behind them.
 
 🎧 [**Crafting an AI Business Strategy**](https://open.spotify.com/episode/3a6FpbumwmJhoaw6nWQGKS?si=gvasr7A9TuKfSsfH1d9NRA)
 How leaders build an AI strategy that fits their business goals.
-
----
-
-## Need Help Navigating This?
-
-I work with teams moving AI from pilot to production: the orchestration around the model, the integration with existing systems, and the cost and data questions around it.
-
-**Connect with me on LinkedIn:** [Mohammed Brueckner](https://www.linkedin.com/in/mbrueckner/) — or bring this reality check to your stage or team: [Speaking & Workshops](https://mohammed-brueckner.com/speaking/)
-
----
-
-Most AI deployments also need integration work between tools and systems:
-
-[Integration in a serverless world](https://mohammed-brueckner.com/integration/)
-
-And even more reads:
-
-**LinkedIn** > [LinkedIn Articles about Business & Tech](https://www.linkedin.com/today/author/mbrueckner)
-
-**Medium** > [Articles about detailed topics around Cloud Computing and more](https://medium.com/@mohammedbrueckner)
-
-Cheers!
-[Mo](https://platformeconomies.com)

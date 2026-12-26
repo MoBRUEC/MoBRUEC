@@ -17,7 +17,7 @@ image: /enterprise-architecture/ai-agents-togaf/00-framework-overview.jpg
   "inLanguage": "en",
   "proficiencyLevel": "Intermediate",
   "datePublished": "2026-11-28",
-  "dateModified": "2026-11-28",
+  "dateModified": "2026-12-26",
   "author": { "@id": "https://mohammed-brueckner.com/#person" },
   "isPartOf": { "@id": "https://mohammed-brueckner.com/enterprise-architecture/#page" },
   "mainEntityOfPage": { "@type": "WebPage", "@id": "https://mohammed-brueckner.com/enterprise-architecture/ai-agents-togaf/" },
@@ -277,4 +277,18 @@ If you are still deciding whether the agent deserves investment at all, run [The
 - [Archify](https://mohammed-brueckner.com/archify/): architecture diagrams that link back to repository evidence
 - [From Discovery to Deployment with AI](https://mohammed-brueckner.com/how-to-ai/): the adoption work around the model
 
-**About the author:** Mohammed Brückner is an enterprise architect and author in Munich, working on IT strategy, enterprise architecture, and enterprise AI. He wrote [Platform Economies](https://mohammed-brueckner.com/platform-economies/) (2026) and *[IT's not magic, it's architecture](https://www.amazon.com/-/de/dp/B0CVZ1BWPN)*; the full list is on [Publications](https://mohammed-brueckner.com/publications/). For workshops on agents and enterprise architecture, see [Speaking & Workshops](https://mohammed-brueckner.com/speaking/).
+## The books behind the steps
+
+<figure markdown="0" style="margin:1.5em 0;">
+<img src="/assets/ai-adoption/legacy-enterprises-ai-butler-wide.jpg" width="1200" height="630" loading="lazy" alt="A caveman in furs sits on a rock at the mouth of a cave while a butler in tails pours him red wine. A badge beside the caveman reads Legacy Enterprises; beside the butler stand the names OpenAI, Anthropic, Kimi, DeepSeek and Google AI." style="display:block;width:100%;max-width:100%;height:auto;border-radius:6px;">
+<figcaption><em>The adoption side of this framework is on a separate page: <a href="https://mohammed-brueckner.com/how-to-ai/">From Discovery to Deployment with AI</a>.</em></figcaption>
+</figure>
+
+- **Classify, comply and decide (steps 1 to 5):** [IT's not magic, it's architecture](https://www.amazon.com/dp/B0CVZ1BWPN) covers architecture principles and patterns, and what an architect contributes to such a decision.
+- **Map and model the impact:** [Diagrams That Don't Lie](https://leanpub.com/diagrams-that-dont-lie) keeps the views in the repository and models an AI agent together with the person who answers for it.
+- **Operate it, logs and drift included (step 6):** [MLOps with Databricks on Azure](https://www.amazon.com/dp/B0FTSY78DR) has the environments, registry and monitoring. [From CSV to Data Product with Databricks](https://leanpub.com/from-csv-to-data-product-with-databricks) comes before that, if the data still needs an owner.
+- **Enable the organization (step 7):** [Change Starts and Ends with People](https://leanpub.com/change-starts-and-ends-with-people) brings the decision-rights ledger and the stakeholder map. [The Office Adventure](https://www.amazon.com/dp/B0DS5YT1KX) is the version with dice.
+- **Learn to direct an agent:** [Building Indie Games with AI Agents](https://leanpub.com/building-indie-games-with-ai-agents) is the low-risk place to start.
+- **Decide whether you want to be in this market:** [Platform Economies](https://platformeconomies.com).
+
+**About the author:** Mohammed Brückner is an enterprise architect and author in Munich, working on IT strategy, enterprise architecture, and enterprise AI. For workshops on agents and enterprise architecture, see [Speaking & Workshops](https://mohammed-brueckner.com/speaking/).

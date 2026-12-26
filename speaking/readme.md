@@ -44,7 +44,7 @@ I am based in **Munich** and work in **English and German**.
 
 - **Platform economies and platform compression** — why the comfortable middle ground of the software industry is disappearing, and the three operating models that remain. The core of my current keynotes, drawn from the book.
 - **The Threshold Test** — five questions that separate AI value from AI activity, for executives who fund pilots. Also available as a [self-serve diagnostic](https://mohammed-brueckner.com/threshold-test/).
-- **Practical enterprise AI** — from pilots to value: why AI projects die, and what the ones that survive do differently.
+- **Practical enterprise AI** — from pilots to value: where pilots stall between the demo and daily work. The long version is [on this site](https://mohammed-brueckner.com/how-to-ai/).
 - **Architecture as code** — PlantUML, ArchiMate, and why diagrams deserve better than desktop drawing tools. The material behind the most-read pages on this site.
 - **Data and AI platforms on Azure** — Databricks, Microsoft Fabric, MLOps: the architecture behind governed, scalable AI.
 - **Change management** — diagnosing stalled change with the Double Trinity Pyramid.
@@ -69,6 +69,11 @@ I am based in **Munich** and work in **English and German**.
 ## Workshops
 
 I have run **at least two dozen** GenAI and AI-adoption workshops, at primary insurers, reinsurers and other companies. Prompt engineering and embeddings came up in all of them.
+
+<figure markdown="0" style="margin:1.5em 0;">
+<img src="/assets/ai-adoption/legacy-enterprises-ai-butler-wide.jpg" width="1200" height="630" loading="lazy" alt="A caveman in furs sits on a rock at the mouth of a cave while a butler in tails pours him red wine. A badge beside the caveman reads Legacy Enterprises; beside the butler stand the names OpenAI, Anthropic, Kimi, DeepSeek and Google AI." style="display:block;width:100%;max-width:100%;height:auto;border-radius:6px;">
+<figcaption><em>My workshops are for the company being served, whichever vendor does the pouring.</em></figcaption>
+</figure>
 
 ### A case: AI for sustainability targets
 
@@ -106,6 +111,16 @@ I run two of the Copilot courses that Process Academy offers, in German or Engli
 - **[Copilot Business & Process Booster](https://process-academy.org/en/trainings/alle/copilot-business-prozess-booster/)** covers Microsoft 365 Copilot in Teams, Word, Excel and PowerPoint, applied to the participants' own workflows. The result is a prioritized use-case catalog and a prompt playbook.
 - **[Copilot Architecture & Extensibility Deep-Dive](https://process-academy.org/en/trainings/alle/copilot-architecture-extensibility/)** is for IT teams deciding when built-in Copilot is enough and when they need Copilot Studio, connectors, API actions or custom agents. The result is an architecture blueprint and a proof-of-concept plan.
 
+### What to read before or after
+
+| The workshop is about | The book to go with it |
+|---|---|
+| Choosing AI use cases and defending the budget | [Platform Economies](https://platformeconomies.com) |
+| Getting Copilot or another tool into daily use | [Change Starts and Ends with People](https://leanpub.com/change-starts-and-ends-with-people), and [The Office Adventure](https://www.amazon.com/dp/B0DS5YT1KX) for a playful warm-up |
+| Architecture and governance for AI | [IT's not magic, it's architecture](https://www.amazon.com/dp/B0CVZ1BWPN) and [Diagrams That Don't Lie](https://leanpub.com/diagrams-that-dont-lie) |
+| Data and models on Databricks | [From CSV to Data Product with Databricks](https://leanpub.com/from-csv-to-data-product-with-databricks) for beginners, [MLOps with Databricks on Azure](https://www.amazon.com/dp/B0FTSY78DR) for the platform team |
+| Building with coding agents | [Building Indie Games with AI Agents](https://leanpub.com/building-indie-games-with-ai-agents) |
+
 To book any of these formats, write to me directly [on LinkedIn](https://www.linkedin.com/in/mbrueckner/).
 
 ![Mohammed Brückner presenting the NASA cost curve and the requirements illusion at a Munich workshop](speaking-requirements-illusion.jpg)
@@ -120,4 +135,4 @@ Tell me the audience, the occasion, and what should be different afterwards. I w
 
 ---
 
-*Mohammed Brückner is an enterprise architect and author based in Munich. His books include [Platform Economies](https://mohammed-brueckner.com/platform-economies/), [IT's not magic, it's architecture](https://www.amazon.com/-/de/dp/B0CVZ1BWPN), and [MLOps with Databricks on Azure End-To-End](https://www.amazon.com/dp/B0FTSY78DR). He hosts the [Platform Economist podcast](https://open.spotify.com/show/0LUvemwzThUrQR8f5UmFRW).*
+*Mohammed Brückner is an enterprise architect and author based in Munich. His eight books are on the [publications page](https://mohammed-brueckner.com/publications/). He hosts the [Platform Economist podcast](https://open.spotify.com/show/0LUvemwzThUrQR8f5UmFRW).*

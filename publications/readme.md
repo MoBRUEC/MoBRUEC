@@ -1,7 +1,7 @@
 ---
 permalink: /publications/
 title: "Publications by Mohammed Brückner"
-description: "Books on IT architecture, MLOps with Databricks, and platform economics — practical guides for leaders and architects, plus the industry reads that shaped them."
+description: "Eight books by Mohammed Brückner on platform economics, AI agents, Databricks, architecture diagrams and change management, plus the industry reads that shaped them."
 ---
 
 # IT's not magic, it's architecture
@@ -10,11 +10,23 @@ The foundation of successful IT delivery remains architecture and team dynamics 
 
 ## Author Publications
 
-These resources explore leading IT innovation through AI, platform economics, and production-grade MLOps systems.
+Eight books so far. If AI adoption is what brings you here, [this page](https://mohammed-brueckner.com/how-to-ai/) helps you choose the first one.
 
 * **[Building Indie Games with AI Agents](https://mohammed-brueckner.com/indie-games-with-ai-agents/)** — **new on LeanPub**
 
 Five browser games built with a coding agent, from a one-button goat to an action game, and the way to launch day. PDF with a companion ZIP, sold on [LeanPub](https://leanpub.com/building-indie-games-with-ai-agents).
+
+* **[Diagrams That Don't Lie](https://leanpub.com/diagrams-that-dont-lie)**
+
+Architecture as code, from PlantUML to a pipeline that rejects a change when the diagram no longer matches the system. Includes seven real runs of a coding agent. PDF on LeanPub.
+
+* **[Change Starts and Ends with People](https://leanpub.com/change-starts-and-ends-with-people)**
+
+A field guide with 20 tools and 8 exercises for change managers, built on the [Double Trinity Pyramid](https://mohammed-brueckner.com/changemanagement/). PDF on LeanPub.
+
+* **[From CSV to Data Product with Databricks](https://leanpub.com/from-csv-to-data-product-with-databricks)**
+
+30 hands-on labs in Databricks Free Edition with the Palmer Penguins dataset, from the raw file to a release that Finance can use. PDF on LeanPub, with [previews](https://mohammed-brueckner.com/databricks/free-edition-tutorial/) on this site.
 
 * **[Platform Economies — How AI Is Rewriting the Rules of Platforms, APIs, and Partnerships](https://www.amazon.com/dp/B0H3VVNPZ3)** — **out now in Kindle and paperback**
 
@@ -27,6 +39,10 @@ Focuses on leading and innovating IT and business with principles, agility, and 
 * **[Machine Learning Operations (MLOps) with Databricks on Azure End-to-End](https://www.amazon.com/dp/B0FTSY78DR)**
 
 A guide for building production-grade MLOps systems on Databricks and Azure.
+
+* **[The Office Adventure: Digital Transformation Quest](https://www.amazon.com/dp/B0DS5YT1KX)**
+
+A pen-and-paper gamebook about digital transformation in the office. You need a pencil and a twenty-sided die.
 
 [![IT is not magic it is architecture](https://m.media-amazon.com/images/I/81SzWfep24L._SY522_.jpg)](https://www.amazon.com/-/de/dp/B0CVZ1BWPN)
 [![Machine Learning Operations (MLOps) with Databricks on Azure End-to-End](https://m.media-amazon.com/images/I/81+EfK4Yv2L._SY522_.jpg)](https://www.amazon.com/dp/B0FTSY78DR)
