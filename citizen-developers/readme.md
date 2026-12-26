@@ -61,11 +61,6 @@ You give a coding agent a goal, a folder and some tools. It writes files, runs t
 
 The analyst who notices a wrong count can trace it to the source file and repair the pipeline, where the same person used to file a ticket and wait. Somebody with an idea for a game can find out this weekend whether it is any fun. Both get further with each new model, and the results look better every time.
 
-<figure markdown="0" style="margin:1.5em 0;">
-<img src="/assets/ai-adoption/legacy-enterprises-ai-butler-wide-v2.webp" width="1200" height="630" loading="lazy" alt="A caveman in furs sits on a rock at the mouth of a cave while a butler in tails pours him red wine. A badge beside the caveman reads Legacy Enterprises; beside the butler stand the names OpenAI, Anthropic, Kimi, DeepSeek and Google AI." style="display:block;width:100%;max-width:100%;height:auto;border-radius:6px;">
-<figcaption><em>The company view of the same subject: <a href="https://mohammed-brueckner.com/how-to-ai/">From Discovery to Deployment with AI</a>.</em></figcaption>
-</figure>
-
 A company can put the best model on every desk and still publish a wrong count. A citizen developer is the colleague who knows the count is wrong and can now fix it.
 
 ## Two answers that looked right

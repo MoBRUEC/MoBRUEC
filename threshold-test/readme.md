@@ -2,7 +2,6 @@
 permalink: /threshold-test/
 title: "The Threshold Test: AI Value vs AI Activity"
 description: "88% of organisations use AI; about 6% report both significant value and at least 5% of EBIT from it. Five questions, settled before the work starts, tell you which side you are on. Free one-page diagnostic sheet."
-image: /assets/ai-adoption/legacy-enterprises-ai-butler-wide-v2.jpg
 ---
 
 <script type="application/ld+json">
@@ -36,11 +35,6 @@ image: /assets/ai-adoption/legacy-enterprises-ai-butler-wide-v2.jpg
 ## Five questions that separate AI value from AI activity
 
 In [McKinsey's State of AI 2025](https://www.mckinsey.com/capabilities/quantumblack/our-insights/the-state-of-ai-2025), **88%** of organisations use AI in at least one function and **39%** report any EBIT contribution, most of them below five percent of EBIT. About **6%** of respondents reported both significant value from AI and an EBIT impact of at least 5%.
-
-<figure markdown="0" style="margin:1.5em 0;">
-<img src="/assets/ai-adoption/legacy-enterprises-ai-butler-wide-v2.webp" width="1200" height="630" alt="A caveman in furs sits on a rock at the mouth of a cave while a butler in tails pours him red wine. A badge beside the caveman reads Legacy Enterprises; beside the butler stand the names OpenAI, Anthropic, Kimi, DeepSeek and Google AI." style="display:block;width:100%;max-width:100%;height:auto;border-radius:6px;">
-<figcaption><em>The guest uses AI in at least one function. What has to change in the cave is the subject of <a href="https://mohammed-brueckner.com/how-to-ai/">From Discovery to Deployment with AI</a>.</em></figcaption>
-</figure>
 
 Adoption is easy to count, because a licence is either in use or it is not. For value you need a threshold, and you have to set it before the work starts. The test asks for five written, dated answers before the first pilot gets its money.
 

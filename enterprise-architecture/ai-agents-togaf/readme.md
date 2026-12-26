@@ -279,11 +279,6 @@ If you are still deciding whether the agent deserves investment at all, run [The
 
 ## The books behind the steps
 
-<figure markdown="0" style="margin:1.5em 0;">
-<img src="/assets/ai-adoption/legacy-enterprises-ai-butler-wide-v2.webp" width="1200" height="630" loading="lazy" alt="A caveman in furs sits on a rock at the mouth of a cave while a butler in tails pours him red wine. A badge beside the caveman reads Legacy Enterprises; beside the butler stand the names OpenAI, Anthropic, Kimi, DeepSeek and Google AI." style="display:block;width:100%;max-width:100%;height:auto;border-radius:6px;">
-<figcaption><em>The adoption side of this framework is on a separate page: <a href="https://mohammed-brueckner.com/how-to-ai/">From Discovery to Deployment with AI</a>.</em></figcaption>
-</figure>
-
 - **Classify, comply and decide (steps 1 to 5):** [IT's not magic, it's architecture](https://www.amazon.com/dp/B0CVZ1BWPN) covers architecture principles and patterns, and what an architect contributes to such a decision.
 - **Map and model the impact:** [Diagrams That Don't Lie](https://leanpub.com/diagrams-that-dont-lie) keeps the views in the repository and models an AI agent together with the person who answers for it.
 - **Operate it, logs and drift included (step 6):** [MLOps with Databricks on Azure](https://www.amazon.com/dp/B0FTSY78DR) has the environments, registry and monitoring. [From CSV to Data Product with Databricks](https://leanpub.com/from-csv-to-data-product-with-databricks) comes before that, if the data still needs an owner.
