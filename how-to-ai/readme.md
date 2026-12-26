@@ -5,7 +5,7 @@ redirect_from:
   - /excel/excel-magic.html
 title: "AI Adoption: From Discovery to Deployment"
 description: "Why company AI pilots stall between the demo and daily work, in six explainers: value, data, operations, architecture, people and practice. Each one leads to a book."
-image: /assets/ai-adoption/legacy-enterprises-ai-butler-wide.jpg
+image: /assets/ai-adoption/legacy-enterprises-ai-butler-wide-v2.jpg
 ---
 
 <script type="application/ld+json">
@@ -15,7 +15,7 @@ image: /assets/ai-adoption/legacy-enterprises-ai-butler-wide.jpg
   "headline": "From Discovery to Deployment with AI",
   "description": "Why company AI pilots stall between the demo and daily work: value, data, operations, architecture, people and practice.",
   "url": "https://mohammed-brueckner.com/how-to-ai/",
-  "image": "https://mohammed-brueckner.com/assets/ai-adoption/legacy-enterprises-ai-butler-wide.jpg",
+  "image": "https://mohammed-brueckner.com/assets/ai-adoption/legacy-enterprises-ai-butler-wide-v2.jpg",
   "inLanguage": "en",
   "dateModified": "2026-12-26",
   "author": { "@id": "https://mohammed-brueckner.com/#person" },
@@ -28,7 +28,7 @@ image: /assets/ai-adoption/legacy-enterprises-ai-butler-wide.jpg
 The butler in this picture is very good at his job. He has brought a decent bottle and a clean towel, and he pours without spilling a drop. His guest will finish the glass and go back to turning meat over an open fire.
 
 <figure markdown="0" style="margin:1.5em 0;">
-<img src="/assets/ai-adoption/legacy-enterprises-ai-butler.jpg" width="1024" height="1024" alt="A caveman in furs sits on a rock at the mouth of a cave while a butler in tails pours him red wine. A badge beside the caveman reads Legacy Enterprises; beside the butler stand the names OpenAI, Anthropic, Kimi, DeepSeek and Google AI." style="display:block;width:100%;max-width:640px;height:auto;border-radius:6px;">
+<img src="/assets/ai-adoption/legacy-enterprises-ai-butler-v2.webp" width="1024" height="1024" alt="A caveman in furs sits on a rock at the mouth of a cave while a butler in tails pours him red wine. A badge beside the caveman reads Legacy Enterprises; beside the butler stand the names OpenAI, Anthropic, Kimi, DeepSeek and Google AI." style="display:block;width:100%;max-width:640px;height:auto;border-radius:6px;">
 <figcaption><em>The service is excellent. The kitchen has not changed.</em></figcaption>
 </figure>
 

@@ -280,7 +280,7 @@ If you are still deciding whether the agent deserves investment at all, run [The
 ## The books behind the steps
 
 <figure markdown="0" style="margin:1.5em 0;">
-<img src="/assets/ai-adoption/legacy-enterprises-ai-butler-wide.jpg" width="1200" height="630" loading="lazy" alt="A caveman in furs sits on a rock at the mouth of a cave while a butler in tails pours him red wine. A badge beside the caveman reads Legacy Enterprises; beside the butler stand the names OpenAI, Anthropic, Kimi, DeepSeek and Google AI." style="display:block;width:100%;max-width:100%;height:auto;border-radius:6px;">
+<img src="/assets/ai-adoption/legacy-enterprises-ai-butler-wide-v2.webp" width="1200" height="630" loading="lazy" alt="A caveman in furs sits on a rock at the mouth of a cave while a butler in tails pours him red wine. A badge beside the caveman reads Legacy Enterprises; beside the butler stand the names OpenAI, Anthropic, Kimi, DeepSeek and Google AI." style="display:block;width:100%;max-width:100%;height:auto;border-radius:6px;">
 <figcaption><em>The adoption side of this framework is on a separate page: <a href="https://mohammed-brueckner.com/how-to-ai/">From Discovery to Deployment with AI</a>.</em></figcaption>
 </figure>
 

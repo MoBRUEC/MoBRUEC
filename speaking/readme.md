@@ -71,7 +71,7 @@ I am based in **Munich** and work in **English and German**.
 I have run **at least two dozen** GenAI and AI-adoption workshops, at primary insurers, reinsurers and other companies. Prompt engineering and embeddings came up in all of them.
 
 <figure markdown="0" style="margin:1.5em 0;">
-<img src="/assets/ai-adoption/legacy-enterprises-ai-butler-wide.jpg" width="1200" height="630" loading="lazy" alt="A caveman in furs sits on a rock at the mouth of a cave while a butler in tails pours him red wine. A badge beside the caveman reads Legacy Enterprises; beside the butler stand the names OpenAI, Anthropic, Kimi, DeepSeek and Google AI." style="display:block;width:100%;max-width:100%;height:auto;border-radius:6px;">
+<img src="/assets/ai-adoption/legacy-enterprises-ai-butler-wide-v2.webp" width="1200" height="630" loading="lazy" alt="A caveman in furs sits on a rock at the mouth of a cave while a butler in tails pours him red wine. A badge beside the caveman reads Legacy Enterprises; beside the butler stand the names OpenAI, Anthropic, Kimi, DeepSeek and Google AI." style="display:block;width:100%;max-width:100%;height:auto;border-radius:6px;">
 <figcaption><em>My workshops are for the company being served, whichever vendor does the pouring.</em></figcaption>
 </figure>
 

@@ -2,7 +2,7 @@
 title: "What Is a Platform Economy? Definition (2026)"
 description: "Platform economy explained: how AI is collapsing the middle ground between infrastructure, platform, and feature owners — and what platform compression means for your business."
 permalink: /platform-economy/
-image: /assets/ai-adoption/legacy-enterprises-ai-butler-wide.jpg
+image: /assets/ai-adoption/legacy-enterprises-ai-butler-wide-v2.jpg
 redirect_from:
   - /AMaaS/
 ---
@@ -78,7 +78,7 @@ No. It arrives first where software is the product, but the mechanism — infras
 ## AI adoption inside a platform economy
 
 <figure markdown="0" style="margin:1.5em 0;">
-<img src="/assets/ai-adoption/legacy-enterprises-ai-butler-wide.jpg" width="1200" height="630" loading="lazy" alt="A caveman in furs sits on a rock at the mouth of a cave while a butler in tails pours him red wine. A badge beside the caveman reads Legacy Enterprises; beside the butler stand the names OpenAI, Anthropic, Kimi, DeepSeek and Google AI." style="display:block;width:100%;max-width:100%;height:auto;border-radius:6px;">
+<img src="/assets/ai-adoption/legacy-enterprises-ai-butler-wide-v2.webp" width="1200" height="630" loading="lazy" alt="A caveman in furs sits on a rock at the mouth of a cave while a butler in tails pours him red wine. A badge beside the caveman reads Legacy Enterprises; beside the butler stand the names OpenAI, Anthropic, Kimi, DeepSeek and Google AI." style="display:block;width:100%;max-width:100%;height:auto;border-radius:6px;">
 <figcaption><em>A feature owner with five suppliers, all of them larger than he is.</em></figcaption>
 </figure>
 
