@@ -18,7 +18,7 @@ image: /platform-economies/platform-economies-cover-lowres.jpg
     "url": "https://mohammed-brueckner.com"
   },
   "isbn": "979-8-1954-5157-8",
-  "numberOfPages": 241,
+  "numberOfPages": 252,
   "bookFormat": "https://schema.org/Paperback",
   "publisher": {
     "@type": "Organization",
@@ -68,7 +68,7 @@ Kindle and paperback, with links to every Amazon marketplace: [platformeconomies
 
 ### What Is Inside
 
-Six parts. Twenty-three chapters. Two hundred and forty-one pages of no gradualism, no journeys, and no consultant language.
+Six parts. Twenty-three chapters. Two hundred and fifty-two pages of no gradualism, no journeys, and no consultant language.
 
 <p align="center"><picture><source media="(prefers-reduced-motion: reduce)" srcset="/assets/platform-economies/facets-overview-still.png"><img src="/assets/platform-economies/facets-overview.gif" alt="Animated map of the book in six parts: Foundations, New Rules, Strategic Choice, Operating Engine, Hyperscaler Lens and Building Yours, each opening into its three main topics." width="540" height="675" loading="lazy" decoding="async" style="height:auto"></picture></p>
 
@@ -96,7 +96,7 @@ Six parts. Twenty-three chapters. Two hundred and forty-one pages of no graduali
 | **Subtitle** | How AI Is Rewriting the Rules of Platforms, APIs, and Partnerships |
 | **Author** | M. Brückner |
 | **ISBN** | 979-8-1954-5157-8 |
-| **Pages** | 241 |
+| **Pages** | 252 |
 | **Format** | 6″ × 9″ paperback, matte finish, black & white interior |
 | **Also available** | Kindle ebook |
 | **Publication** | September 2026 |
