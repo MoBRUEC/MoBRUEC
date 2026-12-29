@@ -75,6 +75,10 @@ evolve -up-> design : feedback loop
 
 The stage everyone skips is the feedback loop from 6 back to 1. APIs that never retire accumulate into the kind of landscape that makes migration programs necessary. Deprecation is a feature of the lifecycle, not a failure of the API.
 
+The book splits this work into five lines and twenty-seven stages:
+
+<p align="center"><picture><source media="(prefers-reduced-motion: reduce)" srcset="/assets/platform-economies/apiops-cycle-still.png"><img src="/assets/platform-economies/apiops-cycle.gif" alt="Animated APIOps Cycle: a signal travels round five lines, strategy, design, delivery, publish and operate. The closing panel defines maturity as balance across the five lines and their twenty-seven stages." width="540" height="675" loading="lazy" decoding="async" style="height:auto"></picture></p>
+
 ## Maturity Stages
 
 Four stages, and most organizations sit at stage two believing they are at stage four:
@@ -124,7 +128,11 @@ The maturity stages fail quietly when organizations measure the wrong things. En
 
 The compression-signal questions are different: what percentage of our APIs generate measurable business value? How many of our developers would pay if we charged? What is our revenue per API call? These are harder to put on a dashboard. They are the only ones that tell you whether your API program is a platform play or a cost center with good uptime.
 
-If you want the diagnostic version of this: the [Platform Compression Scorecard](https://mohammed-brueckner.com/scorecard/) scores five signal categories in about five minutes, and API program health shows up in at least three of them.
+I treat any partner integration that takes more than 48 hours as a conversion leak:
+
+<p align="center"><picture><source media="(prefers-reduced-motion: reduce)" srcset="/assets/platform-economies/48-hour-rule-still.png"><img src="/assets/platform-economies/48-hour-rule.gif" alt="Animated clock of the 48-hour rule: partners who integrate within 48 hours reach the end of the line, slower ones drop off it as a conversion leak." width="540" height="675" loading="lazy" decoding="async" style="height:auto"></picture></p>
+
+For a diagnostic of your own program, the [Platform Compression Scorecard](https://mohammed-brueckner.com/scorecard/) scores five signal categories in about five minutes, and API program health shows up in at least three of them.
 
 ---
 

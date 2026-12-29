@@ -70,11 +70,15 @@ Kindle and paperback, with links to every Amazon marketplace: [platformeconomies
 
 Six parts. Twenty-three chapters. Two hundred and forty-one pages of no gradualism, no journeys, and no consultant language.
 
+<p align="center"><picture><source media="(prefers-reduced-motion: reduce)" srcset="/assets/platform-economies/facets-overview-still.png"><img src="/assets/platform-economies/facets-overview.gif" alt="Animated map of the book in six parts: Foundations, New Rules, Strategic Choice, Operating Engine, Hyperscaler Lens and Building Yours, each opening into its three main topics." width="540" height="675" loading="lazy" decoding="async" style="height:auto"></picture></p>
+
 **Foundations.** I return to the platform argument I made in 2018 and ask where I was early enough to be wrong.
 
 **The New Rules.** How Microsoft cut thousands of jobs while its operating income grew, how Cloudflare turned free scraping into a paid marketplace, and why Grammarly gave up its own name.
 
-**Strategic Choice.** Three ways to respond to compression (the Platform Pivot, the Hybrid AI Play and the Status Quo Trap), and whether a fourth exists.
+**Strategic Choice.** Three ways to respond to compression (the Platform Pivot, the Hybrid AI Play and the Status-Quo Trap), and whether a fourth exists.
+
+<p align="center"><picture><source media="(prefers-reduced-motion: reduce)" srcset="/assets/platform-economies/three-operating-models-still.png"><img src="/assets/platform-economies/three-operating-models.gif" alt="Animated card of the three operating models. The Platform Pivot publishes a capability others build on. The Hybrid AI Play blends human expertise with AI delivery to buy time. The Status-Quo Trap uses AI as a productivity tool for the existing model and is the default." width="540" height="675" loading="lazy" decoding="async" style="height:auto"></picture></p>
 
 **The Operating Engine.** Part Four follows an API from its delivery pipeline through operation and measurement, and shows where agentic AI enters that cycle.
 

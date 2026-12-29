@@ -42,6 +42,8 @@ flowchart TB
 
 **Platform compression** is the collapse of that middle ground. AI gives infrastructure owners the ability to move up the stack and absorb features directly. It gives platform owners the ability to replicate any feature that proves itself. And it gives feature owners no defensible ground to retreat to — because their moat was the user relationship, and the platform owns it.
 
+<p align="center"><picture><source media="(prefers-reduced-motion: reduce)" srcset="/assets/platform-economies/platform-compression-still.png"><img src="/assets/platform-economies/platform-compression.gif" alt="Animated diagram of platform compression: five features drop one by one from the feature owners into the platform owners' layer, which grows above the infrastructure owners. The time from technically possible to somebody else's free feature shrinks from years to quarters." width="540" height="675" loading="lazy" decoding="async" style="height:auto"></picture></p>
+
 Microsoft shows the mechanism. Its operating income for fiscal 2024 rose 24 percent, to $109.4 billion ([FY24 Q4 results](https://www.microsoft.com/en-us/investor/earnings/fy-2024-q4/press-release-webcast)). A platform growing its profit at that rate can afford to build the features its partners used to sell. For a vendor whose product is one of those features, the question is whether it sits on the platform, in the infrastructure beneath it, or inside a feature the platform can absorb.
 
 ## Three Rule Shifts
@@ -51,6 +53,8 @@ The compression follows three rule shifts. Their names are simple. Their consequ
 1. **Efficiency over headcount.**
 2. **Value over volume.**
 3. **Platforms over features.**
+
+<p align="center"><picture><source media="(prefers-reduced-motion: reduce)" srcset="/assets/platform-economies/three-rule-shifts-still.png"><img src="/assets/platform-economies/three-rule-shifts.gif" alt="Animated card of the three rule shifts. Efficiency over headcount: revenue growth requires compute growth instead of headcount growth. Value over volume: control and monetized access replace open visibility. Platforms over features: the standalone tool becomes ambient infrastructure." width="540" height="675" loading="lazy" decoding="async" style="height:auto"></picture></p>
 
 What they mean in practice — who already lives by them, what they did to the companies that did not, and which of the three your organization is violating right now — is the core of the book. One hint: most executives who nod at the third shift are building a product with an API, and the difference is structural.
 
